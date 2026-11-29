@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -2464,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
+              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
               "richText": null
             }
           ],
@@ -5186,7 +5197,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2026-12-19T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -5209,12 +5220,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 25,
-            "finalPrice": 25,
+            "finalPrice": 12.5,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50,
+            "amountOff": 12.5
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -5507,15 +5518,15 @@
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000049285/66d91e18fc6de68b59108063fc3f5092b994c6e8f53f9ca5b6e40769dc7da3ab",
+            "publicId": "store/software/switch/70010000049285/3200fd844fbe73cea85bd4c9e902080000de53b0864774a3f5723d7abfa1ada4",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/8aad95edb7ed4be488a04edf04cda1da_1024",
+            "publicId": "store/software/switch/70010000049285/244bccb6a28d3e382cd9eca8fafb40b953a1b77a5fc4f12d55138aa3c23bf88e",
             "resourceType": "image",
-            "type": "fetch"
+            "type": "upload"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2023-01-31T00:00:00.000Z",
@@ -6258,7 +6269,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2026-12-19T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6281,12 +6292,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 25,
-            "finalPrice": 25,
+            "finalPrice": 12.5,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50,
+            "amountOff": 12.5
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -7496,6 +7507,165 @@
             }
           ]
         },
+        "Product:{\"sku\":\"7100002362\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"iUuAOjCUcLd4OIchPuRmz\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": null,
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "Pikuniku",
+          "nsuid": "70010000002362",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": false,
+            "regularPrice": 66.25,
+            "finalPrice": 66.25,
+            "pricePerUnit": null,
+            "percentOff": 0,
+            "amountOff": 0
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000002362/2402b54c5eb8da2a1445184509957ae5b6b6bfedd2ba26fe309dd222df91f5ef",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/f81301e6bece486eb9ac37ca57f5db0c_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2021-04-02T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100002362",
+          "softwarePublisher": "Devolver Digital",
+          "softwareDeveloper": "Arnaud De Bock, Rémi Forcadell, Alan Zucconi, Calum Bowen",
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "PIONEERING",
+                "label": "Exploração"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Ação"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ADVENTURE",
+                "label": "Aventura"
+              }
+            ],
+            "waysToPlay": [
+              {
+                "__typename": "Tag",
+                "code": "SHARING",
+                "label": "Jogue junto em um console"
+              },
+              {
+                "__typename": "Tag",
+                "code": "FRIENDS_FAMILY",
+                "label": "Para curtir com uma turma"
+              }
+            ]
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "pikuniku-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000002362/Video/edd8c2f6cf6489dc8c3dccf7e28a1f73ba718f240680e9c97e9a0730b7588b46",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000002362/Video/de22f7ed7caac82bf087262ecfb9d38ee75fd8773de37004b00611098383ff84",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000002362/e51635bf5a1cb9c2983172d91842f981d1a9847cd625f0530be2f32c4bbfc45c",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000002362/241ae04ec838e47a55c7501b437f672a17923bb410260f91309b33bf785dde62",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000002362/d3fa200d7843864f5a7d58804c31b0e00ffefb90ef5bc72924391af5c4901b15",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000002362/36bb365588794302082cf33788bb7291763e81ce4290bc49c3f1d658674f58eb",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000002362/44aa7ae1f7c9849e992d559184e4726260896efeea1977a3797ef1b5d3268003",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000002362/a061250cc73e15631fff8f3b812cf8e5624de51368961cb5efd05680e5ac9d61",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
         "Product:{\"sku\":\"7100045649\"}": {
           "__typename": "Product",
           "availability": [
@@ -7652,165 +7822,6 @@
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch/70010000045649/fe726f5e55a7bf8815e64d0a577d93a4ef828f8401d1959b09ea43fe5ba7b567",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
-        "Product:{\"sku\":\"7100002362\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Já disponivel"
-          ],
-          "color": null,
-          "contentDescriptors": [],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"iUuAOjCUcLd4OIchPuRmz\",\"locale\":\"pt_BR\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "pt_BR",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Pikuniku",
-          "nsuid": "70010000002362",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 66.25,
-            "finalPrice": 66.25,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000002362/2402b54c5eb8da2a1445184509957ae5b6b6bfedd2ba26fe309dd222df91f5ef",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/f81301e6bece486eb9ac37ca57f5db0c_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2021-04-02T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100002362",
-          "softwarePublisher": "Devolver Digital",
-          "softwareDeveloper": "Arnaud De Bock, Rémi Forcadell, Alan Zucconi, Calum Bowen",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "PIONEERING",
-                "label": "Exploração"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Ação"
-              },
-              {
-                "__typename": "Tag",
-                "code": "ADVENTURE",
-                "label": "Aventura"
-              }
-            ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "SHARING",
-                "label": "Jogue junto em um console"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Para curtir com uma turma"
-              }
-            ]
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Jogos"
-          },
-          "urlKey": "pikuniku-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000002362/Video/edd8c2f6cf6489dc8c3dccf7e28a1f73ba718f240680e9c97e9a0730b7588b46",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000002362/Video/de22f7ed7caac82bf087262ecfb9d38ee75fd8773de37004b00611098383ff84",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000002362/e51635bf5a1cb9c2983172d91842f981d1a9847cd625f0530be2f32c4bbfc45c",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000002362/241ae04ec838e47a55c7501b437f672a17923bb410260f91309b33bf785dde62",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000002362/d3fa200d7843864f5a7d58804c31b0e00ffefb90ef5bc72924391af5c4901b15",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000002362/36bb365588794302082cf33788bb7291763e81ce4290bc49c3f1d658674f58eb",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000002362/44aa7ae1f7c9849e992d559184e4726260896efeea1977a3797ef1b5d3268003",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000002362/a061250cc73e15631fff8f3b812cf8e5624de51368961cb5efd05680e5ac9d61",
               "resourceType": "image",
               "type": "upload"
             }
@@ -8486,165 +8497,6 @@
             }
           ]
         },
-        "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "2wcgunipfqkNf5lLszuJ1n",
-          "locale": "pt_BR",
-          "label": "Conteúdo Sexual",
-          "type": "CONTENT_DESCRIPTOR"
-        },
-        "Product:{\"sku\":\"7100094450\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Já disponivel"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"24uuBIBLmgMf3GWO9Ezg7W\",\"locale\":\"pt_BR\"}"
-          },
-          "demoNsuid": "70030000022967",
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "pt_BR",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "DELTARUNE",
-          "nsuid": "70010000094450",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 119,
-            "finalPrice": 119,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000094450/69a9b5c218fe9b06f7fca6c4a1a9f7344f40ac584997a0abe772bf80281ef999",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/3d64ae29711e40feaf65d3148e2a46cf_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2025-06-04T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100094450",
-          "softwarePublisher": "8-4",
-          "softwareDeveloper": "8-4",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "PIXEL_ART",
-                "label": "Pixel art"
-              },
-              {
-                "__typename": "Tag",
-                "code": "MYSTERY",
-                "label": "Resolução de enigmas"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ROLE_PLAYING",
-                "label": "RPG"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Jogos"
-          },
-          "urlKey": "deltarune-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000094450/Video/4cf20dec41dd25e3164228ccd0d3b4b8883fdce2af367e1be329734f597f9307",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000094450/84094bafd25c11dcd1027d098e7bae6c7e07ea1fc7a06b68dc5b0d45980f75c6",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000094450/000e94c4f2b5dc2d6948e28699d8198ee33ccbf077ebd751b5d78eea0efac6b7",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000094450/4b7e7f7a9d61a3d3316b2c7ea652f9557fe74392713f3332159e65e9be888b0a",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000094450/6d81733d47006e1759ace5890c5f18566655e8b7af63883c07842c6713337e89",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000094450/45dbbc73dc357ee838b6037bf3ae7ad8c72c10e5d190fd2163a4e3d284456f73",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000094450/92710ee3b5a66a1f0cb433643568e8727c3d40576a1bdcd10b5f10d6a9e0c640",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "Product:{\"sku\":\"7100104137\"}": {
           "__typename": "Product",
           "availability": [
@@ -8813,6 +8665,165 @@
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch2/70010000104137/073c73d6b304b848627a7c04bdee0ef2ef54c96806e88daf19d4947df8f7e875",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "2wcgunipfqkNf5lLszuJ1n",
+          "locale": "pt_BR",
+          "label": "Conteúdo Sexual",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "Product:{\"sku\":\"7100094450\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"24uuBIBLmgMf3GWO9Ezg7W\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": "70030000022967",
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": null,
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "DELTARUNE",
+          "nsuid": "70010000094450",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": false,
+            "regularPrice": 119,
+            "finalPrice": 119,
+            "pricePerUnit": null,
+            "percentOff": 0,
+            "amountOff": 0
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000094450/69a9b5c218fe9b06f7fca6c4a1a9f7344f40ac584997a0abe772bf80281ef999",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/3d64ae29711e40feaf65d3148e2a46cf_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2025-06-04T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100094450",
+          "softwarePublisher": "8-4",
+          "softwareDeveloper": "8-4",
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "PIXEL_ART",
+                "label": "Pixel art"
+              },
+              {
+                "__typename": "Tag",
+                "code": "MYSTERY",
+                "label": "Resolução de enigmas"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "RPG"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "deltarune-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000094450/Video/4cf20dec41dd25e3164228ccd0d3b4b8883fdce2af367e1be329734f597f9307",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000094450/84094bafd25c11dcd1027d098e7bae6c7e07ea1fc7a06b68dc5b0d45980f75c6",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000094450/000e94c4f2b5dc2d6948e28699d8198ee33ccbf077ebd751b5d78eea0efac6b7",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000094450/4b7e7f7a9d61a3d3316b2c7ea652f9557fe74392713f3332159e65e9be888b0a",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000094450/6d81733d47006e1759ace5890c5f18566655e8b7af63883c07842c6713337e89",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000094450/45dbbc73dc357ee838b6037bf3ae7ad8c72c10e5d190fd2163a4e3d284456f73",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000094450/92710ee3b5a66a1f0cb433643568e8727c3d40576a1bdcd10b5f10d6a9e0c640",
               "resourceType": "image",
               "type": "upload"
             }
@@ -9009,7 +9020,7 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100072191\"}": {
+        "Product:{\"sku\":\"7100119859\"}": {
           "__typename": "Product",
           "availability": [
             "Já disponivel"
@@ -9017,13 +9028,13 @@
           "color": null,
           "contentDescriptors": [
             {
-              "__ref": "ContentDescriptor:{\"id\":\"5dERYQhJyGsSv8Y71DP7zG\",\"locale\":\"pt_BR\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"B7VGLfMrLz7uiUUSeJRd4\",\"locale\":\"pt_BR\"}"
             }
           ],
           "contentRating": {
             "__ref": "ContentRating:{\"id\":\"iUuAOjCUcLd4OIchPuRmz\",\"locale\":\"pt_BR\"}"
           },
-          "demoNsuid": "70030000020883",
+          "demoNsuid": "70030000025522",
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
@@ -9038,12 +9049,12 @@
           "locale": "pt_BR",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Mario vs. Donkey Kong™",
-          "nsuid": "70010000072191",
+          "name": "Yoshi™ and the Mysterious Book",
+          "nsuid": "70010000119859",
           "platform": {
             "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
           },
           "platinumPoints": null,
           "prePurchase": null,
@@ -9051,33 +9062,33 @@
             "__typename": "Prices",
             "currency": "BRL",
             "discounted": false,
-            "regularPrice": 279.9,
-            "finalPrice": 279.9,
+            "regularPrice": 329.9,
+            "finalPrice": 329.9,
             "pricePerUnit": null,
             "percentOff": 0,
             "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000072191/05102baf2f626356a90ff1aacba179a7f1891f8adfab7637a42bae60cacb7e66",
+            "publicId": "store/software/switch2/70010000119859/d0003240b42025831091dc83ebf59654a31c5ab1513a460122349787f08db007",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/343c3ae97ffb4e0e9f558b45fdb2ee8e_1024",
+            "publicId": "store/software/switch2/70010000119859/9e324a77ca7fd45cc5f96ab8ae9131b7b09e0984cb744adbbdea6af850eb3baa",
             "resourceType": "image",
-            "type": "fetch"
+            "type": "upload"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2024-02-16T00:00:00.000Z",
+          "releaseDate": "2026-05-21T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100072191",
+          "sku": "7100119859",
           "softwarePublisher": "Nintendo",
           "softwareDeveloper": null,
           "tags": {
@@ -9085,8 +9096,8 @@
             "features": [
               {
                 "__typename": "Tag",
-                "code": "DIFFICULTY_LEVEL",
-                "label": "Escolha a dificuldade"
+                "code": "JUMPING",
+                "label": "Plataformas"
               }
             ],
             "genres": [
@@ -9097,82 +9108,71 @@
               },
               {
                 "__typename": "Tag",
-                "code": "PUZZLE",
-                "label": "Quebra-cabeça"
+                "code": "ADVENTURE",
+                "label": "Aventura"
               }
             ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "SHARING",
-                "label": "Jogue junto em um console"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Para curtir com uma turma"
-              }
-            ]
+            "waysToPlay": []
           },
           "topLevelCategory": {
             "__typename": "TopLevelCategory",
             "code": "GAMES",
             "label": "Jogos"
           },
-          "urlKey": "mario-vs-donkey-kong-switch",
+          "urlKey": "yoshi-and-the-mysterious-book-switch-2",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000072191/Video/cc44d2aa8e0b393e275b6c1f585b3738fc69f780158cd5c8c4aeb2fb355d0845",
+              "publicId": "/store/software/switch2/70010000119859/Video/64f4d239823f1b0ed7a196b46de831480ec2c53b7188c5b37e7e2555eaf228a9",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000072191/Video/dde17741969f028593338df8eb56523a63fefb20d712d24c7af75dcdf0145ead",
+              "publicId": "/store/software/switch2/70010000119859/Video/a33fb1de14569716827b2a0d0c6df753014a28a2a0b12b10b6e7eecf0e9c7224",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000072191/Video/a69858e695152cabc2960c86be414bff8f27197fe7c7f10ce00b6fccd482c890",
+              "publicId": "/store/software/switch2/70010000119859/Video/43f96d714dfe4bdb1e1819ccd7ed211bfe0d8192d9bf6e59133966e6460632fb",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000072191/f1b4785bcc442c5817427defebb9d98ab73838685b54ac5a13bfaefe5aba8013",
+              "publicId": "store/software/switch2/70010000119859/b85301d5f8074b6db36ba928328807c7467ddde8badc7ed51aa311a430d567ee",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000072191/aba6bff3d9ed7f28faf4084fa9a5819fad427ee2e3c293ba43ad95f8ab30bdd1",
+              "publicId": "store/software/switch2/70010000119859/7f0de9f8889db511aa981af5d4178ff45f699b9300d25da9bc159c75d02e1ac2",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000072191/21876b9547f4851156094dd786bbba491ee05e39819aa994ea2ab69925e6a202",
+              "publicId": "store/software/switch2/70010000119859/2311b4f5d1677216b43119f5a93401106bb7bb54f79a410d49bd19db26e04a91",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000072191/387f623e74f4763ddebbebf0f8b884a80f02b4112d9de06377fc8718177d3316",
+              "publicId": "store/software/switch2/70010000119859/3cd2c76cb77f84961ed3b06715cdf146699567bfbdd70e2642c6d3a6067fca3c",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000072191/7d5a6f196c7b74134c1d94a536800832e395810ec170df62ec08e6f3c6eaeaea",
+              "publicId": "store/software/switch2/70010000119859/333f60ea97cad95f4b10315037e35bb0ad92202f34117fe965857cc55f07083f",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000072191/40568c3fcd39ec53006044fb302d66d233c8d972b675ef6d8316d5c73eb7fa26",
+              "publicId": "store/software/switch2/70010000119859/832b9b2dc9a5fda1252d9247c9aa7b3db28ba7712dd2f4b3a226bc9eba54e717",
               "resourceType": "image",
               "type": "upload"
             }
@@ -9351,10 +9351,10 @@
               "__ref": "Product:{\"sku\":\"7100072954\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100045649\"}"
+              "__ref": "Product:{\"sku\":\"7100002362\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100002362\"}"
+              "__ref": "Product:{\"sku\":\"7100045649\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100034635\"}"
@@ -9369,16 +9369,16 @@
               "__ref": "Product:{\"sku\":\"7100041267\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100094450\"}"
+              "__ref": "Product:{\"sku\":\"7100104137\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100104137\"}"
+              "__ref": "Product:{\"sku\":\"7100094450\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100058468\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100072191\"}"
+              "__ref": "Product:{\"sku\":\"7100119859\"}"
             }
           ],
           "countryOfOrigin": null,
