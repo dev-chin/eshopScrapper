@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -2464,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
+              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
               "richText": null
             }
           ],
@@ -2592,7 +2603,7 @@
             "@type": "Offer",
             "url": "/pt-br/store/products/pixel-cross-stitch-color-by-number-seasons-collection-switch/",
             "priceCurrency": "BRL",
-            "price": "22.22",
+            "price": "44.44",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -3227,9 +3238,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 44.44,
-            "finalPrice": 22.22,
+            "finalPrice": 44.44,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3290,8 +3301,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000098683&v_loggedin=false&v_currency=BRL&v_price=22.22&v_country=BR",
-            "discountPriceEnd": "2026-11-23T07:59:59Z"
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000098683&v_loggedin=false&v_currency=BRL&v_price=44.44&v_country=BR",
+            "discountPriceEnd": null
           },
           "exclusive": null,
           "facets": {
@@ -3433,6 +3444,23 @@
                 }
               ],
               "product": {
+                "__ref": "Product:{\"sku\":\"7700029113\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
                 "__ref": "Product:{\"sku\":\"7700037360\"}"
               }
             },
@@ -3451,23 +3479,6 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700032303\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
-                "__ref": "Product:{\"sku\":\"7700029113\"}"
               }
             },
             {
@@ -3670,6 +3681,44 @@
             "label": "Jogos"
           }
         },
+        "Product:{\"sku\":\"7700029113\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000029113",
+          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 1",
+          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "pt_BR",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": true,
+            "regularPrice": 46.45,
+            "finalPrice": 23.22,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000029113/bef9daff63003c4360a0c36fbf5ea5aa0fd4eb508cb212e58dd7f89aa4dfc3a2"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700029113",
+          "url({\"relative\":true})": "/pt-br/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
         "Product:{\"sku\":\"7700037360\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3688,9 +3737,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 62.08,
-            "finalPrice": 31.04,
+            "finalPrice": 62.08,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3726,9 +3775,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 52.11,
-            "finalPrice": 26.05,
+            "finalPrice": 52.11,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3739,44 +3788,6 @@
           "soldOutPermanent": null,
           "sku": "7700032303",
           "url({\"relative\":true})": "/pt-br/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-3-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
-        "Product:{\"sku\":\"7700029113\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000029113",
-          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 1",
-          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "pt_BR",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 46.45,
-            "finalPrice": 46.45,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000029113/bef9daff63003c4360a0c36fbf5ea5aa0fd4eb508cb212e58dd7f89aa4dfc3a2"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700029113",
-          "url({\"relative\":true})": "/pt-br/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -3802,9 +3813,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 54.93,
-            "finalPrice": 54.93,
+            "finalPrice": 27.46,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3954,9 +3965,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 68.52,
-            "finalPrice": 68.52,
+            "finalPrice": 34.26,
             "pricePerUnit": null
           },
           "productImage": {
