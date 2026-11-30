@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -2464,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
+              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
               "richText": null
             }
           ],
@@ -3374,7 +3385,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700037111\"}"
+                "__ref": "Product:{\"sku\":\"7700036901\"}"
               }
             },
             {
@@ -3391,7 +3402,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700036901\"}"
+                "__ref": "Product:{\"sku\":\"7700037111\"}"
               }
             },
             {
@@ -3545,9 +3556,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 183.07,
-            "finalPrice": 183.07,
+            "finalPrice": 91.53,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3641,44 +3652,6 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700037111\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000037111",
-          "name": "Cipheur - Season 6",
-          "urlKey": "cipheur-season-6-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_MX",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "MXN",
-            "discounted": true,
-            "regularPrice": 216.15,
-            "finalPrice": 108.07,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000037111/78a9c24be907125ea061fe3d0c94d795ed3d149f71ed52d9941ae3b76dc2cab8"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700037111",
-          "url({\"relative\":true})": "/es-mx/store/products/cipheur-season-6-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700036901\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3717,6 +3690,44 @@
             "waysToPlay": []
           }
         },
+        "Product:{\"sku\":\"7700037111\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000037111",
+          "name": "Cipheur - Season 6",
+          "urlKey": "cipheur-season-6-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_MX",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "MXN",
+            "discounted": true,
+            "regularPrice": 216.15,
+            "finalPrice": 108.07,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000037111/78a9c24be907125ea061fe3d0c94d795ed3d149f71ed52d9941ae3b76dc2cab8"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700037111",
+          "url({\"relative\":true})": "/es-mx/store/products/cipheur-season-6-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
         "Product:{\"sku\":\"7700030197\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3735,9 +3746,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 177.4,
-            "finalPrice": 88.7,
+            "finalPrice": 177.4,
             "pricePerUnit": null
           },
           "productImage": {
