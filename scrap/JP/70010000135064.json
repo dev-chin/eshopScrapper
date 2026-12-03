@@ -1,5 +1,5 @@
 {
-  "__INITIAL_CORRELATION_ID__": "a602d3d8bf6a1d54-NRT",
+  "__INITIAL_CORRELATION_ID__": "a64382ea4bde966c-KIX",
   "__CONFIG__": {
     "app": {
       "url": {
@@ -74,7 +74,8 @@
     "ssrOnly": [
       "ssr.js",
       "ssr.js.map",
-      "node_modules/**/*.*"
+      "node_modules/**/*.*",
+      "config/**/*.*"
     ],
     "ssrShared": [
       "static/ico/favicon.ico",
@@ -510,7 +511,7 @@
               "isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505851,
+            "dataUpdatedAt": 1796310765389,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -561,7 +562,7 @@
               }
             ],
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505871,
+            "dataUpdatedAt": 1796310765406,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -637,7 +638,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505874,
+            "dataUpdatedAt": 1796310765410,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -748,38 +749,6 @@
                           "components": [
                             {
                               "data": {
-                                "featureAlt": "ぽこあポケモン",
-                                "featureDesc": "『ぽこ あ ポケモン エキスパンションパス』の第1弾「ブクブクうみぞこの街」配信中",
-                                "featureImage": {
-                                  "_type": "Image",
-                                  "focalPoint": {
-                                    "_type": "Imagefocalpoint",
-                                    "x": 0.25,
-                                    "y": 0.71
-                                  },
-                                  "metaData": {
-                                    "_type": "Imagemetadata",
-                                    "height": 1080,
-                                    "width": 1920
-                                  },
-                                  "url": "https://store-jp.nintendo.com/on/demandware.static/-/Library-Sites-MNSSharedLibrary/ja_JP/dw8fade010/ソフト単品/20261124_PocoaPokemon_1.jpg"
-                                },
-                                "featureID": "feature_pocoapokemon"
-                              },
-                              "embedded": false,
-                              "fragment": false,
-                              "id": "f9620d8292776f0fdb760c91ff",
-                              "localized": true,
-                              "typeId": "pwa_assets.footerFeatureBannerToFeaturePage",
-                              "visible": true
-                            }
-                          ],
-                          "id": "banner3"
-                        },
-                        {
-                          "components": [
-                            {
-                              "data": {
                                 "featureAlt": "ゼルダ",
                                 "featureDesc": "Nintendo Switch 2 で蘇る 『ゼルダの伝説 時のオカリナ』",
                                 "featureImage": {
@@ -806,6 +775,38 @@
                               "visible": true
                             }
                           ],
+                          "id": "banner3"
+                        },
+                        {
+                          "components": [
+                            {
+                              "data": {
+                                "featureAlt": "Paidy",
+                                "featureDesc": "【12/20(日) 23:59まで】 あと払い（ペイディ） キャッシュバックキャンペーン開催中",
+                                "featureImage": {
+                                  "_type": "Image",
+                                  "focalPoint": {
+                                    "_type": "Imagefocalpoint",
+                                    "x": 0.5,
+                                    "y": 0.5
+                                  },
+                                  "metaData": {
+                                    "_type": "Imagemetadata",
+                                    "height": 1080,
+                                    "width": 1920
+                                  },
+                                  "url": "https://store-jp.nintendo.com/on/demandware.static/-/Library-Sites-MNSSharedLibrary/ja_JP/dw5743d5ca/支払い方法関係/261201_ペイディキャッシュバック.png"
+                                },
+                                "featureID": "feature_paidycashback_campaign"
+                              },
+                              "embedded": false,
+                              "fragment": false,
+                              "id": "e7a1f69de1c7afe8cbe29df9d3",
+                              "localized": true,
+                              "typeId": "pwa_assets.footerFeatureBannerToFeaturePage",
+                              "visible": true
+                            }
+                          ],
                           "id": "banner4"
                         }
                       ],
@@ -820,7 +821,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505875,
+            "dataUpdatedAt": 1796310765405,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -853,7 +854,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505818,
+            "dataUpdatedAt": 1796310765327,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -1666,6 +1667,10 @@
                   "label": "Blue Volcano"
                 },
                 {
+                  "id": "BLUFF Game Lab",
+                  "label": "BLUFF Game Lab"
+                },
+                {
                   "id": "Blumhouse Games",
                   "label": "Blumhouse Games"
                 },
@@ -2054,6 +2059,10 @@
                   "label": "Coconut Island Games"
                 },
                 {
+                  "id": "codeArts",
+                  "label": "codeArts"
+                },
+                {
                   "id": "Code Horizon",
                   "label": "Code Horizon"
                 },
@@ -2128,6 +2137,10 @@
                 {
                   "id": "Coredump",
                   "label": "Coredump"
+                },
+                {
+                  "id": "Corina Machidon",
+                  "label": "Corina Machidon"
                 },
                 {
                   "id": "Corvostudio di Amadei Marco",
@@ -2586,6 +2599,10 @@
                   "label": "DreadXP"
                 },
                 {
+                  "id": "Dream Builder Studios",
+                  "label": "Dream Builder Studios"
+                },
+                {
                   "id": "Dreamhaven",
                   "label": "Dreamhaven"
                 },
@@ -2728,6 +2745,10 @@
                 {
                   "id": "Emma Franklin",
                   "label": "Emma Franklin"
+                },
+                {
+                  "id": "Encircle Games",
+                  "label": "Encircle Games"
                 },
                 {
                   "id": "Endflame",
@@ -3350,6 +3371,10 @@
                   "label": "Giant Network"
                 },
                 {
+                  "id": "Giant Squid",
+                  "label": "Giant Squid"
+                },
+                {
                   "id": "GIANTS Software",
                   "label": "GIANTS Software"
                 },
@@ -3824,10 +3849,6 @@
                 {
                   "id": "ILLAM",
                   "label": "ILLAM"
-                },
-                {
-                  "id": "IllFonic",
-                  "label": "IllFonic"
                 },
                 {
                   "id": "IlluminationGames",
@@ -4818,6 +4839,10 @@
                   "label": "Mito Games"
                 },
                 {
+                  "id": "Mixed Realms",
+                  "label": "Mixed Realms"
+                },
+                {
                   "id": "miyu.works",
                   "label": "miyu.works"
                 },
@@ -5250,10 +5275,6 @@
                   "label": "ODDCADIA"
                 },
                 {
-                  "id": "Oddi Tycoon",
-                  "label": "Oddi Tycoon"
-                },
-                {
                   "id": "OddOneGames",
                   "label": "OddOneGames"
                 },
@@ -5268,6 +5289,10 @@
                 {
                   "id": "offbrand games",
                   "label": "offbrand games"
+                },
+                {
+                  "id": "Off-Peak Engineer",
+                  "label": "Off-Peak Engineer"
                 },
                 {
                   "id": "Ogre Pixel",
@@ -5536,6 +5561,10 @@
                 {
                   "id": "PICO PARK",
                   "label": "PICO PARK"
+                },
+                {
+                  "id": "Pigeon-G",
+                  "label": "Pigeon-G"
                 },
                 {
                   "id": "Pikii",
@@ -6918,6 +6947,10 @@
                   "label": "Supergonk"
                 },
                 {
+                  "id": "Supernature Studio",
+                  "label": "Supernature Studio"
+                },
+                {
                   "id": "SUPER PICKLE GAMES",
                   "label": "SUPER PICKLE GAMES"
                 },
@@ -7702,6 +7735,10 @@
                   "label": "Wild Fields"
                 },
                 {
+                  "id": "Wildfire Games",
+                  "label": "Wildfire Games"
+                },
+                {
                   "id": "Wild River Games",
                   "label": "Wild River Games"
                 },
@@ -8112,6 +8149,10 @@
                 {
                   "id": "エイチユーピーゲームズ",
                   "label": "エイチユーピーゲームズ"
+                },
+                {
+                  "id": "エイミング",
+                  "label": "エイミング"
                 },
                 {
                   "id": "エインシャント",
@@ -8594,6 +8635,10 @@
                   "label": "トイボックス"
                 },
                 {
+                  "id": "ドッグハウルゲームズ",
+                  "label": "ドッグハウルゲームズ"
+                },
+                {
                   "id": "トムクリエイト",
                   "label": "トムクリエイト"
                 },
@@ -9026,6 +9071,10 @@
                   "label": "ロケットスタジオ"
                 },
                 {
+                  "id": "ロジカルビート",
+                  "label": "ロジカルビート"
+                },
+                {
                   "id": "ロブスタジオ",
                   "label": "ロブスタジオ"
                 },
@@ -9217,7 +9266,7 @@
               "c_isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505876,
+            "dataUpdatedAt": 1796310765419,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -9405,7 +9454,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505875,
+            "dataUpdatedAt": 1796310765413,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -14228,6 +14277,20 @@
                 {
                   "type": 0,
                   "value": "+ 【ギフトセット】『ゼルダの伝説 時のオカリナ』"
+                }
+              ],
+              "nintendoHoliday.zelda.titleSetProduct.name": [
+                {
+                  "type": 0,
+                  "value": "『ゼルダの伝説 時のオカリナ』"
+                },
+                {
+                  "type": 1,
+                  "value": "br"
+                },
+                {
+                  "type": 0,
+                  "value": "+ ゼルダの伝説 40周年 アニバーサリーセット"
                 }
               ],
               "nintendoTokyo.about.heading": [
@@ -21015,7 +21078,7 @@
               ]
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505821,
+            "dataUpdatedAt": 1796310765330,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21041,8 +21104,8 @@
               "isPageNotFound": false,
               "isNoIndex": false,
               "title": "星のカービィ ワールドビヨンド",
-              "description": "ダウンロード版",
-              "image": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwe170cbd8/products/D70010000135064/heroBanner/1a16667ff19a4c1149f7ee53a55b13c47c2bffe2e9ddbe191fbd81f9a4a1320b.jpg",
+              "description": "ダウンロード版、パッケージ版",
+              "image": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw7edf19fc/products/D70010000135064/heroBanner/3c99048380e6145204fe3ecb54f61c0b4a01f395efd7ab6ce81f85aed005da80.jpg",
               "twitterCard": "summary_large_image",
               "productList": {
                 "mainCategoryId": "",
@@ -21056,7 +21119,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505855,
+            "dataUpdatedAt": 1796310765383,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21082,8 +21145,8 @@
                   "images": [
                     {
                       "alt": "星のカービィ ワールドビヨンド",
-                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwe170cbd8/products/D70010000135064/heroBanner/1a16667ff19a4c1149f7ee53a55b13c47c2bffe2e9ddbe191fbd81f9a4a1320b.jpg",
-                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwe170cbd8/products/D70010000135064/heroBanner/1a16667ff19a4c1149f7ee53a55b13c47c2bffe2e9ddbe191fbd81f9a4a1320b.jpg",
+                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw7edf19fc/products/D70010000135064/heroBanner/3c99048380e6145204fe3ecb54f61c0b4a01f395efd7ab6ce81f85aed005da80.jpg",
+                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw7edf19fc/products/D70010000135064/heroBanner/3c99048380e6145204fe3ecb54f61c0b4a01f395efd7ab6ce81f85aed005da80.jpg",
                       "title": "星のカービィ ワールドビヨンド"
                     }
                   ],
@@ -21099,32 +21162,32 @@
                     },
                     {
                       "alt": "星のカービィ ワールドビヨンド",
-                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0947583b/products/D70010000135064/screenShot/5ef3464960864692cb40b7a79480c715f78aadab3345e4049e42e6002d0e69f2.jpg",
-                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0947583b/products/D70010000135064/screenShot/5ef3464960864692cb40b7a79480c715f78aadab3345e4049e42e6002d0e69f2.jpg",
+                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw267e04c4/products/D70010000135064/screenShot/972e7a3f962a773cc760b54a8309f9389c01698536678bcccc75cbf4d3e47376.jpg",
+                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw267e04c4/products/D70010000135064/screenShot/972e7a3f962a773cc760b54a8309f9389c01698536678bcccc75cbf4d3e47376.jpg",
                       "title": "星のカービィ ワールドビヨンド"
                     },
                     {
                       "alt": "星のカービィ ワールドビヨンド",
-                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw21457aa3/products/D70010000135064/screenShot/833c55f95c29d8cb443278d7d8d976496990ce9b7f42653bddc67818219e7b81.jpg",
-                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw21457aa3/products/D70010000135064/screenShot/833c55f95c29d8cb443278d7d8d976496990ce9b7f42653bddc67818219e7b81.jpg",
+                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw29d3a5c4/products/D70010000135064/screenShot/697f3c6057a0e4e87f0e12156415f8f0b7e7f3682a701ad19d1e22ffc6517169.jpg",
+                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw29d3a5c4/products/D70010000135064/screenShot/697f3c6057a0e4e87f0e12156415f8f0b7e7f3682a701ad19d1e22ffc6517169.jpg",
                       "title": "星のカービィ ワールドビヨンド"
                     },
                     {
                       "alt": "星のカービィ ワールドビヨンド",
-                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw597b9336/products/D70010000135064/screenShot/f72659af7f222e1d8cf3c3f59e6df2afe3efa5fefa49c18aec6d5fd8bd0d66f1.jpg",
-                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw597b9336/products/D70010000135064/screenShot/f72659af7f222e1d8cf3c3f59e6df2afe3efa5fefa49c18aec6d5fd8bd0d66f1.jpg",
+                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd0e86564/products/D70010000135064/screenShot/28200a78454932f8fd70a2a2880d3f3b50a639f1504479df9b498cc646c8e8fe.jpg",
+                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd0e86564/products/D70010000135064/screenShot/28200a78454932f8fd70a2a2880d3f3b50a639f1504479df9b498cc646c8e8fe.jpg",
                       "title": "星のカービィ ワールドビヨンド"
                     },
                     {
                       "alt": "星のカービィ ワールドビヨンド",
-                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw12491924/products/D70010000135064/screenShot/00a4b013255a3cb3273a3eff322a1e63face5d39086545fa11d89eddd144ee6f.jpg",
-                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw12491924/products/D70010000135064/screenShot/00a4b013255a3cb3273a3eff322a1e63face5d39086545fa11d89eddd144ee6f.jpg",
+                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5acd6dde/products/D70010000135064/screenShot/5d4faef0c0611641a23223c121ae963aed3fcde6696ef664268681ff406bbf9b.jpg",
+                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5acd6dde/products/D70010000135064/screenShot/5d4faef0c0611641a23223c121ae963aed3fcde6696ef664268681ff406bbf9b.jpg",
                       "title": "星のカービィ ワールドビヨンド"
                     },
                     {
                       "alt": "星のカービィ ワールドビヨンド",
-                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9311fc4f/products/D70010000135064/screenShot/e7bdd5ae337c36e2df19f379561b3a2a9d73293edc8d61bc0384a0488b03ef04.jpg",
-                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9311fc4f/products/D70010000135064/screenShot/e7bdd5ae337c36e2df19f379561b3a2a9d73293edc8d61bc0384a0488b03ef04.jpg",
+                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw62de1f11/products/D70010000135064/screenShot/c2a6243e9a3e81c597c0f4d05423e0f9996d2e903542b33bc11f14bdd8c2e57b.jpg",
+                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw62de1f11/products/D70010000135064/screenShot/c2a6243e9a3e81c597c0f4d05423e0f9996d2e903542b33bc11f14bdd8c2e57b.jpg",
                       "title": "星のカービィ ワールドビヨンド"
                     }
                   ],
@@ -21134,8 +21197,8 @@
                   "images": [
                     {
                       "alt": "星のカービィ ワールドビヨンド",
-                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd198557a/products/D70010000135064/squareHeroBanner/de0a69b65f637dd5388d8b4631c580298d7a6ff3f4c4c24fdf00e89070e3a906.jpg",
-                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd198557a/products/D70010000135064/squareHeroBanner/de0a69b65f637dd5388d8b4631c580298d7a6ff3f4c4c24fdf00e89070e3a906.jpg",
+                      "disBaseLink": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw275c4f61/products/D70010000135064/squareHeroBanner/b07dd21fa0bdd0f0fbd3e13f397f08cfd33c02104aceb8bf9f82835624cd49a6.jpg",
+                      "link": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw275c4f61/products/D70010000135064/squareHeroBanner/b07dd21fa0bdd0f0fbd3e13f397f08cfd33c02104aceb8bf9f82835624cd49a6.jpg",
                       "title": "星のカービィ ワールドビヨンド"
                     }
                   ],
@@ -21143,33 +21206,39 @@
                 }
               ],
               "inventory": {
-                "ats": 0,
+                "ats": 9764,
                 "backorderable": false,
                 "id": "mns_inventory_list",
                 "orderable": true,
                 "preorderable": false,
                 "stockLevel": 999999
               },
-              "longDescription": "◆目の前に広がる3Dのフィールドを自由に冒険\n草原や滝など、さまざまな景色が広がる3Dのフィールドを、カービィならではのコピー能力やアクションで、思いのままに冒険できます。\n\n◆コピー能力で世界を駆けめぐる\nコピー能力がパワーアップし、移動やジャンプ、滑空といったアクションができるようになりました。\nカッターに乗ってフィールドを高速で駆け抜けたり、ソードを突き刺して木のぼりしたり、ボムの爆風で大ジャンプしたり。コピー能力の特徴を活かした多彩なアクションで、世界を縦横無尽に駆けめぐります。\n\n◆フシギな少女\nデデデ大王に捕らわれていたフシギな少女。彼女は何者なのでしょうか。カービィが手にした力と、何か関係があるのでしょうか。\n\n◆謎の壁の先には何が……\nデデデ大王が吹っ飛んで、突然空にあいた大きな穴。カービィたちが向かった先には、巨大な壁が立ちはだかっていました。なぜこんなところに壁があるのか。そして壁の向こう側でカービィを待ち受けるものとは……。",
+              "longDescription": "フシギな少女「セレシア」と出会ったカービィ。平和だと思っていた「プププランド」が、巨大な壁に囲まれていたことを知らされます。壁の外には、星のチカラを狙う勢力によって荒廃した世界が広がっていました……。「ポップスター」を救うため、カービィはセレシアとともに旅立ちます。\n\n◆3Dのフィールドを自由に冒険\n草原や荒野、大海原など、さまざまな景色が広がる3Dのフィールドを、カービィならではのコピー能力やアクションで、思いのままに冒険できます。\n\n◆コピー能力で世界を駆けめぐる\nカッターに乗ってフィールドを高速で駆け抜けたり、ソードを突き刺して木のぼりしたり、ボムの爆風で大ジャンプしたり。パワーアップしたコピー能力をとっかえひっかえしながら、世界を縦横無尽に駆けめぐります。\n\n◆スターエナジー能力で道を切り開く\n星のチカラによってコピー能力が「スターエナジー能力」に覚醒。ダイナミックなアクションで敵をなぎ倒し、圧倒的なパワーで世界を隔てる壁をも破壊します。",
               "manufacturerName": "任天堂",
               "master": {
                 "masterId": "D70010000135064",
-                "orderable": true
+                "orderable": true,
+                "price": 8980
               },
               "minOrderQuantity": 1,
               "name": "星のカービィ ワールドビヨンド",
+              "price": 8980,
+              "priceMax": 9980,
+              "pricePerUnit": 8980,
+              "pricePerUnitMax": 9980,
               "primaryCategoryId": "software",
               "productPromotions": [
                 {
                   "promotionId": "FreeShippingForOrder5500"
                 }
               ],
-              "shortDescription": "「星のカービィ」シリーズ完全新作がNintendo Switch 2に登場",
+              "shortDescription": "カービィ、世界を超える冒険へ",
               "slugUrl": "https://store-jp.nintendo.com/list/software/D70010000135064.html",
               "stepQuantity": 1,
               "type": {
                 "master": true
               },
+              "unitQuantity": 0,
               "validFrom": {
                 "default": "2026-09-09T15:00:00.000Z"
               },
@@ -21177,9 +21246,21 @@
                 {
                   "name": "星のカービィ ワールドビヨンド",
                   "orderable": true,
+                  "price": 8980,
                   "productId": "70010000135064",
                   "variationValues": {
                     "color": "10010101",
+                    "size": "NONENONE",
+                    "localVariation": "1"
+                  }
+                },
+                {
+                  "name": "星のカービィ ワールドビヨンド",
+                  "orderable": true,
+                  "price": 9980,
+                  "productId": "POT_P_AAMQA_JPN",
+                  "variationValues": {
+                    "color": "10010102",
                     "size": "NONENONE",
                     "localVariation": "1"
                   }
@@ -21194,6 +21275,11 @@
                       "name": "ダウンロード版",
                       "orderable": true,
                       "value": "10010101"
+                    },
+                    {
+                      "name": "パッケージ版",
+                      "orderable": true,
+                      "value": "10010102"
                     }
                   ]
                 },
@@ -21226,33 +21312,40 @@
               "c_canDisplayPage": true,
               "c_canShipment": false,
               "c_deviceType": "BEE",
+              "c_expectedOnlinePrices": 8980,
               "c_formCode": "P",
               "c_goldPointBasePrice": 0,
               "c_groupCode": "BEE_P_AAMQ",
-              "c_hasNSOSupported": false,
+              "c_hasNSOSupported": true,
               "c_hasTrial": false,
               "c_hideEinstein": false,
               "c_initialCode": "AAMQA",
               "c_isClassicGame": false,
               "c_isExClassicGame": false,
               "c_isMembershipProductTrial": false,
-              "c_isNSOSupported": false,
+              "c_isNSOSupported": true,
               "c_isProductTrial": false,
-              "c_keyword": "カービー kirby",
+              "c_keyword": "カービー kirby 星のカービィワールドビヨンド 星のカービーワールドビヨンド",
               "c_labelPlatform": "BEE",
-              "c_lastUpdateDate": "2026-09-10",
+              "c_lastUpdateDate": "2026-12-02",
+              "c_networkDescription": "本ソフトは以下の機能に対応しています。\r\n- amiibo",
               "c_offDeviceSalesCountries": [
                 "JP"
               ],
               "c_packagePublisher": "NINTENDO",
               "c_paymentRecipient": "NINTENDO",
+              "c_peripheralDescription": "●以下のコントローラーに対応しています。\n・Nintendo Switch Proコントローラー\n・Nintendo Switch 2 Proコントローラー",
               "c_platform": "BEE_DOWNLOADABLE",
+              "c_playersDescription": "●プレイモードにより、プレイ人数が異なります。\nTVモード：1～2人\nテーブルモード：1～2人\n携帯モード：1人\n\n●おすそわけ通信のプレイ人数は2人までです。",
               "c_productClassCode": "BEE",
               "c_publisher": "NINTENDO",
-              "c_rating": "審査予定(A相当)",
-              "c_ratingId": 9,
+              "c_rating": "A",
+              "c_ratingId": 1,
               "c_ratingSystem": "CERO",
               "c_relatedContents": "[]",
+              "c_roms": [
+                "04003de0222da000"
+              ],
               "c_showWidelyFlag": true,
               "c_softType": "TITLE",
               "c_switchUsableFlagForSearch": false,
@@ -21267,7 +21360,7 @@
               "c_original_variationTypes": [
                 {
                   "id": "70010000135064",
-                  "price": null,
+                  "price": 8980,
                   "variationAttributeName": "ダウンロード版",
                   "isSoldOut": false,
                   "isDigital": true,
@@ -21275,6 +21368,17 @@
                   "variationMasterId": "D70010000135064",
                   "categoryId": "software",
                   "isDefaultProduct": true
+                },
+                {
+                  "id": "POT_P_AAMQA_JPN",
+                  "price": 9980,
+                  "variationAttributeName": "パッケージ版",
+                  "isSoldOut": false,
+                  "isDigital": false,
+                  "regularPriceOnSale": null,
+                  "variationMasterId": "D70010000135064",
+                  "categoryId": "software",
+                  "isDefaultProduct": false
                 }
               ],
               "c_original_variationProducts": [
@@ -21284,14 +21388,24 @@
                   "variationName": "ダウンロード版",
                   "isSoldOut": false,
                   "categoryId": "software",
-                  "isDefaultProduct": true
+                  "isDefaultProduct": true,
+                  "regularPrice": 8980
+                },
+                {
+                  "variationMasterId": "D70010000135064",
+                  "variationProductId": "POT_P_AAMQA_JPN",
+                  "variationName": "パッケージ版",
+                  "isSoldOut": false,
+                  "categoryId": "software",
+                  "isDefaultProduct": false,
+                  "regularPrice": 9980
                 }
               ],
               "c_original_compositions": [
                 {
                   "id": "70010000135064",
                   "type": "BEE",
-                  "price": null,
+                  "price": 8980,
                   "isSoldOut": false,
                   "isDigital": true,
                   "regularPriceOnSale": null,
@@ -21303,12 +21417,12 @@
               ],
               "c_original_nsUid": 70010000135064,
               "c_original_defaultVariationId": "70010000135064",
-              "c_original_heroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwe170cbd8/products/D70010000135064/heroBanner/1a16667ff19a4c1149f7ee53a55b13c47c2bffe2e9ddbe191fbd81f9a4a1320b.jpg?sw=1368&strip=false",
-              "c_original_squareHeroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd198557a/products/D70010000135064/squareHeroBanner/de0a69b65f637dd5388d8b4631c580298d7a6ff3f4c4c24fdf00e89070e3a906.jpg?sw=990&strip=false",
+              "c_original_heroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw7edf19fc/products/D70010000135064/heroBanner/3c99048380e6145204fe3ecb54f61c0b4a01f395efd7ab6ce81f85aed005da80.jpg?sw=1368&strip=false",
+              "c_original_squareHeroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw275c4f61/products/D70010000135064/squareHeroBanner/b07dd21fa0bdd0f0fbd3e13f397f08cfd33c02104aceb8bf9f82835624cd49a6.jpg?sw=990&strip=false",
               "c_original_isTicket": false,
               "c_original_categoryName": "ソフト",
               "c_original_hasInventory": true,
-              "c_original_priceRanges": false,
+              "c_original_priceRanges": true,
               "c_original_normalDeliveryDateTextForProduct": "通常2〜6日後にお届け ※沖縄・一部離島除く",
               "c_original_primaryCategory": "software",
               "c_original_topLevelCategory": "software",
@@ -21316,13 +21430,22 @@
               "c_original_hasInAppPurchase": false,
               "c_original_specification": {
                 "hasBeforeReleaseContent": false,
-                "playMode": [],
-                "players": null,
+                "playMode": [
+                  "3006",
+                  "TV_MODE",
+                  "TABLETOP_MODE",
+                  "HANDHELD_MODE",
+                  "MEMBERSHIP_ONLINE_PLAY",
+                  "3001",
+                  "3002",
+                  "3003"
+                ],
+                "players": "1〜2人",
                 "localCommunication": null,
-                "internetCommunication": null,
-                "depositSaveDataMessage": "対応未定",
+                "internetCommunication": "1人",
+                "depositSaveDataMessage": "対応",
                 "depositSaveDataUnsupported": null,
-                "hasSaveDataSupportedItem": false,
+                "hasSaveDataSupportedItem": true,
                 "hardware": null,
                 "manufacturerName": "任天堂",
                 "supportLanguages": [
@@ -21348,7 +21471,7 @@
                 "CERO": true,
                 "IARC": false
               },
-              "c_original_ratingSystemImageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw21391df7/ratings/CERO/rating/9.svg",
+              "c_original_ratingSystemImageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwead2f02e/ratings/CERO/rating/1.svg",
               "c_original_needsAgeGate": false,
               "c_original_ecBaseURL": "https://ec.nintendo.com",
               "c_original_isSoftTypeTitle": true,
@@ -21361,9 +21484,9 @@
               "c_original_isShowMakerNotices": true,
               "c_original_isIncludeSetContents": false,
               "c_original_canDisplayPdp": true,
-              "c_original_hasNSOSupported": false,
+              "c_original_hasNSOSupported": true,
               "c_original_isTitleBundle": false,
-              "c_original_isSupportedGameChat": false,
+              "c_original_isSupportedGameChat": true,
               "c_original_hasPurchaseLimit": false,
               "c_original_tileData": {
                 "id": "D70010000135064",
@@ -21374,11 +21497,11 @@
                 "productName": "星のカービィ ワールドビヨンド",
                 "displayImages": {
                   "squareHeroBanner": {
-                    "url": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd198557a/products/D70010000135064/squareHeroBanner/de0a69b65f637dd5388d8b4631c580298d7a6ff3f4c4c24fdf00e89070e3a906.jpg?sw=346&strip=false",
+                    "url": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw275c4f61/products/D70010000135064/squareHeroBanner/b07dd21fa0bdd0f0fbd3e13f397f08cfd33c02104aceb8bf9f82835624cd49a6.jpg?sw=346&strip=false",
                     "isNoImage": null
                   },
                   "heroBanner": {
-                    "url": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwe170cbd8/products/D70010000135064/heroBanner/1a16667ff19a4c1149f7ee53a55b13c47c2bffe2e9ddbe191fbd81f9a4a1320b.jpg?sw=550&strip=false",
+                    "url": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw7edf19fc/products/D70010000135064/heroBanner/3c99048380e6145204fe3ecb54f61c0b4a01f395efd7ab6ce81f85aed005da80.jpg?sw=550&strip=false",
                     "isNoImage": null
                   }
                 },
@@ -21388,16 +21511,29 @@
                 "areAllLimited": false,
                 "isCustomizeSwitch": false,
                 "hasCustomizeSwitchInventory": null,
-                "searchPrice": null,
+                "searchPrice": {
+                  "isSale": false,
+                  "isRange": true,
+                  "discountRate": 0,
+                  "sale": {
+                    "value": null,
+                    "isFree": null
+                  },
+                  "regular": {
+                    "value": 8980,
+                    "isFree": null
+                  }
+                },
                 "hasInventory": true,
                 "isPlatinumPointProduct": false,
                 "platinumPoint": false,
-                "softVariations": "ダウンロード版",
+                "softVariations": "ダウンロード版／パッケージ版",
                 "variationMasterId": "D70010000135064",
                 "categoryId": "software",
                 "isDefaultProduct": true,
                 "defaultProductId": "70010000135064",
                 "variationTypes": [
+                  "POT_P_AAMQA_JPN",
                   "70010000135064"
                 ],
                 "isSuper": true,
@@ -21424,10 +21560,11 @@
               "c_original_isUpgrade": false,
               "c_original_upgradeDescription": "",
               "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"}]",
+              "c_original_regularPrice": 8980,
               "c_original_includesSuperPlatform": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505978,
+            "dataUpdatedAt": 1796310765404,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21461,7 +21598,7 @@
               "dummyDeviceId": "00FFDMYS7G2DZVJEUKJ6KEF2QC3BWM"
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505867,
+            "dataUpdatedAt": 1796310765425,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21484,7 +21621,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505817,
+            "dataUpdatedAt": 1796310765326,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21507,7 +21644,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505821,
+            "dataUpdatedAt": 1796310765327,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21530,7 +21667,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505818,
+            "dataUpdatedAt": 1796310765326,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21550,7 +21687,7 @@
           "state": {
             "data": null,
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795632505795,
+            "dataUpdatedAt": 1796310765324,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21571,13 +21708,13 @@
     }
   },
   "Progressive": {
-    "buildOrigin": "/mobify/bundle/1811/",
+    "buildOrigin": "/mobify/bundle/1812/",
     "cacheManifest": {},
     "ssrOptions": {
       "appHostname": "mns-pwa-cc-production.mobify-storefront.com",
       "appOrigin": "https://mns-pwa-cc-production.mobify-storefront.com",
-      "bundleId": "1811",
-      "deployId": "1947206",
+      "bundleId": "1812",
+      "deployId": "1972343",
       "deployTarget": "production",
       "proxyConfigs": []
     }

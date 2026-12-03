@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2581,7 +2581,16 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/simulation-games",
+          "label": "Simulación"
+        },
+        {
+          "url": "/store/games/tags/character-customization-games",
+          "label": "Personajes personalizables"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000140487/2f2956c0cd0d63f78c0ac67460fbcc38bff420c9489fbd71e8a4303c70c63bc3"
       },
@@ -2768,8 +2777,20 @@
           "url({\"relative\":true})": "/es-ar/store/products/sugardew-island-nintendo-switch-2-edition-switch-2/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_CUSTOMIZE",
+                "label": "Personajes personalizables"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "SIMULATION",
+                "label": "Simulación"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -2990,23 +3011,6 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700032315\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
                 "__ref": "Product:{\"sku\":\"7700041439\"}"
               }
             },
@@ -3042,6 +3046,23 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700032319\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700032315\"}"
               }
             },
             {
@@ -3334,44 +3355,6 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700032315\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000032315",
-          "name": "Sugardew Island - Christmas Bundle",
-          "urlKey": "sugardew-island-christmas-bundle-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_AR",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "ARS",
-            "discounted": false,
-            "regularPrice": 100149,
-            "finalPrice": 100149,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000032315/c191757bbdfb1984644cfa88524e1e3b84acf3b31dcd01685f9b47f555dad80d"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700032315",
-          "url({\"relative\":true})": "/es-ar/store/products/sugardew-island-christmas-bundle-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700041439\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3479,6 +3462,44 @@
           "soldOutPermanent": null,
           "sku": "7700032319",
           "url({\"relative\":true})": "/es-ar/store/products/sugardew-island-easter-bundle-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700032315\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000032315",
+          "name": "Sugardew Island - Christmas Bundle",
+          "urlKey": "sugardew-island-christmas-bundle-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_AR",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "ARS",
+            "discounted": false,
+            "regularPrice": 100149,
+            "finalPrice": 100149,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000032315/c191757bbdfb1984644cfa88524e1e3b84acf3b31dcd01685f9b47f555dad80d"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700032315",
+          "url({\"relative\":true})": "/es-ar/store/products/sugardew-island-christmas-bundle-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],

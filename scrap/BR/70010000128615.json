@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2581,7 +2581,36 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/simulation-games",
+          "label": "Simulação"
+        },
+        {
+          "url": "/store/games/tags/character-customization-games",
+          "label": "Customização de personagem"
+        },
+        {
+          "url": "/store/games/tags/choose-your-own-path-games",
+          "label": "Escolha seu caminho"
+        },
+        {
+          "url": "/store/games/tags/romance-games",
+          "label": "Romance"
+        },
+        {
+          "url": "/store/games/tags/co-op-games",
+          "label": "Cooperação online"
+        },
+        {
+          "url": "/store/games/tags/online-multiplayer-games",
+          "label": "Jogue online com amigos"
+        },
+        {
+          "url": "/store/games/tags/crossplay-games",
+          "label": "Multiplataforma"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128615/0cc2a124aebdd8784ddf5b07df1134641daa3f9cdc2f9f27fff68f7aaa81c8dc"
       },
@@ -2776,9 +2805,47 @@
           "url({\"relative\":true})": "/pt-br/store/products/coral-island-switch-2/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_CUSTOMIZE",
+                "label": "Customização de personagem"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHOOSE_PATH",
+                "label": "Escolha seu caminho"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ROMANCE",
+                "label": "Romance"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "SIMULATION",
+                "label": "Simulação"
+              }
+            ],
+            "waysToPlay": [
+              {
+                "__typename": "Tag",
+                "code": "ONLINE_COOP",
+                "label": "Cooperação online"
+              },
+              {
+                "__typename": "Tag",
+                "code": "FRIEND_MATCHING",
+                "label": "Jogue online com amigos"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CROSS_PLATFORM",
+                "label": "Multiplataforma"
+              }
+            ]
           },
           "accessibilityTags": null,
           "applicationId": "0400823028b8a000",
