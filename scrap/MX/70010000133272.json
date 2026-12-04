@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2830,7 +2830,8 @@
           "applicationId": "0100bab029194000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2859,9 +2860,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000133272&v_loggedin=false&v_currency=MXN&v_price=179.99&v_country=MX",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2970,7 +2971,7 @@
               "__ref": "ContentDescriptor:{\"id\":\"75B4I2gLY4RHeHDsjOlPVt\",\"locale\":\"es_MX\"}"
             },
             {
-              "__ref": "ContentDescriptor:{\"id\":\"6EGFy1AkmokZK5cyPkDWih\",\"locale\":\"es_MX\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"7xVbeumm2S41jkjtkn78oU\",\"locale\":\"es_MX\"}"
             }
           ],
           "contentRating": {
@@ -3076,11 +3077,11 @@
           "label": "Sangre",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentDescriptor:{\"id\":\"6EGFy1AkmokZK5cyPkDWih\",\"locale\":\"es_MX\"}": {
+        "ContentDescriptor:{\"id\":\"7xVbeumm2S41jkjtkn78oU\",\"locale\":\"es_MX\"}": {
           "__typename": "ContentDescriptor",
-          "id": "6EGFy1AkmokZK5cyPkDWih",
+          "id": "7xVbeumm2S41jkjtkn78oU",
           "locale": "es_MX",
-          "label": "Violencia moderada",
+          "label": "Violencia",
           "type": "CONTENT_DESCRIPTOR"
         },
         "ContentRating:{\"id\":\"72HXGRIz9PoVNjb77GfbgW\",\"locale\":\"es_MX\"}": {
@@ -3108,7 +3109,7 @@
   "query": {
     "slug": "thysiastery-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

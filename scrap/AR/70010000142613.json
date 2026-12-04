@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2725,11 +2725,6 @@
         }
       ],
       "initialApolloState": {
-        "Category:games": {
-          "__typename": "Category",
-          "id": "games",
-          "name": "Games"
-        },
         "Category:nintendo_switch": {
           "__typename": "Category",
           "id": "nintendo_switch",
@@ -2739,6 +2734,11 @@
           "__typename": "Category",
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
+        },
+        "Category:games": {
+          "__typename": "Category",
+          "id": "games",
+          "name": "Games"
         },
         "Product:{\"sku\":\"7100142613\"}": {
           "__typename": "Product",
@@ -2795,13 +2795,13 @@
           "baseSoftware": [],
           "categories": [
             {
-              "__ref": "Category:games"
-            },
-            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
+            },
+            {
+              "__ref": "Category:games"
             }
           ],
           "capacity": null,
@@ -3061,7 +3061,7 @@
   "query": {
     "slug": "dragon-dragon-fire-fire-deluxe-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

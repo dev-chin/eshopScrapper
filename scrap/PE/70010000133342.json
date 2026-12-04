@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2786,7 +2786,53 @@
             "genres": [],
             "waysToPlay": []
           },
-          "accessibilityTags": null,
+          "accessibilityTags": [
+            {
+              "__typename": "AccessibilityTag",
+              "code": "MONO_SOUND",
+              "label": "Sonido mono"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "MULTIPLE_VOLUME_CONTROLS",
+              "label": "Varios controles de volumen"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "STEREO_SOUND",
+              "label": "Sonido estéreo"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITH_BUTTONS_ONLY",
+              "label": "Se puede jugar solo con botones"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_MOTION_CONTROLS",
+              "label": "Se puede jugar sin controles de movimiento"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_TOUCH_CONTROLS",
+              "label": "Se puede jugar sin controles táctiles"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "CAMERA_COMFORT",
+              "label": "Comodidad de la cámara"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "CLEAR_TEXT",
+              "label": "Texto legible"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "COLOR_ALTERNATIVES",
+              "label": "Alternativas al color"
+            }
+          ],
           "applicationId": "010007a025154000",
           "appStoreUrl": null,
           "availability": [
@@ -3053,7 +3099,7 @@
   "query": {
     "slug": "horse-runner-dx-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

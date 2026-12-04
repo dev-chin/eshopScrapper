@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2581,7 +2581,16 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/story-games",
+          "label": "Aventura narrativa"
+        },
+        {
+          "url": "/store/games/tags/romance-games",
+          "label": "Romance"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000125137/5a6bc602c49cfc368c0e56bf43d79bc4d191c4fd6e639a67d2fe804d2af99620"
       },
@@ -2774,16 +2783,26 @@
           "url({\"relative\":true})": "/es-co/store/products/where-the-heart-rests-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "ROMANCE",
+                "label": "Romance"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "TEXT_ADVENTURE",
+                "label": "Aventura narrativa"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
           "applicationId": "01002d90282f4000",
           "appStoreUrl": null,
-          "availability": [
-            "Próximos lanzamientos"
-          ],
+          "availability": [],
           "baseSoftware": [],
           "categories": [
             {
@@ -2801,7 +2820,7 @@
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
-          "description({\"html\":true})": "<p>Una novela visual boys' love dulcemente doméstica.<br><br>Yuel nunca se llevó bien con su padre, Khalil. Siempre le pareció un hombre autoritario y brusco, y la tensa relación entre ambos prácticamente se desintegró cuando Yuel se fue a la universidad.<br><br>Un día, Armand, el abogado y confidente cercano de Khalil, se pone en contacto con Yuel. Su padre.<br><br>Sin embargo, lo más impactante es la revelación de que Yuel no es hijo único, como siempre imaginó. En los ocho años en que estuvieron sin contacto, Khalil tuvo otro hijo en sus sesenta: un niño pequeño llamado Reza.<br><br>Nadie quiere hacerse cargo del niño, y parece probable que lo envíen a un orfanato hasta que Yuel da un paso al frente.<br><br>Yuel está decidido a cuidar de Reza lo mejor que pueda, y no está solo. Tavi, el primo mayor de Yuel, se ofrece a ayudar y, al hacerlo, la vida de Yuel cambia para siempre.<br><br>Características:<br>* 110,000 palabras de texto (aproximadamente 4 a 6 horas de lectura)<br>* Una historia lineal sin decisiones ni ramificaciones<br>* Banda sonora original<br>* Ilustraciones personalizadas<br>* Una historia de romance realista y sencilla</p>",
+          "description({\"html\":true})": "<p>Una novela visual de romance masculino tiernamente doméstica.<br><br>Yuel nunca se llevó bien con su padre, Khalil. Siempre le pareció un hombre autoritario y brusco, y la tensa relación entre ambos prácticamente se desintegró cuando Yuel se fue a la universidad.<br><br>Un día, Armand, el abogado y confidente cercano de Khalil, se pone en contacto con Yuel. Su padre, de forma bastante inesperada, ha fallecido y ha dejado a su hijo pródigo una considerable herencia.<br><br>Aún más impactante, sin embargo, es la revelación de que Yuel no es hijo único, como siempre había creído. En los ocho años que estuvieron sin contacto, Khalil tuvo otro hijo cuando ya tenía más de sesenta años: un niño pequeño llamado Reza.<br><br>Nadie quiere hacerse cargo del niño, y parece probable que será enviado a un orfanato hasta que Yuel decide hacerse responsable.<br><br>Yuel está decidido a cuidar a Reza lo mejor que pueda, y no está solo. Su primo mayor, Tavi, se ofrece a ayudar, y al hacerlo, la vida de Yuel cambia para siempre.<br><br><br>Características:<br>* 110.000 palabras de texto (aprox. 4-6 horas de lectura)<br>* Una historia lineal sin elecciones ni ramificaciones<br>* Banda sonora personalizada<br>* Ilustraciones originales<br>* Una historia romántica realista y cercana</p>",
           "disclaimer": "<p>Se requiere una suscripción a Nintendo Switch Online (se vende por separado) para utilizar la función de guardado de datos en la nube.</p><p>© 2026 Ratalaika Games S.L.<br>© 2026 ebi-hime</p>",
           "displayChokingHazard": null,
           "displayProp65": null,
@@ -2846,7 +2865,7 @@
             "local": null,
             "online": null
           },
-          "description": "Una novela visual boys' love dulcemente doméstica.\n\nYuel nunca se llevó bien con su padre, Khalil. Siempre le pareció un hombre autoritario y brusco, y la tensa relación entre ambos prácticamente se desintegró cuando Yuel se fue a la universidad.\n\nUn día, Armand, el abogado y confidente cercano de Khalil, se pone en contacto con Yuel. Su padre.\n\nSin embargo, lo más impactante es la revelación de que Yuel no es hijo único, como siempre imaginó. En los ocho años en que estuvieron sin contacto, Khalil tuvo otro hijo en sus sesenta: un niño pequeño llamado Reza.\n\nNadie quiere hacerse cargo del niño, y parece probable que lo envíen a un orfanato hasta que Yuel da un paso al frente.\n\nYuel está decidido a cuidar de Reza lo mejor que pueda, y no está solo. Tavi, el primo mayor de Yuel, se ofrece a ayudar y, al hacerlo, la vida de Yuel cambia para siempre.\n\nCaracterísticas:\n* 110,000 palabras de texto (aproximadamente 4 a 6 horas de lectura)\n* Una historia lineal sin decisiones ni ramificaciones\n* Banda sonora original\n* Ilustraciones personalizadas\n* Una historia de romance realista y sencilla",
+          "description": "Una novela visual de romance masculino tiernamente doméstica.\n\nYuel nunca se llevó bien con su padre, Khalil. Siempre le pareció un hombre autoritario y brusco, y la tensa relación entre ambos prácticamente se desintegró cuando Yuel se fue a la universidad.\n\nUn día, Armand, el abogado y confidente cercano de Khalil, se pone en contacto con Yuel. Su padre, de forma bastante inesperada, ha fallecido y ha dejado a su hijo pródigo una considerable herencia.\n\nAún más impactante, sin embargo, es la revelación de que Yuel no es hijo único, como siempre había creído. En los ocho años que estuvieron sin contacto, Khalil tuvo otro hijo cuando ya tenía más de sesenta años: un niño pequeño llamado Reza.\n\nNadie quiere hacerse cargo del niño, y parece probable que será enviado a un orfanato hasta que Yuel decide hacerse responsable.\n\nYuel está decidido a cuidar a Reza lo mejor que pueda, y no está solo. Su primo mayor, Tavi, se ofrece a ayudar, y al hacerlo, la vida de Yuel cambia para siempre.\n\n\nCaracterísticas:\n* 110.000 palabras de texto (aprox. 4-6 horas de lectura)\n* Una historia lineal sin elecciones ni ramificaciones\n* Banda sonora personalizada\n* Ilustraciones originales\n* Una historia romántica realista y cercana",
           "playerCountDescription": null,
           "platinumPoints": null,
           "prePurchase": null,
@@ -3043,7 +3062,7 @@
   "query": {
     "slug": "where-the-heart-rests-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
