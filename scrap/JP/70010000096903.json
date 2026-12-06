@@ -1,5 +1,5 @@
 {
-  "__INITIAL_CORRELATION_ID__": "a61d98a5bfbc8157-SEA",
+  "__INITIAL_CORRELATION_ID__": "a6575a27e91f679d-SJC",
   "__CONFIG__": {
     "app": {
       "url": {
@@ -74,7 +74,8 @@
     "ssrOnly": [
       "ssr.js",
       "ssr.js.map",
-      "node_modules/**/*.*"
+      "node_modules/**/*.*",
+      "config/**/*.*"
     ],
     "ssrShared": [
       "static/ico/favicon.ico",
@@ -510,7 +511,7 @@
               "isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196730,
+            "dataUpdatedAt": 1796518811143,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -561,7 +562,7 @@
               }
             ],
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196735,
+            "dataUpdatedAt": 1796518811192,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -637,7 +638,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196732,
+            "dataUpdatedAt": 1796518811142,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -748,38 +749,6 @@
                           "components": [
                             {
                               "data": {
-                                "featureAlt": "ぽこあポケモン",
-                                "featureDesc": "『ぽこ あ ポケモン エキスパンションパス』の第1弾「ブクブクうみぞこの街」配信中",
-                                "featureImage": {
-                                  "_type": "Image",
-                                  "focalPoint": {
-                                    "_type": "Imagefocalpoint",
-                                    "x": 0.25,
-                                    "y": 0.71
-                                  },
-                                  "metaData": {
-                                    "_type": "Imagemetadata",
-                                    "height": 1080,
-                                    "width": 1920
-                                  },
-                                  "url": "https://store-jp.nintendo.com/on/demandware.static/-/Library-Sites-MNSSharedLibrary/ja_JP/dw8fade010/ソフト単品/20261124_PocoaPokemon_1.jpg"
-                                },
-                                "featureID": "feature_pocoapokemon"
-                              },
-                              "embedded": false,
-                              "fragment": false,
-                              "id": "f9620d8292776f0fdb760c91ff",
-                              "localized": true,
-                              "typeId": "pwa_assets.footerFeatureBannerToFeaturePage",
-                              "visible": true
-                            }
-                          ],
-                          "id": "banner3"
-                        },
-                        {
-                          "components": [
-                            {
-                              "data": {
                                 "featureAlt": "ゼルダ",
                                 "featureDesc": "Nintendo Switch 2 で蘇る 『ゼルダの伝説 時のオカリナ』",
                                 "featureImage": {
@@ -806,6 +775,38 @@
                               "visible": true
                             }
                           ],
+                          "id": "banner3"
+                        },
+                        {
+                          "components": [
+                            {
+                              "data": {
+                                "featureAlt": "Paidy",
+                                "featureDesc": "【12/20(日) 23:59まで】 あと払い（ペイディ） キャッシュバックキャンペーン開催中",
+                                "featureImage": {
+                                  "_type": "Image",
+                                  "focalPoint": {
+                                    "_type": "Imagefocalpoint",
+                                    "x": 0.5,
+                                    "y": 0.5
+                                  },
+                                  "metaData": {
+                                    "_type": "Imagemetadata",
+                                    "height": 1080,
+                                    "width": 1920
+                                  },
+                                  "url": "https://store-jp.nintendo.com/on/demandware.static/-/Library-Sites-MNSSharedLibrary/ja_JP/dw5743d5ca/支払い方法関係/261201_ペイディキャッシュバック.png"
+                                },
+                                "featureID": "feature_paidycashback_campaign"
+                              },
+                              "embedded": false,
+                              "fragment": false,
+                              "id": "e7a1f69de1c7afe8cbe29df9d3",
+                              "localized": true,
+                              "typeId": "pwa_assets.footerFeatureBannerToFeaturePage",
+                              "visible": true
+                            }
+                          ],
                           "id": "banner4"
                         }
                       ],
@@ -820,7 +821,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196749,
+            "dataUpdatedAt": 1796518811192,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -853,7 +854,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196679,
+            "dataUpdatedAt": 1796518811077,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -1666,6 +1667,10 @@
                   "label": "Blue Volcano"
                 },
                 {
+                  "id": "BLUFF Game Lab",
+                  "label": "BLUFF Game Lab"
+                },
+                {
                   "id": "Blumhouse Games",
                   "label": "Blumhouse Games"
                 },
@@ -2054,6 +2059,10 @@
                   "label": "Coconut Island Games"
                 },
                 {
+                  "id": "codeArts",
+                  "label": "codeArts"
+                },
+                {
                   "id": "Code Horizon",
                   "label": "Code Horizon"
                 },
@@ -2128,6 +2137,10 @@
                 {
                   "id": "Coredump",
                   "label": "Coredump"
+                },
+                {
+                  "id": "Corina Machidon",
+                  "label": "Corina Machidon"
                 },
                 {
                   "id": "Corvostudio di Amadei Marco",
@@ -2586,6 +2599,10 @@
                   "label": "DreadXP"
                 },
                 {
+                  "id": "Dream Builder Studios",
+                  "label": "Dream Builder Studios"
+                },
+                {
                   "id": "Dreamhaven",
                   "label": "Dreamhaven"
                 },
@@ -2728,6 +2745,10 @@
                 {
                   "id": "Emma Franklin",
                   "label": "Emma Franklin"
+                },
+                {
+                  "id": "Encircle Games",
+                  "label": "Encircle Games"
                 },
                 {
                   "id": "Endflame",
@@ -3350,6 +3371,10 @@
                   "label": "Giant Network"
                 },
                 {
+                  "id": "Giant Squid",
+                  "label": "Giant Squid"
+                },
+                {
                   "id": "GIANTS Software",
                   "label": "GIANTS Software"
                 },
@@ -3824,10 +3849,6 @@
                 {
                   "id": "ILLAM",
                   "label": "ILLAM"
-                },
-                {
-                  "id": "IllFonic",
-                  "label": "IllFonic"
                 },
                 {
                   "id": "IlluminationGames",
@@ -4818,6 +4839,10 @@
                   "label": "Mito Games"
                 },
                 {
+                  "id": "Mixed Realms",
+                  "label": "Mixed Realms"
+                },
+                {
                   "id": "miyu.works",
                   "label": "miyu.works"
                 },
@@ -5250,10 +5275,6 @@
                   "label": "ODDCADIA"
                 },
                 {
-                  "id": "Oddi Tycoon",
-                  "label": "Oddi Tycoon"
-                },
-                {
                   "id": "OddOneGames",
                   "label": "OddOneGames"
                 },
@@ -5268,6 +5289,10 @@
                 {
                   "id": "offbrand games",
                   "label": "offbrand games"
+                },
+                {
+                  "id": "Off-Peak Engineer",
+                  "label": "Off-Peak Engineer"
                 },
                 {
                   "id": "Ogre Pixel",
@@ -5536,6 +5561,10 @@
                 {
                   "id": "PICO PARK",
                   "label": "PICO PARK"
+                },
+                {
+                  "id": "Pigeon-G",
+                  "label": "Pigeon-G"
                 },
                 {
                   "id": "Pikii",
@@ -6918,6 +6947,10 @@
                   "label": "Supergonk"
                 },
                 {
+                  "id": "Supernature Studio",
+                  "label": "Supernature Studio"
+                },
+                {
                   "id": "SUPER PICKLE GAMES",
                   "label": "SUPER PICKLE GAMES"
                 },
@@ -7700,6 +7733,10 @@
                 {
                   "id": "Wild Fields",
                   "label": "Wild Fields"
+                },
+                {
+                  "id": "Wildfire Games",
+                  "label": "Wildfire Games"
                 },
                 {
                   "id": "Wild River Games",
@@ -8598,6 +8635,10 @@
                   "label": "トイボックス"
                 },
                 {
+                  "id": "ドッグハウルゲームズ",
+                  "label": "ドッグハウルゲームズ"
+                },
+                {
                   "id": "トムクリエイト",
                   "label": "トムクリエイト"
                 },
@@ -9030,6 +9071,10 @@
                   "label": "ロケットスタジオ"
                 },
                 {
+                  "id": "ロジカルビート",
+                  "label": "ロジカルビート"
+                },
+                {
                   "id": "ロブスタジオ",
                   "label": "ロブスタジオ"
                 },
@@ -9221,7 +9266,7 @@
               "c_isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196746,
+            "dataUpdatedAt": 1796518811137,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -9409,7 +9454,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196726,
+            "dataUpdatedAt": 1796518811144,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -14232,6 +14277,20 @@
                 {
                   "type": 0,
                   "value": "+ 【ギフトセット】『ゼルダの伝説 時のオカリナ』"
+                }
+              ],
+              "nintendoHoliday.zelda.titleSetProduct.name": [
+                {
+                  "type": 0,
+                  "value": "『ゼルダの伝説 時のオカリナ』"
+                },
+                {
+                  "type": 1,
+                  "value": "br"
+                },
+                {
+                  "type": 0,
+                  "value": "+ ゼルダの伝説 40周年 アニバーサリーセット"
                 }
               ],
               "nintendoTokyo.about.heading": [
@@ -21019,7 +21078,7 @@
               ]
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196591,
+            "dataUpdatedAt": 1796518811081,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21060,7 +21119,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196750,
+            "dataUpdatedAt": 1796518811172,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21147,12 +21206,12 @@
               "master": {
                 "masterId": "D70010000096903",
                 "orderable": true,
-                "price": 199
+                "price": 420
               },
               "minOrderQuantity": 1,
               "name": "クイズ イヌのココロー犬イヌ癒しの雑学教養トリビア学習豆知識テストー",
-              "price": 199,
-              "pricePerUnit": 199,
+              "price": 420,
+              "pricePerUnit": 420,
               "primaryCategoryId": "software",
               "productPromotions": [
                 {
@@ -21172,7 +21231,7 @@
                 {
                   "name": "クイズ イヌのココロー犬イヌ癒しの雑学教養トリビア学習豆知識テストー",
                   "orderable": true,
-                  "price": 199,
+                  "price": 420,
                   "productId": "70010000096903",
                   "variationValues": {
                     "color": "10010101",
@@ -21277,11 +21336,11 @@
               "c_original_variationTypes": [
                 {
                   "id": "70010000096903",
-                  "price": 199,
+                  "price": 420,
                   "variationAttributeName": "ダウンロード版",
                   "isSoldOut": false,
                   "isDigital": true,
-                  "regularPriceOnSale": 420,
+                  "regularPriceOnSale": null,
                   "variationMasterId": "D70010000096903",
                   "categoryId": "software",
                   "isDefaultProduct": true
@@ -21295,18 +21354,17 @@
                   "isSoldOut": false,
                   "categoryId": "software",
                   "isDefaultProduct": true,
-                  "regularPrice": 420,
-                  "salePrice": 199
+                  "regularPrice": 420
                 }
               ],
               "c_original_compositions": [
                 {
                   "id": "70010000096903",
                   "type": "HAC",
-                  "price": 199,
+                  "price": 420,
                   "isSoldOut": false,
                   "isDigital": true,
-                  "regularPriceOnSale": 420,
+                  "regularPriceOnSale": null,
                   "inactive": false,
                   "variationMasterId": "D70010000096903",
                   "categoryId": "software",
@@ -21314,7 +21372,6 @@
                 }
               ],
               "c_original_nsUid": 70010000096903,
-              "c_original_regularPriceOnSale": 420,
               "c_original_defaultVariationId": "70010000096903",
               "c_original_heroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwafd4947b/products/D70010000096903/heroBanner/e5b86a9217a1209bac43576fe76e10de90f5f1720282301bbd9d034b23666816.jpg?sw=1368&strip=false",
               "c_original_squareHeroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9d995cfd/products/D70010000096903/squareHeroBanner/86f8cdd9835a8e2845912752bf232da77cfcd2516364e2261a525853461e4ba5.jpg?sw=990&strip=false",
@@ -21394,15 +21451,15 @@
                 "isCustomizeSwitch": false,
                 "hasCustomizeSwitchInventory": null,
                 "searchPrice": {
-                  "isSale": true,
+                  "isSale": false,
                   "isRange": false,
-                  "discountRate": 52,
+                  "discountRate": 0,
                   "sale": {
-                    "value": 199,
-                    "isFree": false
+                    "value": null,
+                    "isFree": null
                   },
                   "regular": {
-                    "value": 199,
+                    "value": 420,
                     "isFree": null
                   }
                 },
@@ -21449,13 +21506,12 @@
               "c_original_compatibilityTarget": {
                 "nsUid": 70010000096903
               },
-              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"TOOL\",\"name\":\"ツール\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"}]",
+              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"TOOL\",\"name\":\"ツール\"}]",
               "c_original_regularPrice": 420,
-              "c_original_salePrice": 199,
               "c_original_includesSuperPlatform": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196835,
+            "dataUpdatedAt": 1796518811307,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21489,7 +21545,7 @@
               "dummyDeviceId": "00FFDMYS7G2DZVJEUKJ6KEF2QC3BWM"
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196726,
+            "dataUpdatedAt": 1796518811142,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21512,7 +21568,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196677,
+            "dataUpdatedAt": 1796518811076,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21535,7 +21591,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196678,
+            "dataUpdatedAt": 1796518811076,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21558,7 +21614,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196678,
+            "dataUpdatedAt": 1796518811077,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21578,7 +21634,7 @@
           "state": {
             "data": null,
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1795913196583,
+            "dataUpdatedAt": 1796518811073,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21599,13 +21655,13 @@
     }
   },
   "Progressive": {
-    "buildOrigin": "/mobify/bundle/1811/",
+    "buildOrigin": "/mobify/bundle/1812/",
     "cacheManifest": {},
     "ssrOptions": {
       "appHostname": "mns-pwa-cc-production.mobify-storefront.com",
       "appOrigin": "https://mns-pwa-cc-production.mobify-storefront.com",
-      "bundleId": "1811",
-      "deployId": "1947206",
+      "bundleId": "1812",
+      "deployId": "1972343",
       "deployTarget": "production",
       "proxyConfigs": []
     }
