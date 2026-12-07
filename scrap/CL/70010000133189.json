@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2581,7 +2581,16 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/adventure-games",
+          "label": "Aventura"
+        },
+        {
+          "url": "/store/games/tags/games-with-puzzle-solving-elements",
+          "label": "Acertijos y deducción"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133189/9073e65ad0e690c046c4fc705d8408c130da6af2d9b13e01414d82c92036f027"
       },
@@ -2790,8 +2799,20 @@
           "url({\"relative\":true})": "/es-cl/store/products/cat-me-if-you-can-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "MYSTERY",
+                "label": "Acertijos y deducción"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ADVENTURE",
+                "label": "Aventura"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -3071,7 +3092,7 @@
   "query": {
     "slug": "cat-me-if-you-can-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

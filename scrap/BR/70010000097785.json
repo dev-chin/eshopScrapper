@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2603,7 +2603,7 @@
             "@type": "Offer",
             "url": "/pt-br/store/products/extreme-2-choice-flag-quiz-switch/",
             "priceCurrency": "BRL",
-            "price": "44.99",
+            "price": "11.99",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2745,9 +2745,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 44.99,
-            "finalPrice": 44.99,
+            "finalPrice": 11.99,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2808,8 +2808,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097785&v_loggedin=false&v_currency=BRL&v_price=44.99&v_country=BR",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097785&v_loggedin=false&v_currency=BRL&v_price=11.99&v_country=BR",
+            "discountPriceEnd": "2026-12-28T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3018,7 +3018,7 @@
   "query": {
     "slug": "extreme-2-choice-flag-quiz-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

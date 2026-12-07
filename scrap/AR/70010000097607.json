@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-ar/store/products/cipheur-switch/",
             "priceCurrency": "ARS",
-            "price": "9259.00",
+            "price": "4629.50",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -3128,9 +3128,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "ARS",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 9259,
-            "finalPrice": 9259,
+            "finalPrice": 4629.5,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3197,8 +3197,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=ARS&v_price=9259.00&v_country=AR",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=ARS&v_price=4629.50&v_country=AR",
+            "discountPriceEnd": "2026-12-21T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3670,9 +3670,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "ARS",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 17449.9,
-            "finalPrice": 8724.95,
+            "finalPrice": 17449.9,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3843,7 +3843,7 @@
   "query": {
     "slug": "cipheur-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

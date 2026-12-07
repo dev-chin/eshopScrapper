@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2623,7 +2623,7 @@
             "@type": "Offer",
             "url": "/es-ar/store/products/backrooms-splatter-switch/",
             "priceCurrency": "ARS",
-            "price": "6899.00",
+            "price": "3449.50",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2781,9 +2781,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "ARS",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 6899,
-            "finalPrice": 6899,
+            "finalPrice": 3449.5,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2840,7 +2840,8 @@
           "applicationId": "01006b302a99a000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2869,10 +2870,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000139657&v_loggedin=false&v_currency=ARS&v_price=3449.50&v_country=AR",
+            "discountPriceEnd": "2026-12-17T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3117,7 +3118,7 @@
   "query": {
     "slug": "backrooms-splatter-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

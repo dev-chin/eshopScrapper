@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2623,7 +2623,7 @@
             "@type": "Offer",
             "url": "/es-mx/store/products/roombattle-switch/",
             "priceCurrency": "MXN",
-            "price": "155.00",
+            "price": "116.25",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2789,9 +2789,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 155,
-            "finalPrice": 155,
+            "finalPrice": 116.25,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2848,7 +2848,8 @@
           "applicationId": "01002fc029204000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2877,10 +2878,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000131052&v_loggedin=false&v_currency=MXN&v_price=116.25&v_country=MX",
+            "discountPriceEnd": "2026-12-11T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3124,7 +3125,7 @@
   "query": {
     "slug": "roombattle-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

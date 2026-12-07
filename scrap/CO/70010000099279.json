@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -3533,23 +3533,6 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700028286\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
                 "__ref": "Product:{\"sku\":\"7700032330\"}"
               }
             },
@@ -3568,6 +3551,23 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700029667\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700028286\"}"
               }
             },
             {
@@ -3732,44 +3732,6 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700028286\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000028286",
-          "name": "Funko Fusion and Mega Man Pack Bundle",
-          "urlKey": "funko-fusion-and-mega-man-pack-bundle-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_CO",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "COP",
-            "discounted": false,
-            "regularPrice": 189900,
-            "finalPrice": 189900,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000028286/e9f1fdd3124e1801cc2ab2e0c08ac6c97346a131eb1297e9da16bc93ae6ce1ab"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700028286",
-          "url({\"relative\":true})": "/es-co/store/products/funko-fusion-and-mega-man-pack-bundle-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700032330\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3839,6 +3801,44 @@
           "soldOutPermanent": null,
           "sku": "7700029667",
           "url({\"relative\":true})": "/es-co/store/products/funko-fusion-and-manchester-city-bundle-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700028286\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000028286",
+          "name": "Funko Fusion and Mega Man Pack Bundle",
+          "urlKey": "funko-fusion-and-mega-man-pack-bundle-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_CO",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "COP",
+            "discounted": false,
+            "regularPrice": 189900,
+            "finalPrice": 189900,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000028286/e9f1fdd3124e1801cc2ab2e0c08ac6c97346a131eb1297e9da16bc93ae6ce1ab"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700028286",
+          "url({\"relative\":true})": "/es-co/store/products/funko-fusion-and-mega-man-pack-bundle-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -3930,7 +3930,7 @@
   "query": {
     "slug": "funko-fusion-deluxe-edition-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

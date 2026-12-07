@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/cipheur-switch/",
             "priceCurrency": "PEN",
-            "price": "29.12",
+            "price": "14.56",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -3128,9 +3128,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 29.12,
-            "finalPrice": 29.12,
+            "finalPrice": 14.56,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3197,8 +3197,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=PEN&v_price=29.12&v_country=PE",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=PEN&v_price=14.56&v_country=PE",
+            "discountPriceEnd": "2026-12-21T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3708,9 +3708,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 42.78,
-            "finalPrice": 21.39,
+            "finalPrice": 42.78,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3843,7 +3843,7 @@
   "query": {
     "slug": "cipheur-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

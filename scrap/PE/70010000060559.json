@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2598,7 +2598,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/the-meating-switch/",
             "priceCurrency": "PEN",
-            "price": "15.33",
+            "price": "30.66",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2756,9 +2756,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 30.66,
-            "finalPrice": 15.33,
+            "finalPrice": 30.66,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2813,8 +2813,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000060559&v_loggedin=false&v_currency=PEN&v_price=15.33&v_country=PE",
-            "discountPriceEnd": "2026-12-03T07:59:59Z"
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000060559&v_loggedin=false&v_currency=PEN&v_price=30.66&v_country=PE",
+            "discountPriceEnd": null
           },
           "exclusive": null,
           "facets": {
@@ -3043,7 +3043,7 @@
   "query": {
     "slug": "the-meating-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

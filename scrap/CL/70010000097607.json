@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-cl/store/products/cipheur-switch/",
             "priceCurrency": "CLP",
-            "price": "7508.00",
+            "price": "3754.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -3128,9 +3128,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 7508,
-            "finalPrice": 7508,
+            "finalPrice": 3754,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3197,8 +3197,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=CLP&v_price=7508.00&v_country=CL",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=CLP&v_price=3754.00&v_country=CL",
+            "discountPriceEnd": "2026-12-21T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3385,7 +3385,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700037111\"}"
+                "__ref": "Product:{\"sku\":\"7700032306\"}"
               }
             },
             {
@@ -3402,7 +3402,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700032306\"}"
+                "__ref": "Product:{\"sku\":\"7700037111\"}"
               }
             },
             {
@@ -3652,44 +3652,6 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700037111\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000037111",
-          "name": "Cipheur - Season 6",
-          "urlKey": "cipheur-season-6-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_CL",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "CLP",
-            "discounted": true,
-            "regularPrice": 11279,
-            "finalPrice": 5639,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000037111/78a9c24be907125ea061fe3d0c94d795ed3d149f71ed52d9941ae3b76dc2cab8"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700037111",
-          "url({\"relative\":true})": "/es-cl/store/products/cipheur-season-6-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700032306\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3721,6 +3683,44 @@
           "soldOutPermanent": null,
           "sku": "7700032306",
           "url({\"relative\":true})": "/es-cl/store/products/cipheur-season-3-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700037111\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000037111",
+          "name": "Cipheur - Season 6",
+          "urlKey": "cipheur-season-6-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_CL",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": false,
+            "regularPrice": 11279,
+            "finalPrice": 11279,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000037111/78a9c24be907125ea061fe3d0c94d795ed3d149f71ed52d9941ae3b76dc2cab8"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700037111",
+          "url({\"relative\":true})": "/es-cl/store/products/cipheur-season-6-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -3843,7 +3843,7 @@
   "query": {
     "slug": "cipheur-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

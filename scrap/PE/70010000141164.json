@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2619,7 +2619,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/larsgadiel-switch/",
             "priceCurrency": "PEN",
-            "price": "29.00",
+            "price": "26.10",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2785,9 +2785,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 29,
-            "finalPrice": 29,
+            "finalPrice": 26.1,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2864,7 +2864,8 @@
           "applicationId": "0100d5f02ace6000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2893,10 +2894,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000141164&v_loggedin=false&v_currency=PEN&v_price=26.10&v_country=PE",
+            "discountPriceEnd": "2027-01-02T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3141,7 +3142,7 @@
   "query": {
     "slug": "larsgadiel-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
