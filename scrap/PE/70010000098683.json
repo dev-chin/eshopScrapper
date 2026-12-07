@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -3461,23 +3461,6 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700037360\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
                 "__ref": "Product:{\"sku\":\"7700035741\"}"
               }
             },
@@ -3564,6 +3547,23 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700041258\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700037360\"}"
               }
             },
             {
@@ -3712,44 +3712,6 @@
           "soldOutPermanent": null,
           "sku": "7700029113",
           "url({\"relative\":true})": "/es-pe/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
-        "Product:{\"sku\":\"7700037360\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000037360",
-          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 6",
-          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_PE",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "PEN",
-            "discounted": false,
-            "regularPrice": 42.26,
-            "finalPrice": 42.26,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000037360/ba4686cbe3bf69191a78833cc1c7e3e9d87ae41d2674b85d364311486c7d666a"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700037360",
-          "url({\"relative\":true})": "/es-pe/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -3985,6 +3947,44 @@
             "waysToPlay": []
           }
         },
+        "Product:{\"sku\":\"7700037360\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000037360",
+          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 6",
+          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_PE",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "PEN",
+            "discounted": false,
+            "regularPrice": 42.26,
+            "finalPrice": 42.26,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000037360/ba4686cbe3bf69191a78833cc1c7e3e9d87ae41d2674b85d364311486c7d666a"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700037360",
+          "url({\"relative\":true})": "/es-pe/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
         "Product:{\"sku\":\"7700032303\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -4048,7 +4048,7 @@
   "query": {
     "slug": "pixel-cross-stitch-color-by-number-seasons-collection-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
