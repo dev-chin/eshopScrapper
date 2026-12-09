@@ -3437,7 +3437,7 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/c98fc3db25b14702a0cd82d6b4cdd0fb_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/ae818c58581b4761babba2cce263f437_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -3967,7 +3967,7 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/01a3df7d5e4343bfbbce909176599eb3_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/daca702d146345c287654b2fdad1cfe3_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -6861,7 +6861,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-03T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6884,12 +6884,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 63,
-            "finalPrice": 56.7,
+            "finalPrice": 63,
             "pricePerUnit": null,
-            "percentOff": 10,
-            "amountOff": 6.3
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -8011,7 +8011,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-03T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -8034,12 +8034,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 33.5,
-            "finalPrice": 16.75,
+            "finalPrice": 33.5,
             "pricePerUnit": null,
-            "percentOff": 50,
-            "amountOff": 16.75
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -8049,7 +8049,7 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/d4a3bf24c4b34d059e10f1b18568912c_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/bb65a10441fe40fca0e1678714bc8e09_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -9446,7 +9446,7 @@
   "query": {
     "slug": "final-fantasy-xiv-online-switch-2"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

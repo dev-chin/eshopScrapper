@@ -2834,7 +2834,8 @@
           "applicationId": "040001102a89e000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2854,7 +2855,7 @@
           "countryOfOrigin": null,
           "demoNsuid": null,
           "description({\"html\":true})": "<p>Descubre un mundo acogedor en Palia, un simulador de fantasía y aventuras gratuito en el que podrás fabricar, explorar y crear la vida y el hogar de tus sueños. Gracias a las incontables posibilidades para crear tu hogar en Palia, hallarás descanso y diversión en cada rincón de este mundo encantador y lleno de vida.<br><br>Vive la vida de fantasía de tus sueños<br>Sumérgete en un mundo lleno de aventuras e historias. Completa misiones que revelan los secretos de los antiguos humanos, estrecha tus lazos con los aldeanos de Palia, cría a adorables compañeros animales en tu rancho y ayuda a forjar la historia que te rodea.<br><br>Fabrica, construye y crea recuerdos con amigos<br>Diseña tu espacio ideal con posibilidades casi ilimitadas. Fabrica objetos, coloca bloques de construcción y decora con el conjunto de jardinería para crear un hogar único, tanto por dentro como por fuera. Da rienda suelta a tu creatividad y participa en visitas de hogar para inspirarte con los increíbles diseños de la comunidad. Alquila un servidor privado e invita a tus amigos a innovar con diseños que van más allá de tu parcela.<br><br>Forma equipo para las Expediciones Eco<br>Descubre una acogedora exploración de mazmorras con un toque de magia y mucho corazón. Vive la aventura en solitario o con amigos mientras exploras mazmorras diseñadas con mimo, equipas hechizos de Runa Astral y purificas Ecolinos con una jugabilidad de acción ligera y accesible.<br><br>Viaja a las Altitudes Regias, una tierra de majestuosidad ancestral<br>Adéntrate en las Altitudes Regias, una próspera región que rodea las ruinas de un antiguo palacio que ha sufrido el paso del tiempo. Conoce a nuevos aldeanos, descubre su flora y fauna únicas y desvela secretos velados en esta tierra llena de belleza y luz del sol.<br><br>Galopa hacia nuevas aventuras<br>Conoce a tu propio corcel y recorre junto a él los maravillosos paisajes de Palia, en los que cada aventura ecuestre se vuelve cada vez más rápida, lejana y llena de posibilidades.<br><br>Descubre los secretos mágicos del Bosque Ancestral<br>Explora un denso bosque mágico lleno de sorpresas en cada rincón. Descubre nuevos artefactos, criaturas, insectos y mucho más cuando desveles los misterios del Bosque Ancestral con tus amigos.<br><br>Un mundo que crece contigo<br>Palia cambia y evoluciona a lo largo del año con actualizaciones y celebraciones de temporada. Cada una trae nuevas aventuras, misiones del tablón de anuncios, eventos de comunidad, recorridos de progreso y sorpresas que disfrutar con amigos. Desde el otoño y el invierno hasta la primavera y el verano, siempre hay algo nuevo que disfrutar y que te hará volver una y otra vez.<br><br>Entabla relaciones duraderas<br>Cultiva relaciones profundas con los encantadores aldeanos o forma equipo con otros aventureros en viajes inolvidables. Relájate coleccionando e intercambiando peluches, tubercupapas y pegatinas irresistiblemente adorables y fomenta tus amistades con cada coleccionable.<br> <br>Explora, recolecta y prospera<br>Pasea por el valle de Kilima, la bahía de Bahari, el Bosque Ancestral y las Altitudes Regias para recolectar insectos raros, recolectar ingredientes y disfrutar de la pintoresca belleza de Palia. Ocúpate de tu parcela, cultiva tu jardín y vive la vida de tus sueños.<br><br>Tu aventura a tu manera<br>Ya sea en solitario o con amigos, Palia siempre te recibirá con los brazos abiertos. Descubre una acogedora comunidad llena de nuevos amigos, magia a raudales, aventuras compartidas y un encanto sin fin.</p>",
-          "disclaimer": "<p>Hace falta conexión a internet.</p><p>© 2026 Singularity 6 Corporation. Todos los derechos reservados. Palia es una marca registrada de Singularity 6 Corporation en EE. UU. u otros países.</p>",
+          "disclaimer": "<p>- Conexión a internet</p><p>Hace falta conexión a internet.</p><p>© 2026 Singularity 6 Corporation. Todos los derechos reservados. Palia es una marca registrada de Singularity 6 Corporation en EE. UU. u otros países.</p>",
           "displayChokingHazard": null,
           "displayProp65": null,
           "dlcType": null,
@@ -2863,9 +2864,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000139312&v_loggedin=false&v_currency=MXN&v_price=0.00&v_country=MX",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2912,7 +2913,7 @@
             "__typename": "CloudinaryAsset",
             "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000139312/6edcb56e17a7c5184818c13d7c55ce13ef279df49cfa0b26e7ee4a086209e12e"
           },
-          "publisherNotifications({\"html\":true})": null,
+          "publisherNotifications({\"html\":true})": "<p>Los datos de guardado de la versión para Nintendo Switch™ 2 no son compatibles con la versión para Nintendo Switch™.</p>",
           "relatedArticles": [],
           "qtyAllowedPerCustomer": null,
           "downloadableContents": [],
@@ -2943,7 +2944,7 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "26214400000",
-                "totalRomSize": "41608544256",
+                "totalRomSize": "21940404224",
                 "platform": "BEE"
               }
             ]
@@ -3153,7 +3154,7 @@
   "query": {
     "slug": "palia-switch-2"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

@@ -2889,7 +2889,7 @@
           "countryOfOrigin": null,
           "demoNsuid": null,
           "description({\"html\":true})": "<p>Vive la aventura definitiva con Tomb Raider: Legacy of Atlantis, una impresionante reinvención del juego que definió el género en 1996. <br> <br>En el papel de Lara Croft, utiliza tu ingenio y tu destreza para explorar lugares exóticos perdidos en el tiempo, desde las selvas de Perú hasta las antiguas ruinas de Grecia, pasando por los desiertos de Egipto y una misteriosa isla mediterránea envuelta en mitos. Atraviesa paisajes traicioneros, resuelve artilugios mortales y enfréntate a depredadores letales mientras buscas las piezas dispersas del Scion, un artefacto de poder inconmensurable.<br> <br>Tanto si eres un veterano como si eres nuevo en el mundo de Lara, Tomb Raider: Legacy of Atlantis ofrece unos gráficos impresionantes gracias al motor Unreal Engine 5, un diseño de juego moderno y nuevas sorpresas, al tiempo que honra el espíritu y la atmósfera de la primera aventura de Lara Croft.</p>",
-          "disclaimer": "<p>Tomb Raider: Legacy of Atlantis ©/™ 2026 Crystal Dynamics group of companies. Todos los derechos reservados. Desarrollado por Crystal Dynamics y publicado por Amazon Game Studios bajo licencia.</p>",
+          "disclaimer": "<p>Se requiere una suscripción a Nintendo Switch Online (se vende por separado) para utilizar la función de guardado de datos en la nube.</p><p>Tomb Raider: Legacy of Atlantis ©/™ 2026 Crystal Dynamics group of companies. Todos los derechos reservados. Desarrollado por Crystal Dynamics y publicado por Amazon Game Studios bajo licencia.</p>",
           "displayChokingHazard": null,
           "displayProp65": null,
           "dlcType": null,
@@ -2920,7 +2920,7 @@
           "metaDescription": null,
           "metaTitle": null,
           "miscDescriptions": null,
-          "miscNetworkDescriptions": "Este programa es compatible con los siguientes accesorios y funciones:\n- Pantalla táctil\n- Sonido envolvente (lineal PCM)",
+          "miscNetworkDescriptions": "Este programa es compatible con los siguientes accesorios y funciones:\n- Sonido envolvente (lineal PCM)",
           "miscPeripheralDescriptions": null,
           "numberOfPlayers": {
             "__typename": "NumberOfPlayers",
@@ -2963,7 +2963,13 @@
           "shipDateDisplay": null,
           "softwareDetails": {
             "__typename": "SoftwareDetails",
-            "rights": [],
+            "rights": [
+              {
+                "__typename": "Rights",
+                "isLendable": true,
+                "titleId": "0400a0a02767c000"
+              }
+            ],
             "romSizes": [
               {
                 "__typename": "RomSize",
@@ -2974,7 +2980,7 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "62914560000",
-                "totalRomSize": null,
+                "totalRomSize": "130023424",
                 "platform": "BEE"
               }
             ]
@@ -3039,7 +3045,13 @@
           "headline": "Una impresionante reinvención de la aventura original de Lara Croft en 1996.",
           "id": "70010000120170",
           "localeAlternates": [],
-          "nsoFeatures": null,
+          "nsoFeatures": [
+            {
+              "__typename": "NsoFeature",
+              "code": "SAVE_DATA_CLOUD",
+              "label": "Guardado de datos en la nube"
+            }
+          ],
           "officialSite": null,
           "platforms": [
             {
@@ -3211,7 +3223,7 @@
   "query": {
     "slug": "tomb-raider-legacy-of-atlantis-switch-2"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

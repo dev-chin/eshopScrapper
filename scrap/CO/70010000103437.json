@@ -3738,7 +3738,7 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "31457280000",
-                "totalRomSize": "23599251456",
+                "totalRomSize": "24239931392",
                 "platform": "BEE"
               }
             ]
@@ -3780,7 +3780,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700038823\"}"
+                "__ref": "Product:{\"sku\":\"7700040739\"}"
               }
             },
             {
@@ -3797,7 +3797,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700040739\"}"
+                "__ref": "Product:{\"sku\":\"7700038823\"}"
               }
             },
             {
@@ -3946,44 +3946,6 @@
             "label": "Juegos"
           }
         },
-        "Product:{\"sku\":\"7700038823\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000038823",
-          "name": "Call of Duty®: Modern Warfare® 4 - Edición Estándar",
-          "urlKey": "call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_CO",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch 2",
-            "code": "NINTENDO_SWITCH_2"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "COP",
-            "discounted": false,
-            "regularPrice": 339900,
-            "finalPrice": 339900,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70070000038823/e8ad473f084ee76207c2bd574593e32ecd95ca05a792f23941952f1a0dcd5569"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700038823",
-          "url({\"relative\":true})": "/es-co/store/products/call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700040739\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -4015,6 +3977,44 @@
           "soldOutPermanent": null,
           "sku": "7700040739",
           "url({\"relative\":true})": "/es-co/store/products/call-of-duty-warzone-switch-2/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700038823\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000038823",
+          "name": "Call of Duty®: Modern Warfare® 4 - Edición Estándar",
+          "urlKey": "call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_CO",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "COP",
+            "discounted": false,
+            "regularPrice": 339900,
+            "finalPrice": 339900,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70070000038823/e8ad473f084ee76207c2bd574593e32ecd95ca05a792f23941952f1a0dcd5569"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700038823",
+          "url({\"relative\":true})": "/es-co/store/products/call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -4127,7 +4127,7 @@
   "query": {
     "slug": "call-of-duty-switch-2"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

@@ -2834,7 +2834,8 @@
           "applicationId": "040001102a89e000",
           "appStoreUrl": null,
           "availability": [
-            "Em breve"
+            "Novos lançamentos",
+            "Já disponivel"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2854,7 +2855,7 @@
           "countryOfOrigin": null,
           "demoNsuid": null,
           "description({\"html\":true})": "<p>Descubra um mundo acolhedor no Palia, uma aventura de simulação de vida fantástica grátis para jogar na qual você pode produzir, explorar e criar a vida e o lar dos seus sonhos. Com inúmeras maneiras de tornar o Palia o seu lar, você vai relaxar e se divertir em cada cantinho desse mundo alegre e animado.<br><br>Viva a vida fantástica que sempre sonhou<br>Mergulhe em um mundo repleto de aventuras e histórias. Conclua missões para revelar os segredos dos antigos humanos, fortaleça a sua conexão com os habitantes do Palia, cuide companheiros animais no seu rancho e ajude a moldar o que acontece ao seu redor.<br><br>Produza, construa e crie memórias<br>Crie seu espaço ideal com possibilidades praticamente infinitas! Produza itens, use blocos para construir e decore o pátio e o paisagismo para criar uma casa do seu jeito por dentro e por fora. Mostre toda a sua criatividade e participe do Visitas pela Casa para se inspirar nos incríveis projetos da comunidade. Alugue um servidor privado e convide seus amigos para inovar com projetos que vão além do seu terreno residencial.<br><br>Junte o grupo para as Expedições Eco<br>Descubra uma exploração de masmorras aconchegante, com um toque de magia e muito coração. Aventure-se sozinho ou com amigos enquanto explora masmorras feitas com carinho, equipa feitiços de Runa Astral e purifica Ecolinos com uma jogabilidade de ação leve e acessível.<br><br>Vá até as Terras Altas Reais, um local de majestade antiga<br>Entre nas Terras Altas Reais, uma extensa região rodeada por ruínas de um lugar antigo perdido no tempo. Conheça novos habitantes, confira exemplares de fauna e flora únicos e desbrave os segredos há muito esquecidos que se escondem nesse belo local ensolarado.<br><br>Prepare-se para novas aventuras<br>Conheça seu próprio cavalo e passeie com ele pelos deslumbrantes cenários do Palia, onde cada aventura à montaria fica mais rápida, mais distante e cheia de possibilidades.<br><br>Descubra os segredos do Bosque Ancião, uma floresta mágica antiga<br>Desbrave uma densa e mágica floresta repleta de surpresas a cada canto. Descubra novos artefatos, criaturas, insetos e muito mais enquanto desvenda os mistérios do Bosque Ancião com seus amigos.<br><br>Um mundo que vai te conquistando<br>O Palia muda e evolui o ano inteiro com atualizações sazonais e comemorações. Cada estação traz novas aventuras, missões do Quadro de Avisos, eventos da comunidade, caminhos progressivos e surpresas para aproveitar com seus amigos. Entre o outono e inverno até a primavera e o verão, sempre há algo interessante para continuar vindo conferir.<br><br>Construa relações que vão durar<br>Fortaleça relações com habitantes amáveis ou forme uma equipe de aventureiros para viverem jornadas inesquecíveis. Relaxe coletando e trocando pelúcias totalmente irresistíveis, vagens batatas e adesivos com seus amigos para deixar o vínculo ainda mais forte.<br> <br>Explore, colecione e prospere<br>Passeie pelo Vale Kilima, Baía Bahari, Bosque Ancião e Terras Altas Reais para coletar insetos raros, procurar ingredientes e curtir o belo cenário do Palia. Cuide do seu terreno residencial, faça manutenção no seu jardim e viva a vida dos seus sonhos.<br><br>Sua aventura, seu jeito<br>Seja com ou sem amigos, o Palia é um lugar que sempre receberá você de braços abertos. Descubra uma comunidade acolhedora repleta de amigos, magia encantadora, aventuras compartilhadas e charme sem fim.</p>",
-          "disclaimer": "<p>Requer conexão com a internet.</p><p>© 2026 Singularity 6 Corporation. Todos os Direitos Reservados. Palia é uma marca registrada da Singularity 6 Corporation nos EUA e/ou outros países.</p>",
+          "disclaimer": "<p>- Conexão de internet</p><p>Requer conexão com a internet.</p><p>© 2026 Singularity 6 Corporation. Todos os Direitos Reservados. Palia é uma marca registrada da Singularity 6 Corporation nos EUA e/ou outros países.</p>",
           "displayChokingHazard": null,
           "displayProp65": null,
           "dlcType": null,
@@ -2863,9 +2864,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000139312&v_loggedin=false&v_currency=BRL&v_price=0.00&v_country=BR",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2912,7 +2913,7 @@
             "__typename": "CloudinaryAsset",
             "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000139312/6edcb56e17a7c5184818c13d7c55ce13ef279df49cfa0b26e7ee4a086209e12e"
           },
-          "publisherNotifications({\"html\":true})": null,
+          "publisherNotifications({\"html\":true})": "<p>Os dados salvos da versão para Nintendo Switch™ 2 não são compatíveis com a versão para Nintendo Switch™.</p>",
           "relatedArticles": [],
           "qtyAllowedPerCustomer": null,
           "downloadableContents": [],
@@ -2943,7 +2944,7 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "26214400000",
-                "totalRomSize": "41608544256",
+                "totalRomSize": "21940404224",
                 "platform": "BEE"
               }
             ]
@@ -3143,7 +3144,7 @@
   "query": {
     "slug": "palia-switch-2"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

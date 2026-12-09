@@ -181,24 +181,49 @@
             },
             {
               "__contentType": "menuItem",
-              "__entryId": "5GZjg0pTlS1SBZu5KQBlxZ",
-              "label": "Nintendo Switch™ 2 + Nintendo Switch Sports Resort™ Bundle",
+              "__entryId": "3H0TmWvdDZxoikqCIg8P8i",
+              "label": "Xenoblade Chronicles™ 3 – Nintendo Switch™ 2 Edition",
               "caption": "",
-              "url": "/store/products/nintendo-switch-2-nintendo-switch-sports-resort-bundle-129089/",
+              "url": "/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1790263670/ncom/en_US/retail-offers/2026/NSSR_HoidayBundle_digital_NOCL_Web_RetailOffers_1920x1080_nocopyESRB.png",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1781017500/store/software/switch2/70010000122696/f9c705e8b4990d25cd97239bbf8efc941fdcb39730e6fcb193b72eb3bfe38b73.jpg",
+                "tags": [
+                  "70010000122696",
+                  "70010000122696-C"
+                ],
                 "type": "upload",
-                "bytes": 4815002,
-                "width": 3840,
-                "format": "png",
-                "height": 2160,
-                "version": 1790263670,
+                "bytes": 940666,
+                "width": 1920,
+                "format": "jpg",
+                "height": 1080,
+                "context": {
+                  "custom": {
+                    "en-CA:70010000122696": "1",
+                    "en-US:70010000122696": "1",
+                    "es-AR:70010000122696": "1",
+                    "es-CL:70010000122696": "1",
+                    "es-CO:70010000122696": "1",
+                    "es-MX:70010000122696": "1",
+                    "es-PE:70010000122696": "1",
+                    "fr-CA:70010000122696": "1",
+                    "pt-BR:70010000122696": "1",
+                    "en-CA:70010000122696-C": "1",
+                    "en-US:70010000122696-C": "1",
+                    "es-AR:70010000122696-C": "1",
+                    "es-CL:70010000122696-C": "1",
+                    "es-CO:70010000122696-C": "1",
+                    "es-MX:70010000122696-C": "1",
+                    "es-PE:70010000122696-C": "1",
+                    "fr-CA:70010000122696-C": "1",
+                    "pt-BR:70010000122696-C": "1"
+                  }
+                },
+                "version": 1781017500,
                 "metadata": {},
-                "public_id": "ncom/en_US/retail-offers/2026/NSSR_HoidayBundle_digital_NOCL_Web_RetailOffers_1920x1080_nocopyESRB",
-                "created_at": "2026-09-24T15:27:50Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1790263670/ncom/en_US/retail-offers/2026/NSSR_HoidayBundle_digital_NOCL_Web_RetailOffers_1920x1080_nocopyESRB.png",
+                "public_id": "store/software/switch2/70010000122696/f9c705e8b4990d25cd97239bbf8efc941fdcb39730e6fcb193b72eb3bfe38b73",
+                "created_at": "2026-06-09T15:05:00Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1781017500/store/software/switch2/70010000122696/f9c705e8b4990d25cd97239bbf8efc941fdcb39730e6fcb193b72eb3bfe38b73.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -4426,8 +4451,8 @@
           "__typename": "Product",
           "backgroundColor": "0588f8",
           "categories": [
-            "Nintendo Switch",
             "Nintendo 3DS Family",
+            "Nintendo Switch",
             "Games"
           ],
           "edition": "Standard Edition",
@@ -4643,7 +4668,7 @@
                 },
                 "productImageSquare": {
                   "__typename": "CloudinaryAsset",
-                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
                   "resourceType": "image",
                   "type": "fetch"
                 },
@@ -4813,7 +4838,7 @@
                 },
                 "productImageSquare": {
                   "__typename": "CloudinaryAsset",
-                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
                   "resourceType": "image",
                   "type": "fetch"
                 },
@@ -4983,7 +5008,7 @@
           },
           "productImageSquare": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -5023,13 +5048,13 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
+              "id": "nintendo_3ds_family",
+              "name": "Nintendo 3DS Family"
             },
             {
               "__typename": "Category",
-              "id": "nintendo_3ds_family",
-              "name": "Nintendo 3DS Family"
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             },
             {
               "__typename": "Category",
@@ -5095,9 +5120,9 @@
           "__typename": "Product",
           "backgroundColor": "d1d3cf",
           "categories": [
-            "Games",
+            "Nintendo Switch",
             "Nintendo 3DS Family",
-            "Nintendo Switch"
+            "Games"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -5426,8 +5451,8 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "games",
-              "name": "Games"
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             },
             {
               "__typename": "Category",
@@ -5436,8 +5461,8 @@
             },
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
+              "id": "games",
+              "name": "Games"
             }
           ],
           "genres": [],
@@ -7074,8 +7099,8 @@
           "__typename": "Product",
           "backgroundColor": "80879c",
           "categories": [
-            "Nintendo 3DS Family",
             "Nintendo Switch",
+            "Nintendo 3DS Family",
             "Games"
           ],
           "edition": "Standard Edition",
@@ -7410,13 +7435,13 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_3ds_family",
-              "name": "Nintendo 3DS Family"
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             },
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
+              "id": "nintendo_3ds_family",
+              "name": "Nintendo 3DS Family"
             },
             {
               "__typename": "Category",
@@ -8599,7 +8624,7 @@
                 "dlcType": null,
                 "eshopDetails": {
                   "__typename": "EshopDetails",
-                  "discountPriceEnd": "2026-12-07T07:59:59Z",
+                  "discountPriceEnd": null,
                   "goldPoints": 0,
                   "baseGoldPoints": 0,
                   "goldPointOfferValue": null,
@@ -8622,12 +8647,12 @@
                 "prices": {
                   "__typename": "Prices",
                   "currency": "CAD",
-                  "discounted": true,
+                  "discounted": false,
                   "regularPrice": 33.49,
-                  "finalPrice": 23.44,
+                  "finalPrice": 33.49,
                   "pricePerUnit": null,
-                  "percentOff": 30.01,
-                  "amountOff": 10.05
+                  "percentOff": 0,
+                  "amountOff": 0
                 },
                 "productImage": {
                   "__typename": "CloudinaryAsset",
@@ -8744,7 +8769,7 @@
           "dlcType": null,
           "eshopDetails": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-07T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -8763,12 +8788,12 @@
           "prices": {
             "__typename": "Prices",
             "currency": "CAD",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 33.49,
-            "finalPrice": 23.44,
+            "finalPrice": 33.49,
             "pricePerUnit": null,
-            "percentOff": 30.01,
-            "amountOff": 10.05
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -8838,7 +8863,6 @@
           "collectibleType": null,
           "collectionPriceRange": "$20 - $39.99",
           "collectionPriceRangeFilter": [
-            "On sale",
             "$20 - $39.99"
           ],
           "controllerType": null,
@@ -8862,21 +8886,18 @@
           "plushType": null,
           "priceRange": "$20 - $39.99",
           "priceRangeFilter": [
-            "On sale",
             "$20 - $39.99"
           ],
           "productType": [
             "Games"
           ],
           "replacementPart": null,
-          "topLevelFilters": [
-            "Deals"
-          ],
+          "topLevelFilters": [],
           "toyType": [],
-          "sortdiscountPriceEnd": "2026-12-07T07:59:59Z",
-          "sortFinalPrice": 23.44,
-          "sortAmountOff": 10.05,
-          "sortPercentOff": 30.01,
+          "sortdiscountPriceEnd": null,
+          "sortFinalPrice": 33.49,
+          "sortAmountOff": 0,
+          "sortPercentOff": 0,
           "waysToPlayLabels": []
         },
         {
@@ -8884,9 +8905,9 @@
           "__typename": "Product",
           "backgroundColor": "081f3c",
           "categories": [
-            "Games",
             "Nintendo Switch",
-            "Nintendo 3DS Family"
+            "Nintendo 3DS Family",
+            "Games"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -9201,11 +9222,6 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "games",
-              "name": "Games"
-            },
-            {
-              "__typename": "Category",
               "id": "nintendo_switch",
               "name": "Nintendo Switch"
             },
@@ -9213,6 +9229,11 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
+            },
+            {
+              "__typename": "Category",
+              "id": "games",
+              "name": "Games"
             }
           ],
           "genres": [],
@@ -9264,9 +9285,9 @@
           "__typename": "Product",
           "backgroundColor": "2b1488",
           "categories": [
-            "Games",
             "Nintendo Switch",
-            "Nintendo 3DS Family"
+            "Nintendo 3DS Family",
+            "Games"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -9412,7 +9433,7 @@
                 "dlcType": null,
                 "eshopDetails": {
                   "__typename": "EshopDetails",
-                  "discountPriceEnd": "2026-12-03T07:59:59Z",
+                  "discountPriceEnd": null,
                   "goldPoints": 0,
                   "baseGoldPoints": 0,
                   "goldPointOfferValue": null,
@@ -9435,12 +9456,12 @@
                 "prices": {
                   "__typename": "Prices",
                   "currency": "CAD",
-                  "discounted": true,
+                  "discounted": false,
                   "regularPrice": 79.99,
-                  "finalPrice": 19.99,
+                  "finalPrice": 79.99,
                   "pricePerUnit": null,
-                  "percentOff": 75.01,
-                  "amountOff": 60
+                  "percentOff": 0,
+                  "amountOff": 0
                 },
                 "productImage": {
                   "__typename": "CloudinaryAsset",
@@ -9547,7 +9568,7 @@
                 },
                 "eshopDetails": {
                   "__typename": "EshopDetails",
-                  "discountPriceEnd": "2026-12-03T07:59:59Z",
+                  "discountPriceEnd": null,
                   "goldPoints": 0,
                   "baseGoldPoints": 0,
                   "goldPointOfferValue": null,
@@ -9570,12 +9591,12 @@
                 "prices": {
                   "__typename": "Prices",
                   "currency": "CAD",
-                  "discounted": true,
+                  "discounted": false,
                   "regularPrice": 89.99,
-                  "finalPrice": 22.49,
+                  "finalPrice": 89.99,
                   "pricePerUnit": null,
-                  "percentOff": 75.01,
-                  "amountOff": 67.5
+                  "percentOff": 0,
+                  "amountOff": 0
                 },
                 "productImage": {
                   "__typename": "CloudinaryAsset",
@@ -9754,7 +9775,7 @@
           "dlcType": null,
           "eshopDetails": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-03T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -9773,12 +9794,12 @@
           "prices": {
             "__typename": "Prices",
             "currency": "CAD",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 79.99,
-            "finalPrice": 19.99,
+            "finalPrice": 79.99,
             "pricePerUnit": null,
-            "percentOff": 75.01,
-            "amountOff": 60
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -9826,11 +9847,6 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "games",
-              "name": "Games"
-            },
-            {
-              "__typename": "Category",
               "id": "nintendo_switch",
               "name": "Nintendo Switch"
             },
@@ -9838,6 +9854,11 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
+            },
+            {
+              "__typename": "Category",
+              "id": "games",
+              "name": "Games"
             }
           ],
           "genres": [],
@@ -9845,10 +9866,9 @@
           "apparelType": null,
           "baseColors": [],
           "collectibleType": null,
-          "collectionPriceRange": "$10 - $19.99",
+          "collectionPriceRange": "$60+",
           "collectionPriceRangeFilter": [
-            "On sale",
-            "$10 - $19.99"
+            "$60+"
           ],
           "controllerType": null,
           "corePlatforms": [
@@ -9871,25 +9891,23 @@
           "playerCount": "Single player",
           "playerCountDescription": null,
           "plushType": null,
-          "priceRange": "$10 - $19.99",
+          "priceRange": "$40+",
           "priceRangeFilter": [
-            "On sale",
-            "$10 - $19.99"
+            "$40+"
           ],
           "productType": [
             "Games"
           ],
           "replacementPart": null,
           "topLevelFilters": [
-            "Deals",
             "Demo available",
             "Games with DLC"
           ],
           "toyType": [],
-          "sortdiscountPriceEnd": "2026-12-03T07:59:59Z",
-          "sortFinalPrice": 19.99,
-          "sortAmountOff": 60,
-          "sortPercentOff": 75.01,
+          "sortdiscountPriceEnd": null,
+          "sortFinalPrice": 79.99,
+          "sortAmountOff": 0,
+          "sortPercentOff": 0,
           "waysToPlayLabels": []
         },
         {
@@ -10317,9 +10335,9 @@
           "__typename": "Product",
           "backgroundColor": "030304",
           "categories": [
+            "Nintendo Switch",
             "Games",
-            "Nintendo 3DS Family",
-            "Nintendo Switch"
+            "Nintendo 3DS Family"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -10466,7 +10484,7 @@
                 "dlcType": null,
                 "eshopDetails": {
                   "__typename": "EshopDetails",
-                  "discountPriceEnd": "2026-12-07T07:59:59Z",
+                  "discountPriceEnd": null,
                   "goldPoints": 0,
                   "baseGoldPoints": 0,
                   "goldPointOfferValue": null,
@@ -10489,12 +10507,12 @@
                 "prices": {
                   "__typename": "Prices",
                   "currency": "CAD",
-                  "discounted": true,
+                  "discounted": false,
                   "regularPrice": 24.99,
-                  "finalPrice": 12.49,
+                  "finalPrice": 24.99,
                   "pricePerUnit": null,
-                  "percentOff": 50.02,
-                  "amountOff": 12.5
+                  "percentOff": 0,
+                  "amountOff": 0
                 },
                 "productImage": {
                   "__typename": "CloudinaryAsset",
@@ -10611,7 +10629,7 @@
           "dlcType": null,
           "eshopDetails": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-07T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -10630,12 +10648,12 @@
           "prices": {
             "__typename": "Prices",
             "currency": "CAD",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 24.99,
-            "finalPrice": 12.49,
+            "finalPrice": 24.99,
             "pricePerUnit": null,
-            "percentOff": 50.02,
-            "amountOff": 12.5
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -10684,6 +10702,11 @@
           "graphCategories": [
             {
               "__typename": "Category",
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
+            },
+            {
+              "__typename": "Category",
               "id": "games",
               "name": "Games"
             },
@@ -10691,11 +10714,6 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
-            },
-            {
-              "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
             }
           ],
           "genres": [],
@@ -10703,10 +10721,9 @@
           "apparelType": null,
           "baseColors": [],
           "collectibleType": null,
-          "collectionPriceRange": "$10 - $19.99",
+          "collectionPriceRange": "$20 - $39.99",
           "collectionPriceRangeFilter": [
-            "On sale",
-            "$10 - $19.99"
+            "$20 - $39.99"
           ],
           "controllerType": null,
           "corePlatforms": [
@@ -10727,23 +10744,20 @@
           "playerCount": "Single player",
           "playerCountDescription": null,
           "plushType": null,
-          "priceRange": "$10 - $19.99",
+          "priceRange": "$20 - $39.99",
           "priceRangeFilter": [
-            "On sale",
-            "$10 - $19.99"
+            "$20 - $39.99"
           ],
           "productType": [
             "Games"
           ],
           "replacementPart": null,
-          "topLevelFilters": [
-            "Deals"
-          ],
+          "topLevelFilters": [],
           "toyType": [],
-          "sortdiscountPriceEnd": "2026-12-07T07:59:59Z",
-          "sortFinalPrice": 12.49,
-          "sortAmountOff": 12.5,
-          "sortPercentOff": 50.02,
+          "sortdiscountPriceEnd": null,
+          "sortFinalPrice": 24.99,
+          "sortAmountOff": 0,
+          "sortPercentOff": 0,
           "waysToPlayLabels": []
         },
         {
@@ -10751,8 +10765,8 @@
           "__typename": "Product",
           "backgroundColor": "d6f0fa",
           "categories": [
-            "Nintendo Switch",
             "Nintendo 3DS Family",
+            "Nintendo Switch",
             "Games"
           ],
           "edition": "Standard Edition",
@@ -10913,16 +10927,9 @@
                   },
                   {
                     "__typename": "ContentDescriptor",
-                    "id": "5uicHBTMphOYucWLfCKNxd",
+                    "id": "45tDlAomCY9ukpHytMbwfl",
                     "locale": "en_CA",
-                    "label": "Use of Alcohol",
-                    "type": "CONTENT_DESCRIPTOR"
-                  },
-                  {
-                    "__typename": "ContentDescriptor",
-                    "id": "whVhiOlf5dKb2zseJDgGr",
-                    "locale": "en_CA",
-                    "label": "Use of Tobacco",
+                    "label": "Use of Alcohol and Tobacco",
                     "type": "CONTENT_DESCRIPTOR"
                   },
                   {
@@ -11437,16 +11444,9 @@
             },
             {
               "__typename": "ContentDescriptor",
-              "id": "5uicHBTMphOYucWLfCKNxd",
+              "id": "45tDlAomCY9ukpHytMbwfl",
               "locale": "en_CA",
-              "label": "Use of Alcohol",
-              "type": "CONTENT_DESCRIPTOR"
-            },
-            {
-              "__typename": "ContentDescriptor",
-              "id": "whVhiOlf5dKb2zseJDgGr",
-              "locale": "en_CA",
-              "label": "Use of Tobacco",
+              "label": "Use of Alcohol and Tobacco",
               "type": "CONTENT_DESCRIPTOR"
             },
             {
@@ -11546,13 +11546,13 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
+              "id": "nintendo_3ds_family",
+              "name": "Nintendo 3DS Family"
             },
             {
               "__typename": "Category",
-              "id": "nintendo_3ds_family",
-              "name": "Nintendo 3DS Family"
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             },
             {
               "__typename": "Category",
@@ -11711,49 +11711,57 @@
             "uploadDate": "2027-02-04T00:00:00.000Z"
           },
           {
-            "@type": "ImageObject",
+            "@type": "VideoObject",
             "name": "Romancing SaGa 3: Destinies United gallery item 1",
             "description": "Romancing SaGa 3: Destinies United gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/c93a9028ac830ea8bbe333d63e3613799a6ba3c1bb1605526fa8b8ffbfed8724",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/c93a9028ac830ea8bbe333d63e3613799a6ba3c1bb1605526fa8b8ffbfed8724",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000114002/Video/955e3258e8d9f6d320d9d47536f3abc1ae1652c58996dfc4988ff71ca3bab49d",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000114002/Video/955e3258e8d9f6d320d9d47536f3abc1ae1652c58996dfc4988ff71ca3bab49d",
             "uploadDate": "2027-02-04T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Romancing SaGa 3: Destinies United gallery item 2",
             "description": "Romancing SaGa 3: Destinies United gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/1ea9eba094bc22d1d26f4381ce87263e7f11fa48cfc0446617ce05cdd01be37a",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/1ea9eba094bc22d1d26f4381ce87263e7f11fa48cfc0446617ce05cdd01be37a",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/c93a9028ac830ea8bbe333d63e3613799a6ba3c1bb1605526fa8b8ffbfed8724",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/c93a9028ac830ea8bbe333d63e3613799a6ba3c1bb1605526fa8b8ffbfed8724",
             "uploadDate": "2027-02-04T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Romancing SaGa 3: Destinies United gallery item 3",
             "description": "Romancing SaGa 3: Destinies United gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/792e311ca1bf3af232226c45d7e7d76e5fed907f1d0275bd2dac6bf3d95be3ee",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/792e311ca1bf3af232226c45d7e7d76e5fed907f1d0275bd2dac6bf3d95be3ee",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/1ea9eba094bc22d1d26f4381ce87263e7f11fa48cfc0446617ce05cdd01be37a",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/1ea9eba094bc22d1d26f4381ce87263e7f11fa48cfc0446617ce05cdd01be37a",
             "uploadDate": "2027-02-04T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Romancing SaGa 3: Destinies United gallery item 4",
             "description": "Romancing SaGa 3: Destinies United gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/e6aaad2383a06504e8ea77d2fde7ab25600e6e36b33a734a055644daa8c1c6c0",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/e6aaad2383a06504e8ea77d2fde7ab25600e6e36b33a734a055644daa8c1c6c0",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/792e311ca1bf3af232226c45d7e7d76e5fed907f1d0275bd2dac6bf3d95be3ee",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/792e311ca1bf3af232226c45d7e7d76e5fed907f1d0275bd2dac6bf3d95be3ee",
             "uploadDate": "2027-02-04T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Romancing SaGa 3: Destinies United gallery item 5",
             "description": "Romancing SaGa 3: Destinies United gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/a164c82eff0143f04c7ac13bc40a6b847660549dce1e9903768b7f604161611d",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/a164c82eff0143f04c7ac13bc40a6b847660549dce1e9903768b7f604161611d",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/e6aaad2383a06504e8ea77d2fde7ab25600e6e36b33a734a055644daa8c1c6c0",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/e6aaad2383a06504e8ea77d2fde7ab25600e6e36b33a734a055644daa8c1c6c0",
             "uploadDate": "2027-02-04T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Romancing SaGa 3: Destinies United gallery item 6",
             "description": "Romancing SaGa 3: Destinies United gallery item 6",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/a164c82eff0143f04c7ac13bc40a6b847660549dce1e9903768b7f604161611d",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/a164c82eff0143f04c7ac13bc40a6b847660549dce1e9903768b7f604161611d",
+            "uploadDate": "2027-02-04T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Romancing SaGa 3: Destinies United gallery item 7",
+            "description": "Romancing SaGa 3: Destinies United gallery item 7",
             "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/9c7d7ec31efa9fe62aac40dec24c116d35fb4b4a5d231e9db8afe28b89971888",
             "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000114002/9c7d7ec31efa9fe62aac40dec24c116d35fb4b4a5d231e9db8afe28b89971888",
             "uploadDate": "2027-02-04T00:00:00.000Z"
@@ -12102,6 +12110,12 @@
             }
           ],
           "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000114002/Video/955e3258e8d9f6d320d9d47536f3abc1ae1652c58996dfc4988ff71ca3bab49d",
+              "resourceType": "video",
+              "type": "upload"
+            },
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch/70010000114002/c93a9028ac830ea8bbe333d63e3613799a6ba3c1bb1605526fa8b8ffbfed8724",
@@ -13492,7 +13506,7 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -13586,10 +13600,10 @@
           "backgroundColor": "0588f8",
           "categories": [
             {
-              "__ref": "Category:nintendo_switch"
+              "__ref": "Category:nintendo_3ds_family"
             },
             {
-              "__ref": "Category:nintendo_3ds_family"
+              "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:games"
@@ -13779,7 +13793,7 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -14001,13 +14015,13 @@
           "backgroundColor": "d1d3cf",
           "categories": [
             {
-              "__ref": "Category:games"
+              "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
             },
             {
-              "__ref": "Category:nintendo_switch"
+              "__ref": "Category:games"
             }
           ],
           "edition": "Standard Edition",
@@ -15329,10 +15343,10 @@
           "backgroundColor": "80879c",
           "categories": [
             {
-              "__ref": "Category:nintendo_3ds_family"
+              "__ref": "Category:nintendo_switch"
             },
             {
-              "__ref": "Category:nintendo_switch"
+              "__ref": "Category:nintendo_3ds_family"
             },
             {
               "__ref": "Category:games"
@@ -16093,7 +16107,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-07T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -16116,12 +16130,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CAD",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 33.49,
-            "finalPrice": 23.44,
+            "finalPrice": 33.49,
             "pricePerUnit": null,
-            "percentOff": 30.01,
-            "amountOff": 10.05
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -16207,7 +16221,6 @@
             "collectible": null,
             "priceRange({\"type\":\"ALL\"})": "$20 - $39.99",
             "priceRangeFilter({\"type\":\"ALL\"})": [
-              "On sale",
               "$20 - $39.99"
             ],
             "controller": null,
@@ -16229,16 +16242,13 @@
             "plush": null,
             "priceRange": "$20 - $39.99",
             "priceRangeFilter": [
-              "On sale",
               "$20 - $39.99"
             ],
             "productType": [
               "Games"
             ],
             "replacementPart": null,
-            "topLevelFilters": [
-              "Deals"
-            ],
+            "topLevelFilters": [],
             "toy": []
           },
           "franchise": null,
@@ -16425,13 +16435,13 @@
           "backgroundColor": "081f3c",
           "categories": [
             {
-              "__ref": "Category:games"
-            },
-            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
+            },
+            {
+              "__ref": "Category:games"
             }
           ],
           "edition": "Standard Edition",
@@ -16564,7 +16574,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-03T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -16587,12 +16597,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CAD",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 79.99,
-            "finalPrice": 19.99,
+            "finalPrice": 79.99,
             "pricePerUnit": null,
-            "percentOff": 75.01,
-            "amountOff": 60
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -16655,13 +16665,13 @@
           "backgroundColor": "2b1488",
           "categories": [
             {
-              "__ref": "Category:games"
-            },
-            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
+            },
+            {
+              "__ref": "Category:games"
             }
           ],
           "edition": "Standard Edition",
@@ -16671,10 +16681,9 @@
             "apparel": null,
             "baseColors": [],
             "collectible": null,
-            "priceRange({\"type\":\"ALL\"})": "$10 - $19.99",
+            "priceRange({\"type\":\"ALL\"})": "$60+",
             "priceRangeFilter({\"type\":\"ALL\"})": [
-              "On sale",
-              "$10 - $19.99"
+              "$60+"
             ],
             "controller": null,
             "corePlatforms": [
@@ -16695,17 +16704,15 @@
               "Save Data Cloud"
             ],
             "plush": null,
-            "priceRange": "$10 - $19.99",
+            "priceRange": "$40+",
             "priceRangeFilter": [
-              "On sale",
-              "$10 - $19.99"
+              "$40+"
             ],
             "productType": [
               "Games"
             ],
             "replacementPart": null,
             "topLevelFilters": [
-              "Deals",
               "Demo available",
               "Games with DLC"
             ],
@@ -16840,7 +16847,7 @@
           },
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-03T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -16863,12 +16870,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CAD",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 89.99,
-            "finalPrice": 22.49,
+            "finalPrice": 89.99,
             "pricePerUnit": null,
-            "percentOff": 75.01,
-            "amountOff": 67.5
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -17264,7 +17271,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-07T07:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -17287,12 +17294,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CAD",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 24.99,
-            "finalPrice": 12.49,
+            "finalPrice": 24.99,
             "pricePerUnit": null,
-            "percentOff": 50.02,
-            "amountOff": 12.5
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -17360,13 +17367,13 @@
           "backgroundColor": "030304",
           "categories": [
             {
+              "__ref": "Category:nintendo_switch"
+            },
+            {
               "__ref": "Category:games"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
-            },
-            {
-              "__ref": "Category:nintendo_switch"
             }
           ],
           "edition": "Standard Edition",
@@ -17376,10 +17383,9 @@
             "apparel": null,
             "baseColors": [],
             "collectible": null,
-            "priceRange({\"type\":\"ALL\"})": "$10 - $19.99",
+            "priceRange({\"type\":\"ALL\"})": "$20 - $39.99",
             "priceRangeFilter({\"type\":\"ALL\"})": [
-              "On sale",
-              "$10 - $19.99"
+              "$20 - $39.99"
             ],
             "controller": null,
             "corePlatforms": [
@@ -17398,18 +17404,15 @@
               "Save Data Cloud"
             ],
             "plush": null,
-            "priceRange": "$10 - $19.99",
+            "priceRange": "$20 - $39.99",
             "priceRangeFilter": [
-              "On sale",
-              "$10 - $19.99"
+              "$20 - $39.99"
             ],
             "productType": [
               "Games"
             ],
             "replacementPart": null,
-            "topLevelFilters": [
-              "Deals"
-            ],
+            "topLevelFilters": [],
             "toy": []
           },
           "franchise": null,
@@ -17489,11 +17492,11 @@
           "label": "Mild Blood",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentDescriptor:{\"id\":\"whVhiOlf5dKb2zseJDgGr\",\"locale\":\"en_CA\"}": {
+        "ContentDescriptor:{\"id\":\"45tDlAomCY9ukpHytMbwfl\",\"locale\":\"en_CA\"}": {
           "__typename": "ContentDescriptor",
-          "id": "whVhiOlf5dKb2zseJDgGr",
+          "id": "45tDlAomCY9ukpHytMbwfl",
           "locale": "en_CA",
-          "label": "Use of Tobacco",
+          "label": "Use of Alcohol and Tobacco",
           "type": "CONTENT_DESCRIPTOR"
         },
         "Product:{\"sku\":\"7100001801\"}": {
@@ -17516,10 +17519,7 @@
               "__ref": "ContentDescriptor:{\"id\":\"5mpP5Bhsj6uDzq0NN43vFN\",\"locale\":\"en_CA\"}"
             },
             {
-              "__ref": "ContentDescriptor:{\"id\":\"5uicHBTMphOYucWLfCKNxd\",\"locale\":\"en_CA\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"whVhiOlf5dKb2zseJDgGr\",\"locale\":\"en_CA\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"45tDlAomCY9ukpHytMbwfl\",\"locale\":\"en_CA\"}"
             },
             {
               "__ref": "ContentDescriptor:{\"id\":\"PuUlZqXPrK4WzWD2LWYLV\",\"locale\":\"en_CA\"}"
@@ -17654,10 +17654,10 @@
           "backgroundColor": "d6f0fa",
           "categories": [
             {
-              "__ref": "Category:nintendo_switch"
+              "__ref": "Category:nintendo_3ds_family"
             },
             {
-              "__ref": "Category:nintendo_3ds_family"
+              "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:games"
@@ -17793,13 +17793,6 @@
               }
             }
           ]
-        },
-        "ContentDescriptor:{\"id\":\"45tDlAomCY9ukpHytMbwfl\",\"locale\":\"en_CA\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "45tDlAomCY9ukpHytMbwfl",
-          "locale": "en_CA",
-          "label": "Use of Alcohol and Tobacco",
-          "type": "CONTENT_DESCRIPTOR"
         },
         "Product:{\"sku\":\"7100105384\"}": {
           "__typename": "Product",
@@ -18067,7 +18060,7 @@
   "query": {
     "slug": "romancing-saga-3-destinies-united-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

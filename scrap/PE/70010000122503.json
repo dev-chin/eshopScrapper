@@ -2835,9 +2835,7 @@
           "accessibilityTags": null,
           "applicationId": "04000c7027bf6000",
           "appStoreUrl": null,
-          "availability": [
-            "Próximos lanzamientos"
-          ],
+          "availability": [],
           "baseSoftware": [],
           "categories": [
             {
@@ -2945,7 +2943,7 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": null,
-                "totalRomSize": "21509439488",
+                "totalRomSize": "21848129536",
                 "platform": "BEE"
               }
             ]
@@ -3127,9 +3125,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 149.99,
-            "finalPrice": 149.99,
+            "finalPrice": 112.49,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3193,7 +3191,7 @@
   "query": {
     "slug": "riders-republic-switch-2"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "mq62Pavy2CVKu_iv5pVuX",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
