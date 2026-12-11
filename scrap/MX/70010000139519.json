@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "3dJHNqpT9yVhZv86VhYXhw",
+              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": null
             }
           ],
@@ -2581,7 +2581,32 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/action-games",
+          "label": "Acción"
+        },
+        {
+          "url": "/store/games/tags/pixel-art-games",
+          "label": "Arte pixelado"
+        },
+        {
+          "url": "/store/games/tags/roguelike-games",
+          "label": "Niveles y mapas aleatorios"
+        },
+        {
+          "url": "/store/games/tags/platforming-games",
+          "label": "Plataformas"
+        },
+        {
+          "url": "/store/games/tags/games-with-random-maps-levels",
+          "label": "Recomenzar de cero tras las derrotas"
+        },
+        {
+          "url": "/store/games/tags/high-score-games",
+          "label": "Rompe récords"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/862d997587210018ffb937f40b3fb1534a5e7bb6ad40d5ada308951afe40b545"
       },
@@ -2644,49 +2669,57 @@
             "uploadDate": "2026-12-11T00:00:00.000Z"
           },
           {
-            "@type": "ImageObject",
+            "@type": "VideoObject",
             "name": "Brew & Dash gallery item 1",
             "description": "Brew & Dash gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/73f33d3fd2d6e99bb3779a4d45379abaf101cb9beb96bb853f3de2af3503fa23",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/73f33d3fd2d6e99bb3779a4d45379abaf101cb9beb96bb853f3de2af3503fa23",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000139519/Video/85ecee066d70287e3f30bccd153767474255b3551243146e60b712fbd6e8738a",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000139519/Video/85ecee066d70287e3f30bccd153767474255b3551243146e60b712fbd6e8738a",
             "uploadDate": "2026-12-11T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Brew & Dash gallery item 2",
             "description": "Brew & Dash gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/6a1f9dd510ab3f0a51a46c1a52bedd943777ea69b8b6baef504cc357ba8da754",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/6a1f9dd510ab3f0a51a46c1a52bedd943777ea69b8b6baef504cc357ba8da754",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/73f33d3fd2d6e99bb3779a4d45379abaf101cb9beb96bb853f3de2af3503fa23",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/73f33d3fd2d6e99bb3779a4d45379abaf101cb9beb96bb853f3de2af3503fa23",
             "uploadDate": "2026-12-11T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Brew & Dash gallery item 3",
             "description": "Brew & Dash gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/9cc8b73666db15a185b6b293ac5daaf7da3e2462352787f6803c77c0557c60b4",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/9cc8b73666db15a185b6b293ac5daaf7da3e2462352787f6803c77c0557c60b4",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/6a1f9dd510ab3f0a51a46c1a52bedd943777ea69b8b6baef504cc357ba8da754",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/6a1f9dd510ab3f0a51a46c1a52bedd943777ea69b8b6baef504cc357ba8da754",
             "uploadDate": "2026-12-11T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Brew & Dash gallery item 4",
             "description": "Brew & Dash gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/1e7edc9b2864c81e729d906d43a37c626c6f681883f14daa6cbfc65e883831a2",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/1e7edc9b2864c81e729d906d43a37c626c6f681883f14daa6cbfc65e883831a2",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/9cc8b73666db15a185b6b293ac5daaf7da3e2462352787f6803c77c0557c60b4",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/9cc8b73666db15a185b6b293ac5daaf7da3e2462352787f6803c77c0557c60b4",
             "uploadDate": "2026-12-11T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Brew & Dash gallery item 5",
             "description": "Brew & Dash gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/574ece95e16f63849fa13a0ad61c7fc80f89e3c79b11b49ccacbd511e46069ad",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/574ece95e16f63849fa13a0ad61c7fc80f89e3c79b11b49ccacbd511e46069ad",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/1e7edc9b2864c81e729d906d43a37c626c6f681883f14daa6cbfc65e883831a2",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/1e7edc9b2864c81e729d906d43a37c626c6f681883f14daa6cbfc65e883831a2",
             "uploadDate": "2026-12-11T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Brew & Dash gallery item 6",
             "description": "Brew & Dash gallery item 6",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/574ece95e16f63849fa13a0ad61c7fc80f89e3c79b11b49ccacbd511e46069ad",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/574ece95e16f63849fa13a0ad61c7fc80f89e3c79b11b49ccacbd511e46069ad",
+            "uploadDate": "2026-12-11T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Brew & Dash gallery item 7",
+            "description": "Brew & Dash gallery item 7",
             "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/2ac8950cfa02d35f24928079013102acc294d0bf3319315df05e91b589a39d10",
             "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000139519/2ac8950cfa02d35f24928079013102acc294d0bf3319315df05e91b589a39d10",
             "uploadDate": "2026-12-11T00:00:00.000Z"
@@ -2774,15 +2807,48 @@
           "url({\"relative\":true})": "/es-mx/store/products/brew-and-dash-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "PIXEL_ART",
+                "label": "Arte pixelado"
+              },
+              {
+                "__typename": "Tag",
+                "code": "REPLAYABLE_MAP",
+                "label": "Niveles y mapas aleatorios"
+              },
+              {
+                "__typename": "Tag",
+                "code": "JUMPING",
+                "label": "Plataformas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "STARTING_OVER",
+                "label": "Recomenzar de cero tras las derrotas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "SCORE_ATTACK",
+                "label": "Rompe récords"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Acción"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
           "applicationId": "010092302a956000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2811,9 +2877,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000139519&v_loggedin=false&v_currency=MXN&v_price=55.00&v_country=MX",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2959,6 +3025,12 @@
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000139519/Video/85ecee066d70287e3f30bccd153767474255b3551243146e60b712fbd6e8738a",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch/70010000139519/73f33d3fd2d6e99bb3779a4d45379abaf101cb9beb96bb853f3de2af3503fa23",
               "resourceType": "image",
               "type": "upload"
@@ -3038,7 +3110,7 @@
   "query": {
     "slug": "brew-and-dash-switch"
   },
-  "buildId": "kA0Pp1aBoNTf8C30vqL6F",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
