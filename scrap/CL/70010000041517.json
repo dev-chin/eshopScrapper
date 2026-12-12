@@ -2581,7 +2581,20 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/adventure-games",
+          "label": "Aventura"
+        },
+        {
+          "url": "/store/games/tags/role-playing-games",
+          "label": "Juego de rol"
+        },
+        {
+          "url": "/store/games/tags/choose-your-difficulty-games",
+          "label": "Elige el nivel de dificultad"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000041517/9a419484480bf6efe4c739f2a240d108c5b0d2446bf178b22a82aea4185522f3"
       },
@@ -2774,8 +2787,25 @@
           "url({\"relative\":true})": "/es-cl/store/products/elements-destiny-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Elige el nivel de dificultad"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ADVENTURE",
+                "label": "Aventura"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "Juego de rol"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -3054,7 +3084,7 @@
   "query": {
     "slug": "elements-destiny-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

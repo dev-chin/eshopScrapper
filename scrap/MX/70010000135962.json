@@ -2831,7 +2831,8 @@
           "applicationId": "0100fb0029f3e000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2860,9 +2861,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000135962&v_loggedin=false&v_currency=MXN&v_price=399.00&v_country=MX",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -3106,7 +3107,7 @@
   "query": {
     "slug": "shikhondo-blue-pieta-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

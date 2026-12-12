@@ -2736,9 +2736,9 @@
           "__typename": "Product",
           "compatibility": {
             "__typename": "Compatibility",
-            "status": "NO_ROM_FOUND",
-            "caption": "Sin probar - Se comprobará la compatibilidad más adelante.",
-            "captionNote": "",
+            "status": "PLAYABLE",
+            "caption": "Compatible – El comportamiento del juego es coherente con Nintendo Switch.",
+            "captionNote": null,
             "details": []
           },
           "nsuid": "70010000134760",
@@ -2869,18 +2869,24 @@
           "shipDateDisplay": null,
           "softwareDetails": {
             "__typename": "SoftwareDetails",
-            "rights": [],
+            "rights": [
+              {
+                "__typename": "Rights",
+                "isLendable": true,
+                "titleId": "0100ba4026488000"
+              }
+            ],
             "romSizes": [
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": null,
-                "totalRomSize": null,
+                "totalRomSize": "278921216",
                 "platform": "HAC"
               },
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": null,
-                "totalRomSize": null,
+                "totalRomSize": "278921216",
                 "platform": "BEE"
               }
             ]
@@ -3058,7 +3064,7 @@
   "query": {
     "slug": "everything-is-crab-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

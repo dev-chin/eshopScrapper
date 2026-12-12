@@ -2611,7 +2611,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/full-throttle-all-american-racing-switch/",
             "priceCurrency": "PEN",
-            "price": "20.99",
+            "price": "16.79",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2777,9 +2777,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 20.99,
-            "finalPrice": 20.99,
+            "finalPrice": 16.79,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2821,7 +2821,8 @@
           "applicationId": "0100dc602a5aa000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2850,10 +2851,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000138203&v_loggedin=false&v_currency=PEN&v_price=16.79&v_country=PE",
+            "discountPriceEnd": "2027-01-01T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3099,7 +3100,7 @@
   "query": {
     "slug": "full-throttle-all-american-racing-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

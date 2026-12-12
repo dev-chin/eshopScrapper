@@ -2581,7 +2581,16 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/action-games",
+          "label": "Acción"
+        },
+        {
+          "url": "/store/games/tags/platforming-games",
+          "label": "Plataformas"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000140801/c76d72d212ef0447d6f6545fb07121e542c8d8d341d82058cf653473a107a3a3"
       },
@@ -2768,8 +2777,20 @@
           "url({\"relative\":true})": "/es-ar/store/products/yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "JUMPING",
+                "label": "Plataformas"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Acción"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -3043,7 +3064,7 @@
   "query": {
     "slug": "yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

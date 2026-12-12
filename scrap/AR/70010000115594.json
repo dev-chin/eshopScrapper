@@ -2717,11 +2717,6 @@
         }
       ],
       "initialApolloState": {
-        "Category:games": {
-          "__typename": "Category",
-          "id": "games",
-          "name": "Games"
-        },
         "Category:nintendo_switch": {
           "__typename": "Category",
           "id": "nintendo_switch",
@@ -2731,6 +2726,11 @@
           "__typename": "Category",
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
+        },
+        "Category:games": {
+          "__typename": "Category",
+          "id": "games",
+          "name": "Games"
         },
         "Product:{\"sku\":\"7100115594\"}": {
           "__typename": "Product",
@@ -2787,13 +2787,13 @@
           "baseSoftware": [],
           "categories": [
             {
-              "__ref": "Category:games"
-            },
-            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
+            },
+            {
+              "__ref": "Category:games"
             }
           ],
           "capacity": null,
@@ -3066,7 +3066,7 @@
   "query": {
     "slug": "breaking-gates-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
