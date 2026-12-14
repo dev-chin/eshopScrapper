@@ -2575,18 +2575,21 @@
               "__contentType": "moduleRichText",
               "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": {
+                "nodeType": "document",
                 "data": {},
                 "content": [
                   {
+                    "nodeType": "paragraph",
                     "data": {},
                     "content": [
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       },
                       {
+                        "nodeType": "embedded-entry-inline",
                         "data": {
                           "target": {
                             "metadata": {
@@ -2628,22 +2631,23 @@
                             }
                           }
                         },
-                        "content": [],
-                        "nodeType": "embedded-entry-inline"
+                        "content": []
                       },
                       {
-                        "data": {},
+                        "nodeType": "text",
+                        "value": "Last chance to get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
                         "marks": [],
-                        "value": "Get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
-                        "nodeType": "text"
+                        "data": {}
                       },
                       {
+                        "nodeType": "hyperlink",
                         "data": {
                           "uri": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15575?_gl=1*cm0vj8*_gcl_au*Nzg2MDE2NTM5LjE3Mjg5MjE3ODQ.*_ga*MTgyOTYxMTY4OS4xNzE3Njg5OTIw*_ga_F6ERC4HMNZ*MTczMzUxODU1My40NC4xLjE3MzM1MTg2MzkuMC4wLjA."
                         },
                         "content": [
                           {
-                            "data": {},
+                            "nodeType": "text",
+                            "value": "See details.",
                             "marks": [
                               {
                                 "type": "underline"
@@ -2652,23 +2656,19 @@
                                 "type": "bold"
                               }
                             ],
-                            "value": "See details.",
-                            "nodeType": "text"
+                            "data": {}
                           }
-                        ],
-                        "nodeType": "hyperlink"
+                        ]
                       },
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       }
-                    ],
-                    "nodeType": "paragraph"
+                    ]
                   }
-                ],
-                "nodeType": "document"
+                ]
               }
             }
           ],
@@ -2778,7 +2778,24 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/action-games",
+          "label": "Action"
+        },
+        {
+          "url": "/store/games/tags/adventure-games",
+          "label": "Adventure"
+        },
+        {
+          "url": "/store/games/tags/platforming-games",
+          "label": "Platforming"
+        },
+        {
+          "url": "/store/games/tags/voiced-characters-games",
+          "label": "Voiced characters"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000142898/e391bf3a082731b4d27134c01e68430a3edfc3d96eedcdccce147e55329f67d3"
       },
@@ -2971,8 +2988,30 @@
           "url({\"relative\":true})": "/us/store/products/seedbo-and-that-time-the-sun-exploded-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "JUMPING",
+                "label": "Platforming"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Voiced characters"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Action"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ADVENTURE",
+                "label": "Adventure"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -3229,7 +3268,7 @@
   "query": {
     "slug": "seedbo-and-that-time-the-sun-exploded-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

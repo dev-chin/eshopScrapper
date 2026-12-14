@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-ar/store/products/cat-me-if-you-can-switch/",
             "priceCurrency": "ARS",
-            "price": "27218.55",
+            "price": "19052.98",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2781,9 +2781,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "ARS",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 27218.55,
-            "finalPrice": 27218.55,
+            "finalPrice": 19052.98,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2819,7 +2819,8 @@
           "applicationId": "010024602920c000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2848,10 +2849,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000133189&v_loggedin=false&v_currency=ARS&v_price=19052.98&v_country=AR",
+            "discountPriceEnd": "2026-12-28T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3092,7 +3093,7 @@
   "query": {
     "slug": "cat-me-if-you-can-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

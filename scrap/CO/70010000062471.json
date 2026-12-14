@@ -2742,6 +2742,11 @@
         }
       ],
       "initialApolloState": {
+        "Category:games": {
+          "__typename": "Category",
+          "id": "games",
+          "name": "Games"
+        },
         "Category:nintendo_switch": {
           "__typename": "Category",
           "id": "nintendo_switch",
@@ -2751,11 +2756,6 @@
           "__typename": "Category",
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
-        },
-        "Category:games": {
-          "__typename": "Category",
-          "id": "games",
-          "name": "Games"
         },
         "Product:{\"sku\":\"7100062471\"}": {
           "__typename": "Product",
@@ -2829,18 +2829,19 @@
           "applicationId": "0100fc701a420000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
+            {
+              "__ref": "Category:games"
+            },
             {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
-            },
-            {
-              "__ref": "Category:games"
             }
           ],
           "capacity": null,
@@ -2858,9 +2859,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000062471&v_loggedin=false&v_currency=COP&v_price=12000.00&v_country=CO",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -3087,7 +3088,7 @@
   "query": {
     "slug": "twigs-adventure-64-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

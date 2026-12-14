@@ -2597,8 +2597,8 @@
           "offers": {
             "@type": "Offer",
             "url": "/es-ar/store/products/witchbrook-switch-2/",
-            "priceCurrency": null,
-            "price": null,
+            "priceCurrency": "ARS",
+            "price": "38720.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2755,7 +2755,14 @@
             "label": "Nintendo Switch 2",
             "code": "NINTENDO_SWITCH_2"
           },
-          "prices({\"personalized\":false})": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "ARS",
+            "discounted": false,
+            "regularPrice": 38720,
+            "finalPrice": 38720,
+            "pricePerUnit": null
+          },
           "productImage": {
             "__typename": "CloudinaryAsset",
             "publicId": "store/software/switch2/70010000136264/17c5c96f405bde21c6bf2396bf6dfd2dacd329f53d08634191e4732ba2cbff0d",
@@ -2828,7 +2835,7 @@
           "metaDescription": null,
           "metaTitle": null,
           "miscDescriptions": null,
-          "miscNetworkDescriptions": null,
+          "miscNetworkDescriptions": "Estas funciones están disponibles en televisores compatibles:\n- Salida de 120 Hz",
           "miscPeripheralDescriptions": null,
           "numberOfPlayers": {
             "__typename": "NumberOfPlayers",
@@ -2869,7 +2876,13 @@
           "shipDateDisplay": null,
           "softwareDetails": {
             "__typename": "SoftwareDetails",
-            "rights": [],
+            "rights": [
+              {
+                "__typename": "Rights",
+                "isLendable": true,
+                "titleId": "0400888022700000"
+              }
+            ],
             "romSizes": [
               {
                 "__typename": "RomSize",
@@ -2880,7 +2893,7 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "1258291200",
-                "totalRomSize": null,
+                "totalRomSize": "1130364928",
                 "platform": "BEE"
               }
             ]
@@ -3057,7 +3070,7 @@
   "query": {
     "slug": "witchbrook-switch-2"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

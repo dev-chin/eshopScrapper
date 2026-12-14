@@ -2611,7 +2611,7 @@
             "@type": "Offer",
             "url": "/es-mx/store/products/yamigatari-for3st-switch/",
             "priceCurrency": "MXN",
-            "price": "165.00",
+            "price": "148.50",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2777,9 +2777,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 165,
-            "finalPrice": 165,
+            "finalPrice": 148.5,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2820,7 +2820,8 @@
           "applicationId": "0100dbe02903e000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2849,10 +2850,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000130375&v_loggedin=false&v_currency=MXN&v_price=148.50&v_country=MX",
+            "discountPriceEnd": "2026-12-30T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3106,7 +3107,7 @@
   "query": {
     "slug": "yamigatari-for3st-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

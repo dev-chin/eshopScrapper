@@ -2575,18 +2575,21 @@
               "__contentType": "moduleRichText",
               "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": {
+                "nodeType": "document",
                 "data": {},
                 "content": [
                   {
+                    "nodeType": "paragraph",
                     "data": {},
                     "content": [
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       },
                       {
+                        "nodeType": "embedded-entry-inline",
                         "data": {
                           "target": {
                             "metadata": {
@@ -2628,22 +2631,23 @@
                             }
                           }
                         },
-                        "content": [],
-                        "nodeType": "embedded-entry-inline"
+                        "content": []
                       },
                       {
-                        "data": {},
+                        "nodeType": "text",
+                        "value": "Last chance to get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
                         "marks": [],
-                        "value": "Get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
-                        "nodeType": "text"
+                        "data": {}
                       },
                       {
+                        "nodeType": "hyperlink",
                         "data": {
                           "uri": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15575?_gl=1*cm0vj8*_gcl_au*Nzg2MDE2NTM5LjE3Mjg5MjE3ODQ.*_ga*MTgyOTYxMTY4OS4xNzE3Njg5OTIw*_ga_F6ERC4HMNZ*MTczMzUxODU1My40NC4xLjE3MzM1MTg2MzkuMC4wLjA."
                         },
                         "content": [
                           {
-                            "data": {},
+                            "nodeType": "text",
+                            "value": "See details.",
                             "marks": [
                               {
                                 "type": "underline"
@@ -2652,23 +2656,19 @@
                                 "type": "bold"
                               }
                             ],
-                            "value": "See details.",
-                            "nodeType": "text"
+                            "data": {}
                           }
-                        ],
-                        "nodeType": "hyperlink"
+                        ]
                       },
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       }
-                    ],
-                    "nodeType": "paragraph"
+                    ]
                   }
-                ],
-                "nodeType": "document"
+                ]
               }
             }
           ],
@@ -2778,7 +2778,20 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/action-games",
+          "label": "Action"
+        },
+        {
+          "url": "/store/games/tags/shooting-games",
+          "label": "Shooting"
+        },
+        {
+          "url": "/store/games/tags/games-with-puzzle-solving-elements",
+          "label": "Puzzle-solving elements"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000142896/20d4489c70a45927a7d1351e29166e5e47145933f8cd4df77d49719d02930c1b"
       },
@@ -2955,8 +2968,25 @@
           "url({\"relative\":true})": "/us/store/products/vector-trek-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "MYSTERY",
+                "label": "Puzzle-solving elements"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Action"
+              },
+              {
+                "__typename": "Tag",
+                "code": "SHOOTING",
+                "label": "Shooting"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -3212,7 +3242,7 @@
   "query": {
     "slug": "vector-trek-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

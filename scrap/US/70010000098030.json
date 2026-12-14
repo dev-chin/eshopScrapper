@@ -2575,18 +2575,21 @@
               "__contentType": "moduleRichText",
               "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": {
+                "nodeType": "document",
                 "data": {},
                 "content": [
                   {
+                    "nodeType": "paragraph",
                     "data": {},
                     "content": [
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       },
                       {
+                        "nodeType": "embedded-entry-inline",
                         "data": {
                           "target": {
                             "metadata": {
@@ -2628,22 +2631,23 @@
                             }
                           }
                         },
-                        "content": [],
-                        "nodeType": "embedded-entry-inline"
+                        "content": []
                       },
                       {
-                        "data": {},
+                        "nodeType": "text",
+                        "value": "Last chance to get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
                         "marks": [],
-                        "value": "Get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
-                        "nodeType": "text"
+                        "data": {}
                       },
                       {
+                        "nodeType": "hyperlink",
                         "data": {
                           "uri": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15575?_gl=1*cm0vj8*_gcl_au*Nzg2MDE2NTM5LjE3Mjg5MjE3ODQ.*_ga*MTgyOTYxMTY4OS4xNzE3Njg5OTIw*_ga_F6ERC4HMNZ*MTczMzUxODU1My40NC4xLjE3MzM1MTg2MzkuMC4wLjA."
                         },
                         "content": [
                           {
-                            "data": {},
+                            "nodeType": "text",
+                            "value": "See details.",
                             "marks": [
                               {
                                 "type": "underline"
@@ -2652,23 +2656,19 @@
                                 "type": "bold"
                               }
                             ],
-                            "value": "See details.",
-                            "nodeType": "text"
+                            "data": {}
                           }
-                        ],
-                        "nodeType": "hyperlink"
+                        ]
                       },
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       }
-                    ],
-                    "nodeType": "paragraph"
+                    ]
                   }
-                ],
-                "nodeType": "document"
+                ]
               }
             }
           ],
@@ -3317,7 +3317,7 @@
   "query": {
     "slug": "remnants-of-the-rift-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

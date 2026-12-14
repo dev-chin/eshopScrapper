@@ -3594,9 +3594,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 12421,
-            "finalPrice": 12421,
+            "finalPrice": 6210,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3843,7 +3843,7 @@
   "query": {
     "slug": "cipheur-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

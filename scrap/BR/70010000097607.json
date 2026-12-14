@@ -3334,23 +3334,6 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700030197\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
                 "__ref": "Product:{\"sku\":\"7700032306\"}"
               }
             },
@@ -3420,6 +3403,23 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700037111\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700030197\"}"
               }
             },
             {
@@ -3533,44 +3533,6 @@
             "__typename": "TopLevelCategory",
             "code": "GAMES",
             "label": "Jogos"
-          }
-        },
-        "Product:{\"sku\":\"7700030197\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000030197",
-          "name": "Cipheur - Season 2",
-          "urlKey": "cipheur-season-2-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "pt_BR",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 52,
-            "finalPrice": 52,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000030197/c1c37b83380e5b8821effb9157bfa17c8be9501a533961c2654aae766195c0d9"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700030197",
-          "url({\"relative\":true})": "/pt-br/store/products/cipheur-season-2-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
           }
         },
         "Product:{\"sku\":\"7700032306\"}": {
@@ -3705,9 +3667,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 69.46,
-            "finalPrice": 69.46,
+            "finalPrice": 34.73,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3756,6 +3718,44 @@
           "soldOutPermanent": null,
           "sku": "7700037111",
           "url({\"relative\":true})": "/pt-br/store/products/cipheur-season-6-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700030197\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000030197",
+          "name": "Cipheur - Season 2",
+          "urlKey": "cipheur-season-2-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "pt_BR",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": false,
+            "regularPrice": 52,
+            "finalPrice": 52,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000030197/c1c37b83380e5b8821effb9157bfa17c8be9501a533961c2654aae766195c0d9"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700030197",
+          "url({\"relative\":true})": "/pt-br/store/products/cipheur-season-2-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -3833,7 +3833,7 @@
   "query": {
     "slug": "cipheur-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

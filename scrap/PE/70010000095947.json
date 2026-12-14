@@ -2603,7 +2603,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/subway-simulator-2025-city-train-switch/",
             "priceCurrency": "PEN",
-            "price": "47.99",
+            "price": "11.04",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2825,9 +2825,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 47.99,
-            "finalPrice": 47.99,
+            "finalPrice": 11.04,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2888,8 +2888,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000095947&v_loggedin=false&v_currency=PEN&v_price=47.99&v_country=PE",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000095947&v_loggedin=false&v_currency=PEN&v_price=11.04&v_country=PE",
+            "discountPriceEnd": "2026-12-25T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3172,7 +3172,7 @@
   "query": {
     "slug": "subway-simulator-2025-city-train-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

@@ -2611,7 +2611,7 @@
             "@type": "Offer",
             "url": "/es-mx/store/products/dungeon-of-love-catch-monsters-to-make-a-perfect-anime-boyfriend-switch/",
             "priceCurrency": "MXN",
-            "price": "156.00",
+            "price": "390.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2769,9 +2769,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 390,
-            "finalPrice": 156,
+            "finalPrice": 390,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2843,8 +2843,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000092639&v_loggedin=false&v_currency=MXN&v_price=156.00&v_country=MX",
-            "discountPriceEnd": "2026-12-11T07:59:59Z"
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000092639&v_loggedin=false&v_currency=MXN&v_price=390.00&v_country=MX",
+            "discountPriceEnd": null
           },
           "exclusive": null,
           "facets": {
@@ -3098,7 +3098,7 @@
   "query": {
     "slug": "dungeon-of-love-catch-monsters-to-make-a-perfect-anime-boyfriend-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

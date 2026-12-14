@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-ar/store/products/the-bathrooms-switch/",
             "priceCurrency": "ARS",
-            "price": "7429.00",
+            "price": "2799.99",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2765,9 +2765,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "ARS",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 7429,
-            "finalPrice": 7429,
+            "finalPrice": 2799.99,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2834,8 +2834,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000135773&v_loggedin=false&v_currency=ARS&v_price=7429.00&v_country=AR",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000135773&v_loggedin=false&v_currency=ARS&v_price=2799.99&v_country=AR",
+            "discountPriceEnd": "2027-01-01T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3095,7 +3095,7 @@
   "query": {
     "slug": "the-bathrooms-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

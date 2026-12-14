@@ -2575,18 +2575,21 @@
               "__contentType": "moduleRichText",
               "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": {
+                "nodeType": "document",
                 "data": {},
                 "content": [
                   {
+                    "nodeType": "paragraph",
                     "data": {},
                     "content": [
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       },
                       {
+                        "nodeType": "embedded-entry-inline",
                         "data": {
                           "target": {
                             "metadata": {
@@ -2628,22 +2631,23 @@
                             }
                           }
                         },
-                        "content": [],
-                        "nodeType": "embedded-entry-inline"
+                        "content": []
                       },
                       {
-                        "data": {},
+                        "nodeType": "text",
+                        "value": "Last chance to get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
                         "marks": [],
-                        "value": "Get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
-                        "nodeType": "text"
+                        "data": {}
                       },
                       {
+                        "nodeType": "hyperlink",
                         "data": {
                           "uri": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15575?_gl=1*cm0vj8*_gcl_au*Nzg2MDE2NTM5LjE3Mjg5MjE3ODQ.*_ga*MTgyOTYxMTY4OS4xNzE3Njg5OTIw*_ga_F6ERC4HMNZ*MTczMzUxODU1My40NC4xLjE3MzM1MTg2MzkuMC4wLjA."
                         },
                         "content": [
                           {
-                            "data": {},
+                            "nodeType": "text",
+                            "value": "See details.",
                             "marks": [
                               {
                                 "type": "underline"
@@ -2652,23 +2656,19 @@
                                 "type": "bold"
                               }
                             ],
-                            "value": "See details.",
-                            "nodeType": "text"
+                            "data": {}
                           }
-                        ],
-                        "nodeType": "hyperlink"
+                        ]
                       },
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       }
-                    ],
-                    "nodeType": "paragraph"
+                    ]
                   }
-                ],
-                "nodeType": "document"
+                ]
               }
             }
           ],
@@ -3743,7 +3743,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700041258\"}"
+                "__ref": "Product:{\"sku\":\"7700035741\"}"
               }
             },
             {
@@ -3760,7 +3760,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700035741\"}"
+                "__ref": "Product:{\"sku\":\"7700041258\"}"
               }
             },
             {
@@ -3972,9 +3972,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "USD",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 14.19,
-            "finalPrice": 14.19,
+            "finalPrice": 7.09,
             "pricePerUnit": null
           },
           "productImage": {
@@ -4106,44 +4106,6 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700041258\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000041258",
-          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 9",
-          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "en_US",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "USD",
-            "discounted": false,
-            "regularPrice": 14.99,
-            "finalPrice": 14.99,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000041258/01cc8ac6585bb5a325710c62fee8da84180660fc8fb9fcebd658cd5d48b6b5ac"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700041258",
-          "url({\"relative\":true})": "/us/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700035741\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -4175,6 +4137,44 @@
           "soldOutPermanent": null,
           "sku": "7700035741",
           "url({\"relative\":true})": "/us/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-4-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700041258\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000041258",
+          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 9",
+          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "en_US",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "USD",
+            "discounted": false,
+            "regularPrice": 14.99,
+            "finalPrice": 14.99,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000041258/01cc8ac6585bb5a325710c62fee8da84180660fc8fb9fcebd658cd5d48b6b5ac"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700041258",
+          "url({\"relative\":true})": "/us/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -4245,7 +4245,7 @@
   "query": {
     "slug": "pixel-cross-stitch-color-by-number-seasons-collection-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

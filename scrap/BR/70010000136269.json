@@ -2597,8 +2597,8 @@
           "offers": {
             "@type": "Offer",
             "url": "/pt-br/store/products/witchbrook-switch/",
-            "priceCurrency": null,
-            "price": null,
+            "priceCurrency": "BRL",
+            "price": "83.99",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2744,9 +2744,9 @@
           "__typename": "Product",
           "compatibility": {
             "__typename": "Compatibility",
-            "status": "NO_ROM_FOUND",
-            "caption": "Não testado – a compatibilidade será testada no futuro.",
-            "captionNote": "",
+            "status": "PLAYABLE",
+            "caption": "Compatível – o comportamento do jogo é consistente com o Nintendo Switch.",
+            "captionNote": null,
             "details": []
           },
           "nsuid": "70010000136269",
@@ -2761,7 +2761,14 @@
             "label": "Nintendo Switch",
             "code": "NINTENDO_SWITCH"
           },
-          "prices({\"personalized\":false})": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": false,
+            "regularPrice": 83.99,
+            "finalPrice": 83.99,
+            "pricePerUnit": null
+          },
           "productImage": {
             "__typename": "CloudinaryAsset",
             "publicId": "store/software/switch/70010000136269/17c5c96f405bde21c6bf2396bf6dfd2dacd329f53d08634191e4732ba2cbff0d",
@@ -2875,18 +2882,24 @@
           "shipDateDisplay": null,
           "softwareDetails": {
             "__typename": "SoftwareDetails",
-            "rights": [],
+            "rights": [
+              {
+                "__typename": "Rights",
+                "isLendable": true,
+                "titleId": "0100676021c2a000"
+              }
+            ],
             "romSizes": [
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "1258291200",
-                "totalRomSize": null,
+                "totalRomSize": "1135607808",
                 "platform": "HAC"
               },
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "1258291200",
-                "totalRomSize": null,
+                "totalRomSize": "1135607808",
                 "platform": "BEE"
               }
             ]
@@ -3063,7 +3076,7 @@
   "query": {
     "slug": "witchbrook-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

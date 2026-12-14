@@ -2603,7 +2603,7 @@
             "@type": "Offer",
             "url": "/es-mx/store/products/anime-girls-royal-romance-switch/",
             "priceCurrency": "MXN",
-            "price": "215.99",
+            "price": "71.92",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2753,9 +2753,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 215.99,
-            "finalPrice": 215.99,
+            "finalPrice": 71.92,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2816,8 +2816,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000095910&v_loggedin=false&v_currency=MXN&v_price=215.99&v_country=MX",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000095910&v_loggedin=false&v_currency=MXN&v_price=71.92&v_country=MX",
+            "discountPriceEnd": "2027-01-02T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3058,7 +3058,7 @@
   "query": {
     "slug": "anime-girls-royal-romance-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

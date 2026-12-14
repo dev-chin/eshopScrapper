@@ -2575,18 +2575,21 @@
               "__contentType": "moduleRichText",
               "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
               "richText": {
+                "nodeType": "document",
                 "data": {},
                 "content": [
                   {
+                    "nodeType": "paragraph",
                     "data": {},
                     "content": [
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       },
                       {
+                        "nodeType": "embedded-entry-inline",
                         "data": {
                           "target": {
                             "metadata": {
@@ -2628,22 +2631,23 @@
                             }
                           }
                         },
-                        "content": [],
-                        "nodeType": "embedded-entry-inline"
+                        "content": []
                       },
                       {
-                        "data": {},
+                        "nodeType": "text",
+                        "value": "Last chance to get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
                         "marks": [],
-                        "value": "Get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
-                        "nodeType": "text"
+                        "data": {}
                       },
                       {
+                        "nodeType": "hyperlink",
                         "data": {
                           "uri": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/15575?_gl=1*cm0vj8*_gcl_au*Nzg2MDE2NTM5LjE3Mjg5MjE3ODQ.*_ga*MTgyOTYxMTY4OS4xNzE3Njg5OTIw*_ga_F6ERC4HMNZ*MTczMzUxODU1My40NC4xLjE3MzM1MTg2MzkuMC4wLjA."
                         },
                         "content": [
                           {
-                            "data": {},
+                            "nodeType": "text",
+                            "value": "See details.",
                             "marks": [
                               {
                                 "type": "underline"
@@ -2652,23 +2656,19 @@
                                 "type": "bold"
                               }
                             ],
-                            "value": "See details.",
-                            "nodeType": "text"
+                            "data": {}
                           }
-                        ],
-                        "nodeType": "hyperlink"
+                        ]
                       },
                       {
-                        "data": {},
-                        "marks": [],
+                        "nodeType": "text",
                         "value": "",
-                        "nodeType": "text"
+                        "marks": [],
+                        "data": {}
                       }
-                    ],
-                    "nodeType": "paragraph"
+                    ]
                   }
-                ],
-                "nodeType": "document"
+                ]
               }
             }
           ],
@@ -3565,7 +3565,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700028830\"}"
+                "__ref": "Product:{\"sku\":\"7700038646\"}"
               }
             },
             {
@@ -3599,7 +3599,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700038646\"}"
+                "__ref": "Product:{\"sku\":\"7700028830\"}"
               }
             },
             {
@@ -3811,12 +3811,12 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700028830\"}": {
+        "Product:{\"sku\":\"7700038646\"}": {
           "__typename": "Product",
           "compatibility": null,
-          "nsuid": "70070000028830",
-          "name": "Cipheur - Season 1",
-          "urlKey": "cipheur-season-1-switch",
+          "nsuid": "70070000038646",
+          "name": "Cipheur - Season 7",
+          "urlKey": "cipheur-season-7-switch",
           "upgradeDescription": null,
           "isSalableQty": true,
           "isUpgrade": false,
@@ -3829,19 +3829,19 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "USD",
-            "discounted": false,
-            "regularPrice": 8.5,
-            "finalPrice": 8.5,
+            "discounted": true,
+            "regularPrice": 13.39,
+            "finalPrice": 6.69,
             "pricePerUnit": null
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000028830/ef6dd09bfa0124a9e4fedec9352fa860b0d1f336f5b9a000473089d10e7a25eb"
+            "publicId": "store/software/switch/70070000038646/a3c39a8559b07723df1b13865ddaf7b7fdb394f35f15b71e4a6fe080da375eb3"
           },
           "size": null,
           "soldOutPermanent": null,
-          "sku": "7700028830",
-          "url({\"relative\":true})": "/us/store/products/cipheur-season-1-switch/",
+          "sku": "7700038646",
+          "url({\"relative\":true})": "/us/store/products/cipheur-season-7-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -3887,12 +3887,12 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700038646\"}": {
+        "Product:{\"sku\":\"7700028830\"}": {
           "__typename": "Product",
           "compatibility": null,
-          "nsuid": "70070000038646",
-          "name": "Cipheur - Season 7",
-          "urlKey": "cipheur-season-7-switch",
+          "nsuid": "70070000028830",
+          "name": "Cipheur - Season 1",
+          "urlKey": "cipheur-season-1-switch",
           "upgradeDescription": null,
           "isSalableQty": true,
           "isUpgrade": false,
@@ -3906,18 +3906,18 @@
             "__typename": "Prices",
             "currency": "USD",
             "discounted": false,
-            "regularPrice": 13.39,
-            "finalPrice": 13.39,
+            "regularPrice": 8.5,
+            "finalPrice": 8.5,
             "pricePerUnit": null
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000038646/a3c39a8559b07723df1b13865ddaf7b7fdb394f35f15b71e4a6fe080da375eb3"
+            "publicId": "store/software/switch/70070000028830/ef6dd09bfa0124a9e4fedec9352fa860b0d1f336f5b9a000473089d10e7a25eb"
           },
           "size": null,
           "soldOutPermanent": null,
-          "sku": "7700038646",
-          "url({\"relative\":true})": "/us/store/products/cipheur-season-7-switch/",
+          "sku": "7700028830",
+          "url({\"relative\":true})": "/us/store/products/cipheur-season-1-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -4040,7 +4040,7 @@
   "query": {
     "slug": "cipheur-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

@@ -2730,11 +2730,6 @@
         }
       ],
       "initialApolloState": {
-        "Category:nintendo_3ds_family": {
-          "__typename": "Category",
-          "id": "nintendo_3ds_family",
-          "name": "Nintendo 3DS Family"
-        },
         "Category:games": {
           "__typename": "Category",
           "id": "games",
@@ -2744,6 +2739,11 @@
           "__typename": "Category",
           "id": "nintendo_switch",
           "name": "Nintendo Switch"
+        },
+        "Category:nintendo_3ds_family": {
+          "__typename": "Category",
+          "id": "nintendo_3ds_family",
+          "name": "Nintendo 3DS Family"
         },
         "Product:{\"sku\":\"7100133023\"}": {
           "__typename": "Product",
@@ -2808,13 +2808,13 @@
           "baseSoftware": [],
           "categories": [
             {
-              "__ref": "Category:nintendo_3ds_family"
-            },
-            {
               "__ref": "Category:games"
             },
             {
               "__ref": "Category:nintendo_switch"
+            },
+            {
+              "__ref": "Category:nintendo_3ds_family"
             }
           ],
           "capacity": null,
@@ -3067,7 +3067,7 @@
   "query": {
     "slug": "steins-gate-octet-of-shifting-space-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
