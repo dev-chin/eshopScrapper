@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2581,7 +2581,24 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/strategy-games",
+          "label": "Estratégia"
+        },
+        {
+          "url": "/store/games/tags/role-playing-games",
+          "label": "RPG"
+        },
+        {
+          "url": "/store/games/tags/character-customization-games",
+          "label": "Customização de personagem"
+        },
+        {
+          "url": "/store/games/tags/choose-your-difficulty-games",
+          "label": "Escolha a dificuldade"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000122976/617e7f7d4824aef8f4a6d50d5631c6560b70e43148789e301cf4d9dd579f04f8"
       },
@@ -2782,8 +2799,30 @@
           "url({\"relative\":true})": "/pt-br/store/products/dice-gambit-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_CUSTOMIZE",
+                "label": "Customização de personagem"
+              },
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Escolha a dificuldade"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "STRATEGY",
+                "label": "Estratégia"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "RPG"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -2888,13 +2927,13 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": null,
-                "totalRomSize": "1838153728",
+                "totalRomSize": "1831862272",
                 "platform": "HAC"
               },
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": null,
-                "totalRomSize": "1838153728",
+                "totalRomSize": "1831862272",
                 "platform": "BEE"
               }
             ]
@@ -3082,7 +3121,7 @@
   "query": {
     "slug": "dice-gambit-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
