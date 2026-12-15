@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2531,7 +2531,7 @@
       "meta": {
         "title": "Broken Sword - Las Fuerzas del Mal: Reforged para Nintendo Switch - Sitio Oficial de Nintendo para Colombia",
         "description": "Compra Broken Sword - Las Fuerzas del Mal: Reforged para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
-        "canonicalUrl": "https://www.nintendo.com/es-co/store/products/broken-sword-the-smoking-mirror-reforged-switch/"
+        "canonicalUrl": "https://www.nintendo.com/es-co/store/products/broken-sword-the-smoking-mirror-reforged-nintendo-switch-2-edition-switch-2/"
       },
       "analytics": {
         "pageType": "Game Detail Page",
@@ -2864,7 +2864,7 @@
           "requiresSubscription": false,
           "seo": {
             "__typename": "SEO",
-            "canonicalUrl": "https://www.nintendo.com/es-co/store/products/broken-sword-the-smoking-mirror-reforged-switch/"
+            "canonicalUrl": "https://www.nintendo.com/es-co/store/products/broken-sword-the-smoking-mirror-reforged-nintendo-switch-2-edition-switch-2/"
           },
           "shipDateDisplay": null,
           "softwareDetails": {
@@ -2912,6 +2912,40 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7100110852\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "Standard Edition",
+              "value": "Standard Edition",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "Standard Edition",
+                  "type": "edition",
+                  "value": "Standard Edition"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7100147221\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "Standard Edition",
+              "value": "Standard Edition",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "Standard Edition",
+                  "type": "edition",
+                  "value": "Standard Edition"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7500086940\"}"
               }
             }
           ],
@@ -3036,6 +3070,82 @@
             "label": "Juegos"
           }
         },
+        "Product:{\"sku\":\"7100147221\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70010000147221",
+          "name": "Broken Sword - Las Fuerzas del Mal: Reforged - Nintendo Switch 2 Edition",
+          "urlKey": "broken-sword-the-smoking-mirror-reforged-nintendo-switch-2-edition-switch-2",
+          "upgradeDescription": "Resolución 4K (2160p) en modo TV, Full HD (1080p) en modo sobremesa y modo portátil.\nCompatibilidad total con los controles tipo ratón de los Joy-Con™ 2.",
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_CO",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "COP",
+            "discounted": false,
+            "regularPrice": 97900,
+            "finalPrice": 97900,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000147221/e296cf1b16f4c4c799a32d0a9453d0db07255da6c2a5c1f63cbecf1ead4e8118"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7100147221",
+          "url({\"relative\":true})": "/es-co/store/products/broken-sword-the-smoking-mirror-reforged-nintendo-switch-2-edition-switch-2/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7500086940\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70050000086940",
+          "name": "Broken Sword - Las Fuerzas del Mal: Reforged - paquete de mejora a la versión Nintendo Switch™ 2 Edition",
+          "urlKey": "broken-sword-the-smoking-mirror-reforged-nintendo-switch-2-edition-upgrade-pack-switch-2",
+          "upgradeDescription": "Resolución 4K (2160p) en modo TV, Full HD (1080p) en modo sobremesa y portátil.\nCompatibilidad total con los controles tipo ratón Joy-Con™ 2.",
+          "isSalableQty": true,
+          "isUpgrade": true,
+          "locale": "es_CO",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "COP",
+            "discounted": false,
+            "regularPrice": 16300,
+            "finalPrice": 16300,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70050000086940/e296cf1b16f4c4c799a32d0a9453d0db07255da6c2a5c1f63cbecf1ead4e8118"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7500086940",
+          "url({\"relative\":true})": "/es-co/store/products/broken-sword-the-smoking-mirror-reforged-nintendo-switch-2-edition-upgrade-pack-switch-2/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
         "ContentDescriptor:{\"id\":\"2yLZuBB4hcU7TFOhEj94R2\",\"locale\":\"es_CO\"}": {
           "__typename": "ContentDescriptor",
           "id": "2yLZuBB4hcU7TFOhEj94R2",
@@ -3103,7 +3213,7 @@
   "query": {
     "slug": "broken-sword-the-smoking-mirror-reforged-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

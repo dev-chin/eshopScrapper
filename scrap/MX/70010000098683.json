@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -3444,6 +3444,23 @@
                 }
               ],
               "product": {
+                "__ref": "Product:{\"sku\":\"7700041258\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
                 "__ref": "Product:{\"sku\":\"7700032302\"}"
               }
             },
@@ -3512,7 +3529,24 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700041258\"}"
+                "__ref": "Product:{\"sku\":\"7700032303\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700035741\"}"
               }
             },
             {
@@ -3547,40 +3581,6 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700037360\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
-                "__ref": "Product:{\"sku\":\"7700032303\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
-                "__ref": "Product:{\"sku\":\"7700035741\"}"
               }
             }
           ],
@@ -3681,6 +3681,44 @@
             "label": "Juegos"
           }
         },
+        "Product:{\"sku\":\"7700041258\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000041258",
+          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 9",
+          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_MX",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "MXN",
+            "discounted": false,
+            "regularPrice": 253.68,
+            "finalPrice": 253.68,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000041258/01cc8ac6585bb5a325710c62fee8da84180660fc8fb9fcebd658cd5d48b6b5ac"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700041258",
+          "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
         "Product:{\"sku\":\"7700032302\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3737,9 +3775,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 243.43,
-            "finalPrice": 243.43,
+            "finalPrice": 121.71,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3813,9 +3851,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 230.5,
-            "finalPrice": 115.25,
+            "finalPrice": 230.5,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3826,120 +3864,6 @@
           "soldOutPermanent": null,
           "sku": "7700038523",
           "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-7-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
-        "Product:{\"sku\":\"7700041258\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000041258",
-          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 9",
-          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_MX",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "MXN",
-            "discounted": false,
-            "regularPrice": 253.68,
-            "finalPrice": 253.68,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000041258/01cc8ac6585bb5a325710c62fee8da84180660fc8fb9fcebd658cd5d48b6b5ac"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700041258",
-          "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-9-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
-        "Product:{\"sku\":\"7700029113\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000029113",
-          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 1",
-          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_MX",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "MXN",
-            "discounted": true,
-            "regularPrice": 159.02,
-            "finalPrice": 79.51,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000029113/bef9daff63003c4360a0c36fbf5ea5aa0fd4eb508cb212e58dd7f89aa4dfc3a2"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700029113",
-          "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
-        "Product:{\"sku\":\"7700037360\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000037360",
-          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 6",
-          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_MX",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "MXN",
-            "discounted": false,
-            "regularPrice": 214.3,
-            "finalPrice": 214.3,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000037360/ba4686cbe3bf69191a78833cc1c7e3e9d87ae41d2674b85d364311486c7d666a"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700037360",
-          "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -4003,9 +3927,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 188.97,
-            "finalPrice": 94.48,
+            "finalPrice": 188.97,
             "pricePerUnit": null
           },
           "productImage": {
@@ -4016,6 +3940,82 @@
           "soldOutPermanent": null,
           "sku": "7700035741",
           "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-4-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700029113\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000029113",
+          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 1",
+          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_MX",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "MXN",
+            "discounted": false,
+            "regularPrice": 159.02,
+            "finalPrice": 159.02,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000029113/bef9daff63003c4360a0c36fbf5ea5aa0fd4eb508cb212e58dd7f89aa4dfc3a2"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700029113",
+          "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-1-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700037360\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000037360",
+          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 6",
+          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_MX",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "MXN",
+            "discounted": false,
+            "regularPrice": 214.3,
+            "finalPrice": 214.3,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000037360/ba4686cbe3bf69191a78833cc1c7e3e9d87ae41d2674b85d364311486c7d666a"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700037360",
+          "url({\"relative\":true})": "/es-mx/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -4048,7 +4048,7 @@
   "query": {
     "slug": "pixel-cross-stitch-color-by-number-seasons-collection-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

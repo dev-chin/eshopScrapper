@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2583,7 +2583,7 @@
       "merchBanner": null,
       "customProductTags": [],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4"
       },
       "linkedData": [
         {
@@ -2593,12 +2593,12 @@
           ],
           "name": "Spyro™: A Realm Beyond",
           "description": "Compra Spyro™: A Realm Beyond para Nintendo Switch 2 en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
-          "image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c",
+          "image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4",
           "offers": {
             "@type": "Offer",
             "url": "/es-ar/store/products/spyro-a-realm-beyond-switch-2/",
-            "priceCurrency": null,
-            "price": null,
+            "priceCurrency": "ARS",
+            "price": "74999.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2616,15 +2616,19 @@
           "genre": null,
           "gameEdition": "Standard Edition",
           "applicationCategory": "Game",
-          "playMode": null,
+          "playMode": [
+            "TV mode",
+            "Tabletop mode",
+            "Handheld mode"
+          ],
           "numberOfPlayers": {
             "@type": "QuantitativeValue",
-            "minValue": null,
+            "minValue": 1,
             "maxValue": null,
             "unitText": "players"
           },
-          "contentRating": "Aún sin calificar",
-          "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c",
+          "contentRating": "Todos +10",
+          "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4",
           "publisher": {
             "@type": "Organization",
             "name": "Activision"
@@ -2635,9 +2639,9 @@
             "@type": "ImageObject",
             "name": "Spyro™: A Realm Beyond gallery item 0",
             "description": "Spyro™: A Realm Beyond gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c",
-            "uploadDate": "2027-12-31T00:00:00.000Z"
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4",
+            "uploadDate": "2027-04-02T00:00:00.000Z"
           },
           {
             "@type": "VideoObject",
@@ -2645,7 +2649,55 @@
             "description": "Spyro™: A Realm Beyond gallery item 1",
             "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch2/70010000128119/Video/e538e8d233305e2ff39e43de2829107c854f47e43fe44f06e012f6181cb46528",
             "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch2/70010000128119/Video/e538e8d233305e2ff39e43de2829107c854f47e43fe44f06e012f6181cb46528",
-            "uploadDate": "2027-12-31T00:00:00.000Z"
+            "uploadDate": "2027-04-02T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Spyro™: A Realm Beyond gallery item 2",
+            "description": "Spyro™: A Realm Beyond gallery item 2",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/e34017137b4468fbc034147359966d429f3cb1491b15802a024ce0a1e07f494a",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/e34017137b4468fbc034147359966d429f3cb1491b15802a024ce0a1e07f494a",
+            "uploadDate": "2027-04-02T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Spyro™: A Realm Beyond gallery item 3",
+            "description": "Spyro™: A Realm Beyond gallery item 3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/516c67c73a3c0c8d5f1f1ced037694d08d5a7468cf70280b03226a53433141e4",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/516c67c73a3c0c8d5f1f1ced037694d08d5a7468cf70280b03226a53433141e4",
+            "uploadDate": "2027-04-02T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Spyro™: A Realm Beyond gallery item 4",
+            "description": "Spyro™: A Realm Beyond gallery item 4",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/a3bd635a4c36fb4fefd98a2539f751f54fc75df1088c24bcfadf67b3b0ed74f1",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/a3bd635a4c36fb4fefd98a2539f751f54fc75df1088c24bcfadf67b3b0ed74f1",
+            "uploadDate": "2027-04-02T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Spyro™: A Realm Beyond gallery item 5",
+            "description": "Spyro™: A Realm Beyond gallery item 5",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/4a84645222854b6bc604db44044b3cd0b997cb56481e1297dca72dfe03f5a3ea",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/4a84645222854b6bc604db44044b3cd0b997cb56481e1297dca72dfe03f5a3ea",
+            "uploadDate": "2027-04-02T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Spyro™: A Realm Beyond gallery item 6",
+            "description": "Spyro™: A Realm Beyond gallery item 6",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/5ac30b60df4cd2d726bc34ff941c9f0fddaceb40ee59c72d8379cdb2256eefc2",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/5ac30b60df4cd2d726bc34ff941c9f0fddaceb40ee59c72d8379cdb2256eefc2",
+            "uploadDate": "2027-04-02T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Spyro™: A Realm Beyond gallery item 7",
+            "description": "Spyro™: A Realm Beyond gallery item 7",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/ed48828364b4654d38d72e94e7e28d066ffdca769c87ea3eed3d8d3157a666bb",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000128119/ed48828364b4654d38d72e94e7e28d066ffdca769c87ea3eed3d8d3157a666bb",
+            "uploadDate": "2027-04-02T00:00:00.000Z"
           }
         ],
         {
@@ -2688,6 +2740,98 @@
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
         },
+        "Product:{\"sku\":\"7500082171\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Próximos lanzamientos"
+          ],
+          "demoNsuid": null,
+          "dlcType": {
+            "__typename": "DlcType",
+            "label": "Individual",
+            "code": "INDIVIDUAL"
+          },
+          "exclusive": null,
+          "facets": {
+            "__typename": "Facets",
+            "corePlatforms": [
+              "Nintendo Switch 2"
+            ]
+          },
+          "id": "70050000082171",
+          "isSalableQty": true,
+          "locale": "es_AR",
+          "name": "Spyro™: A Realm Beyond - Aspecto Rechoncho de Spyro™",
+          "nsuid": "70050000082171",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "prices({\"personalized\":false})": null,
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70050000082171/8014f258695a9f26c3c21c87366cbb3a5a06b240133fd4f8926b3cf884b091cc",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "releaseDate": "2027-04-02T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "showWidely": true,
+          "sku": "7500082171",
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "spyro-a-realm-beyond-chonky-spyro-skin-70050000082171-switch-2"
+        },
+        "Product:{\"sku\":\"7500082191\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Próximos lanzamientos"
+          ],
+          "demoNsuid": null,
+          "dlcType": {
+            "__typename": "DlcType",
+            "label": "Individual",
+            "code": "INDIVIDUAL"
+          },
+          "exclusive": null,
+          "facets": {
+            "__typename": "Facets",
+            "corePlatforms": [
+              "Nintendo Switch 2"
+            ]
+          },
+          "id": "70050000082191",
+          "isSalableQty": true,
+          "locale": "es_AR",
+          "name": "Spyro™: A Realm Beyond - 10 aspectos hechos a mano para Spyro™",
+          "nsuid": "70050000082191",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "prices({\"personalized\":false})": null,
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70050000082191/00a63f7dcbc4acc4ceae26766a5dd2cdbe76789284a333de30dfff7ebdbeaa1d",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "releaseDate": "2027-04-02T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "showWidely": true,
+          "sku": "7500082191",
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "spyro-a-realm-beyond-10-handcrafted-spyro-skins-70050000082191-switch-2"
+        },
         "Product:{\"sku\":\"7100128119\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -2703,13 +2847,20 @@
             "label": "Nintendo Switch 2",
             "code": "NINTENDO_SWITCH_2"
           },
-          "prices({\"personalized\":false})": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "ARS",
+            "discounted": false,
+            "regularPrice": 74999,
+            "finalPrice": 74999,
+            "pricePerUnit": null
+          },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000128119/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c",
+            "publicId": "store/software/switch2/70010000128119/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4",
             "resourceType": "image",
             "type": "upload",
-            "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/b7078e1c0e21daf3f2699c3e7709ede7b17bb3eaba872a2226d4e4944fb8377c"
+            "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/8ea8db0a50bb2a93eb21689c1cd8d827cdca3844ef2d46d3276a6f6cb4147ce4"
           },
           "size": null,
           "soldOutPermanent": null,
@@ -2725,6 +2876,7 @@
           "applicationId": "040073e028a5e000",
           "appStoreUrl": null,
           "availability": [
+            "Reserva",
             "Próximos lanzamientos"
           ],
           "baseSoftware": [],
@@ -2744,7 +2896,7 @@
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
-          "description({\"html\":true})": "<p>Agrega ya el juego a tu lista de deseados y prepárate para la audaz nueva aventura de Spyro™.<br><br>Remonta vuelo por un reino extraño y maravilloso.<br><br>Tras quedar varado, Spyro™ emprende un viaje para encontrar el camino de regreso a casa, que se interrumpe ante la llegada de una feroz fuerza invasora conocida como los carroñeros.<br><br>Spyro™ debe forjar nuevas alianzas y pelear para proteger este reino antes de que cambie para siempre.<br><br>Siente la libertad de volar mientras te elevas sobre paisajes vívidos, te abres paso entre las copas de los árboles, te lanzas desde grandes alturas y avanzas por este nuevo reino en la evolución más audaz de Spyro™ hasta ahora.<br><br>Atraviesa los cielos y encadena caídas en picada, ascensos y giros cerrados mientras recorres el mundo a tu manera.<br><br>Esta es la nueva evolución de Spyro™, creada por Toys For Bob y diseñada para que el dragón morado vuele más alto que nunca.</p>",
+          "description({\"html\":true})": "<p>Reserva y recibe:<br><br>- Aspecto Rechoncho de Spyro™<br><br>¡Vuela como Spyro™ en una aventura totalmente nueva!<br><br>Spyro™ se encuentra varado en el fascinante reino de Emestria, una tierra extraña y vibrante, rebosante de magia que despierta de forma repentina tras su llegada. Esta energía mística podría ser el camino de Spyro™ de regreso a casa, pero él no es el único atraído por su poder.<br><br>Los carroñeros, un antiguo mal que se creía desterrado de este reino, regresaron para invadir Emestria y despojarla de su magia. Ahora, Spyro™ debe buscar la ayuda de nuevos aliados para luchar contra esta horda despiadada y, con suerte, encontrar el camino de regreso a casa.<br><br>Despliega tus alas y explora el mundo abierto de Emestria, y protege este reino antes de que cambie para siempre.<br><br>ELÉVATE<br>Ábrete camino a través del reino encadenando caídas en picada, ascensos y giros cerrados mientras exploras el mundo a tu manera. Vuela sobre pantanos infestados, esquiva puestos de avanzada enemigos y asciende por un bosque colosal con total libertad.<br><br>UN REINO DE POSIBILIDADES<br>Recorre las vastas y variadas regiones de Emestria, desde el apacible santuario del Valle arcádico hasta las ardientes y devastadas arenas de las Dunas humeantes. Descubre un mundo rebosante de exuberante flora, criaturas curiosas y feroces bestias.<br><br>DALO TODO<br>Elimina enemigos desde el cielo o enfréntate a ellos cuerpo a cuerpo con un nuevo y emocionante estilo de combate. Lanza bolas de fuego desde lejos o lucha codo a codo con los carroñeros. Agarra a los enemigos y lánzalos unos contra otros y, luego, desata una lluvia de fuego que los aniquile.<br><br>MÁS ALLÁ DE LOS LÍMITES<br>Desata al dragón que llevas dentro y elige las habilidades que definirán tu aventura. Descubre el misterio de los ancestros para dominar el arte del vuelo y aprende a aprovechar la magia legendaria. ¡Supera tus límites y conviértete en el héroe que Emestria necesita!</p>",
           "disclaimer": "<p>©/TM/® 2026 Activision Publishing, Inc.</p>",
           "displayChokingHazard": null,
           "displayProp65": null,
@@ -2753,10 +2905,10 @@
           "enableRetailCrawler": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPreorderable": true,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000128119&v_loggedin=false&v_currency=ARS&v_price=74999.00&v_country=AR",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2776,27 +2928,39 @@
           "metaDescription": null,
           "metaTitle": null,
           "miscDescriptions": null,
-          "miscNetworkDescriptions": null,
+          "miscNetworkDescriptions": "Este programa es compatible con los siguientes accesorios y funciones:\n- Sonido envolvente (lineal PCM)\n\nEstas funciones están disponibles en televisores compatibles:\n- Salida de HDR",
           "miscPeripheralDescriptions": null,
           "numberOfPlayers": {
             "__typename": "NumberOfPlayers",
-            "system": null,
+            "system": {
+              "__typename": "PlayerCount",
+              "max": null,
+              "min": 1,
+              "label": "Un jugador"
+            },
             "local": null,
             "online": null
           },
-          "description": "Agrega ya el juego a tu lista de deseados y prepárate para la audaz nueva aventura de Spyro™.\n\nRemonta vuelo por un reino extraño y maravilloso.\n\nTras quedar varado, Spyro™ emprende un viaje para encontrar el camino de regreso a casa, que se interrumpe ante la llegada de una feroz fuerza invasora conocida como los carroñeros.\n\nSpyro™ debe forjar nuevas alianzas y pelear para proteger este reino antes de que cambie para siempre.\n\nSiente la libertad de volar mientras te elevas sobre paisajes vívidos, te abres paso entre las copas de los árboles, te lanzas desde grandes alturas y avanzas por este nuevo reino en la evolución más audaz de Spyro™ hasta ahora.\n\nAtraviesa los cielos y encadena caídas en picada, ascensos y giros cerrados mientras recorres el mundo a tu manera.\n\nEsta es la nueva evolución de Spyro™, creada por Toys For Bob y diseñada para que el dragón morado vuele más alto que nunca.",
+          "description": "Reserva y recibe:\n\n- Aspecto Rechoncho de Spyro™\n\n¡Vuela como Spyro™ en una aventura totalmente nueva!\n\nSpyro™ se encuentra varado en el fascinante reino de Emestria, una tierra extraña y vibrante, rebosante de magia que despierta de forma repentina tras su llegada. Esta energía mística podría ser el camino de Spyro™ de regreso a casa, pero él no es el único atraído por su poder.\n\nLos carroñeros, un antiguo mal que se creía desterrado de este reino, regresaron para invadir Emestria y despojarla de su magia. Ahora, Spyro™ debe buscar la ayuda de nuevos aliados para luchar contra esta horda despiadada y, con suerte, encontrar el camino de regreso a casa.\n\nDespliega tus alas y explora el mundo abierto de Emestria, y protege este reino antes de que cambie para siempre.\n\nELÉVATE\nÁbrete camino a través del reino encadenando caídas en picada, ascensos y giros cerrados mientras exploras el mundo a tu manera. Vuela sobre pantanos infestados, esquiva puestos de avanzada enemigos y asciende por un bosque colosal con total libertad.\n\nUN REINO DE POSIBILIDADES\nRecorre las vastas y variadas regiones de Emestria, desde el apacible santuario del Valle arcádico hasta las ardientes y devastadas arenas de las Dunas humeantes. Descubre un mundo rebosante de exuberante flora, criaturas curiosas y feroces bestias.\n\nDALO TODO\nElimina enemigos desde el cielo o enfréntate a ellos cuerpo a cuerpo con un nuevo y emocionante estilo de combate. Lanza bolas de fuego desde lejos o lucha codo a codo con los carroñeros. Agarra a los enemigos y lánzalos unos contra otros y, luego, desata una lluvia de fuego que los aniquile.\n\nMÁS ALLÁ DE LOS LÍMITES\nDesata al dragón que llevas dentro y elige las habilidades que definirán tu aventura. Descubre el misterio de los ancestros para dominar el arte del vuelo y aprende a aprovechar la magia legendaria. ¡Supera tus límites y conviértete en el héroe que Emestria necesita!",
           "playerCountDescription": "Single Player",
           "platinumPoints": null,
           "prePurchase": null,
           "productCode": "BEEPACHPA",
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/e4be31358fb5b6fe9776db3250695c7965ffd01944b4eaeb9e2e748e16550e18"
+            "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128119/4bc94fadd489d946f6f5417a1ec95a666d8b2255b605bddba29e4fce31c3f8cb"
           },
           "publisherNotifications({\"html\":true})": null,
           "relatedArticles": [],
           "qtyAllowedPerCustomer": null,
-          "downloadableContents": [],
+          "downloadableContents": [
+            {
+              "__ref": "Product:{\"sku\":\"7500082171\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7500082191\"}"
+            }
+          ],
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
@@ -2817,13 +2981,13 @@
               },
               {
                 "__typename": "RomSize",
-                "estimatedRomSize": null,
+                "estimatedRomSize": "20971520000",
                 "totalRomSize": null,
                 "platform": "BEE"
               }
             ]
           },
-          "softwareDeveloper": null,
+          "softwareDeveloper": "Toys For Bob",
           "startShippingDate": null,
           "topLegalDisclaimer": null,
           "upc": "TBD",
@@ -2845,19 +3009,42 @@
               "product": {
                 "__ref": "Product:{\"sku\":\"7100128119\"}"
               }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700041020\"}"
+              }
             }
           ],
           "voucherNsuid": null,
-          "backgroundColor": "090316",
+          "backgroundColor": "3f38a8",
           "contentDescriptors": [
             {
-              "__ref": "ContentDescriptor:{\"id\":\"1qsop4GRJRqzTajbXtaAUZ\",\"locale\":\"es_AR\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"7KOoNYQ2rND5E5vgWQjxlt\",\"locale\":\"es_AR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_AR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"390PoEPj7B3hb5HzJNJpg3\",\"locale\":\"es_AR\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"2SIoM7BFS3Dd4wPi49hVxv\",\"locale\":\"es_AR\"}"
+            "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_AR\"}"
           },
-          "headline": "Agrégalo a tu lista de deseados y prepárate para la nueva aventura de Spyro™.",
+          "headline": "Vuela por los cielos el 2 de abril, 2027. ¡Ahora disponible para reservar!",
           "id": "70010000128119",
           "localeAlternates": [],
           "nsoFeatures": null,
@@ -2869,20 +3056,80 @@
               "code": "NINTENDO_SWITCH_2"
             }
           ],
-          "playModes": null,
+          "playModes": [
+            {
+              "__typename": "PlayMode",
+              "code": "TV_MODE",
+              "label": "TV mode"
+            },
+            {
+              "__typename": "PlayMode",
+              "code": "TABLETOP_MODE",
+              "label": "Tabletop mode"
+            },
+            {
+              "__typename": "PlayMode",
+              "code": "HANDHELD_MODE",
+              "label": "Handheld mode"
+            }
+          ],
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
               "publicId": "/store/software/switch2/70010000128119/Video/e538e8d233305e2ff39e43de2829107c854f47e43fe44f06e012f6181cb46528",
               "resourceType": "video",
               "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000128119/e34017137b4468fbc034147359966d429f3cb1491b15802a024ce0a1e07f494a",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000128119/516c67c73a3c0c8d5f1f1ced037694d08d5a7468cf70280b03226a53433141e4",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000128119/a3bd635a4c36fb4fefd98a2539f751f54fc75df1088c24bcfadf67b3b0ed74f1",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000128119/4a84645222854b6bc604db44044b3cd0b997cb56481e1297dca72dfe03f5a3ea",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000128119/5ac30b60df4cd2d726bc34ff941c9f0fddaceb40ee59c72d8379cdb2256eefc2",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000128119/ed48828364b4654d38d72e94e7e28d066ffdca769c87ea3eed3d8d3157a666bb",
+              "resourceType": "image",
+              "type": "upload"
             }
           ],
-          "releaseDate": "2027-12-31T00:00:00.000Z",
-          "releaseDateDisplay": "2027",
+          "releaseDate": "2027-04-02T00:00:00.000Z",
+          "releaseDateDisplay": null,
           "softwareContents": [],
           "softwarePublisher": "Activision",
           "supportedLanguages": [
+            "Japanese",
+            "French",
+            "German",
+            "Italian",
+            "Spanish",
+            "Simplified Chinese",
+            "Latin American Spanish",
+            "Brazilian Portuguese",
             "American English"
           ],
           "topLevelCategory": {
@@ -2891,22 +3138,74 @@
             "label": "Juegos"
           }
         },
-        "ContentDescriptor:{\"id\":\"1qsop4GRJRqzTajbXtaAUZ\",\"locale\":\"es_AR\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "1qsop4GRJRqzTajbXtaAUZ",
+        "Product:{\"sku\":\"7700041020\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000041020",
+          "name": "Spyro™: A Realm Beyond - Edición Digital Deluxe",
+          "urlKey": "spyro-a-realm-beyond-digital-deluxe-edition-switch-2",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
           "locale": "es_AR",
-          "label": "Visite www.esrb.org para clasificar la información.",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "ARS",
+            "discounted": false,
+            "regularPrice": 84999,
+            "finalPrice": 84999,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70070000041020/398b7919e76ca102ee727a8a95d7860cccd2b206536e801c999505c3ee8ed3a9"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700041020",
+          "url({\"relative\":true})": "/es-ar/store/products/spyro-a-realm-beyond-digital-deluxe-edition-switch-2/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "ContentDescriptor:{\"id\":\"7KOoNYQ2rND5E5vgWQjxlt\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "7KOoNYQ2rND5E5vgWQjxlt",
+          "locale": "es_AR",
+          "label": "Humor vulgar",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentRating:{\"id\":\"2SIoM7BFS3Dd4wPi49hVxv\",\"locale\":\"es_AR\"}": {
-          "__typename": "ContentRating",
-          "id": "2SIoM7BFS3Dd4wPi49hVxv",
+        "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "4rXfJg3rY2e58ECl3iULqU",
           "locale": "es_AR",
-          "code": "rp",
-          "label": "Aún sin calificar",
+          "label": "Violencia de fantasía",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"390PoEPj7B3hb5HzJNJpg3\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "390PoEPj7B3hb5HzJNJpg3",
+          "locale": "es_AR",
+          "label": "Compras dentro del juego",
+          "type": "INTERACTIVE_ELEMENT"
+        },
+        "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentRating",
+          "id": "4QzesqRbAOTJ05zgLM8Yce",
+          "locale": "es_AR",
+          "code": "e10",
+          "label": "Todos +10",
           "requiresAgeGate": false,
           "system": "ESRB",
-          "order": 0,
+          "order": 10,
           "highestRating": null
         },
         "ROOT_QUERY": {
@@ -2923,7 +3222,7 @@
   "query": {
     "slug": "spyro-a-realm-beyond-switch-2"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

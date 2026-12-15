@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2603,7 +2603,7 @@
             "@type": "Offer",
             "url": "/es-mx/store/products/cozy-winter-switch/",
             "priceCurrency": "MXN",
-            "price": "99.00",
+            "price": "49.50",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2761,9 +2761,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 99,
-            "finalPrice": 99,
+            "finalPrice": 49.5,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2824,8 +2824,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000098239&v_loggedin=false&v_currency=MXN&v_price=99.00&v_country=MX",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000098239&v_loggedin=false&v_currency=MXN&v_price=49.50&v_country=MX",
+            "discountPriceEnd": "2027-01-06T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3037,7 +3037,7 @@
   "query": {
     "slug": "cozy-winter-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
