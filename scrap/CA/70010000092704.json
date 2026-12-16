@@ -2742,8 +2742,8 @@
           "__typename": "Product",
           "backgroundColor": "102226",
           "categories": [
-            "Nintendo Switch",
             "Games",
+            "Nintendo Switch",
             "Nintendo 3DS Family"
           ],
           "edition": "Standard Edition",
@@ -3252,13 +3252,13 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
+              "id": "games",
+              "name": "Games"
             },
             {
               "__typename": "Category",
-              "id": "games",
-              "name": "Games"
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             },
             {
               "__typename": "Category",
@@ -4451,9 +4451,9 @@
           "__typename": "Product",
           "backgroundColor": "0588f8",
           "categories": [
-            "Nintendo 3DS Family",
             "Games",
-            "Nintendo Switch"
+            "Nintendo Switch",
+            "Nintendo 3DS Family"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -4668,7 +4668,7 @@
                 },
                 "productImageSquare": {
                   "__typename": "CloudinaryAsset",
-                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
                   "resourceType": "image",
                   "type": "fetch"
                 },
@@ -4838,7 +4838,7 @@
                 },
                 "productImageSquare": {
                   "__typename": "CloudinaryAsset",
-                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+                  "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
                   "resourceType": "image",
                   "type": "fetch"
                 },
@@ -5008,7 +5008,7 @@
           },
           "productImageSquare": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -5048,11 +5048,6 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_3ds_family",
-              "name": "Nintendo 3DS Family"
-            },
-            {
-              "__typename": "Category",
               "id": "games",
               "name": "Games"
             },
@@ -5060,6 +5055,11 @@
               "__typename": "Category",
               "id": "nintendo_switch",
               "name": "Nintendo Switch"
+            },
+            {
+              "__typename": "Category",
+              "id": "nintendo_3ds_family",
+              "name": "Nintendo 3DS Family"
             }
           ],
           "genres": [],
@@ -5120,9 +5120,9 @@
           "__typename": "Product",
           "backgroundColor": "d1d3cf",
           "categories": [
-            "Nintendo Switch",
             "Games",
-            "Nintendo 3DS Family"
+            "Nintendo 3DS Family",
+            "Nintendo Switch"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -5451,11 +5451,6 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
-            },
-            {
-              "__typename": "Category",
               "id": "games",
               "name": "Games"
             },
@@ -5463,6 +5458,11 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
+            },
+            {
+              "__typename": "Category",
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             }
           ],
           "genres": [],
@@ -7099,9 +7099,9 @@
           "__typename": "Product",
           "backgroundColor": "80879c",
           "categories": [
-            "Nintendo Switch",
             "Games",
-            "Nintendo 3DS Family"
+            "Nintendo 3DS Family",
+            "Nintendo Switch"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -7435,11 +7435,6 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
-            },
-            {
-              "__typename": "Category",
               "id": "games",
               "name": "Games"
             },
@@ -7447,6 +7442,11 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
+            },
+            {
+              "__typename": "Category",
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             }
           ],
           "genres": [],
@@ -8905,9 +8905,9 @@
           "__typename": "Product",
           "backgroundColor": "081f3c",
           "categories": [
+            "Games",
             "Nintendo Switch",
-            "Nintendo 3DS Family",
-            "Games"
+            "Nintendo 3DS Family"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -9222,6 +9222,11 @@
           "graphCategories": [
             {
               "__typename": "Category",
+              "id": "games",
+              "name": "Games"
+            },
+            {
+              "__typename": "Category",
               "id": "nintendo_switch",
               "name": "Nintendo Switch"
             },
@@ -9229,11 +9234,6 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
-            },
-            {
-              "__typename": "Category",
-              "id": "games",
-              "name": "Games"
             }
           ],
           "genres": [],
@@ -9285,9 +9285,9 @@
           "__typename": "Product",
           "backgroundColor": "2b1488",
           "categories": [
+            "Games",
             "Nintendo Switch",
-            "Nintendo 3DS Family",
-            "Games"
+            "Nintendo 3DS Family"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -9847,6 +9847,11 @@
           "graphCategories": [
             {
               "__typename": "Category",
+              "id": "games",
+              "name": "Games"
+            },
+            {
+              "__typename": "Category",
               "id": "nintendo_switch",
               "name": "Nintendo Switch"
             },
@@ -9854,11 +9859,6 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
-            },
-            {
-              "__typename": "Category",
-              "id": "games",
-              "name": "Games"
             }
           ],
           "genres": [],
@@ -9915,9 +9915,9 @@
           "__typename": "Product",
           "backgroundColor": "e6d8d8",
           "categories": [
+            "Games",
             "Nintendo Switch",
-            "Nintendo 3DS Family",
-            "Games"
+            "Nintendo 3DS Family"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -10265,6 +10265,11 @@
           "graphCategories": [
             {
               "__typename": "Category",
+              "id": "games",
+              "name": "Games"
+            },
+            {
+              "__typename": "Category",
               "id": "nintendo_switch",
               "name": "Nintendo Switch"
             },
@@ -10272,11 +10277,6 @@
               "__typename": "Category",
               "id": "nintendo_3ds_family",
               "name": "Nintendo 3DS Family"
-            },
-            {
-              "__typename": "Category",
-              "id": "games",
-              "name": "Games"
             }
           ],
           "genres": [],
@@ -10335,9 +10335,9 @@
           "__typename": "Product",
           "backgroundColor": "030304",
           "categories": [
-            "Nintendo Switch",
+            "Nintendo 3DS Family",
             "Games",
-            "Nintendo 3DS Family"
+            "Nintendo Switch"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -10702,8 +10702,8 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_switch",
-              "name": "Nintendo Switch"
+              "id": "nintendo_3ds_family",
+              "name": "Nintendo 3DS Family"
             },
             {
               "__typename": "Category",
@@ -10712,8 +10712,8 @@
             },
             {
               "__typename": "Category",
-              "id": "nintendo_3ds_family",
-              "name": "Nintendo 3DS Family"
+              "id": "nintendo_switch",
+              "name": "Nintendo Switch"
             }
           ],
           "genres": [],
@@ -10765,9 +10765,9 @@
           "__typename": "Product",
           "backgroundColor": "d6f0fa",
           "categories": [
-            "Nintendo 3DS Family",
             "Games",
-            "Nintendo Switch"
+            "Nintendo Switch",
+            "Nintendo 3DS Family"
           ],
           "edition": "Standard Edition",
           "franchise": null,
@@ -11546,11 +11546,6 @@
           "graphCategories": [
             {
               "__typename": "Category",
-              "id": "nintendo_3ds_family",
-              "name": "Nintendo 3DS Family"
-            },
-            {
-              "__typename": "Category",
               "id": "games",
               "name": "Games"
             },
@@ -11558,6 +11553,11 @@
               "__typename": "Category",
               "id": "nintendo_switch",
               "name": "Nintendo Switch"
+            },
+            {
+              "__typename": "Category",
+              "id": "nintendo_3ds_family",
+              "name": "Nintendo 3DS Family"
             }
           ],
           "genres": [],
@@ -12324,10 +12324,10 @@
           "backgroundColor": "102226",
           "categories": [
             {
-              "__ref": "Category:nintendo_switch"
+              "__ref": "Category:games"
             },
             {
-              "__ref": "Category:games"
+              "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
@@ -13380,7 +13380,7 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -13474,13 +13474,13 @@
           "backgroundColor": "0588f8",
           "categories": [
             {
-              "__ref": "Category:nintendo_3ds_family"
-            },
-            {
               "__ref": "Category:games"
             },
             {
               "__ref": "Category:nintendo_switch"
+            },
+            {
+              "__ref": "Category:nintendo_3ds_family"
             }
           ],
           "edition": "Standard Edition",
@@ -13667,7 +13667,7 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/47ccf7b7e8a649e891d40c7bda5bfc53_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -13889,13 +13889,13 @@
           "backgroundColor": "d1d3cf",
           "categories": [
             {
-              "__ref": "Category:nintendo_switch"
-            },
-            {
               "__ref": "Category:games"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
+            },
+            {
+              "__ref": "Category:nintendo_switch"
             }
           ],
           "edition": "Standard Edition",
@@ -15224,13 +15224,13 @@
           "backgroundColor": "80879c",
           "categories": [
             {
-              "__ref": "Category:nintendo_switch"
-            },
-            {
               "__ref": "Category:games"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
+            },
+            {
+              "__ref": "Category:nintendo_switch"
             }
           ],
           "edition": "Standard Edition",
@@ -16316,13 +16316,13 @@
           "backgroundColor": "081f3c",
           "categories": [
             {
+              "__ref": "Category:games"
+            },
+            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
-            },
-            {
-              "__ref": "Category:games"
             }
           ],
           "edition": "Standard Edition",
@@ -16546,13 +16546,13 @@
           "backgroundColor": "2b1488",
           "categories": [
             {
+              "__ref": "Category:games"
+            },
+            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
-            },
-            {
-              "__ref": "Category:games"
             }
           ],
           "edition": "Standard Edition",
@@ -17007,13 +17007,13 @@
           "backgroundColor": "e6d8d8",
           "categories": [
             {
+              "__ref": "Category:games"
+            },
+            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
-            },
-            {
-              "__ref": "Category:games"
             }
           ],
           "edition": "Standard Edition",
@@ -17248,13 +17248,13 @@
           "backgroundColor": "030304",
           "categories": [
             {
-              "__ref": "Category:nintendo_switch"
+              "__ref": "Category:nintendo_3ds_family"
             },
             {
               "__ref": "Category:games"
             },
             {
-              "__ref": "Category:nintendo_3ds_family"
+              "__ref": "Category:nintendo_switch"
             }
           ],
           "edition": "Standard Edition",
@@ -17535,13 +17535,13 @@
           "backgroundColor": "d6f0fa",
           "categories": [
             {
-              "__ref": "Category:nintendo_3ds_family"
-            },
-            {
               "__ref": "Category:games"
             },
             {
               "__ref": "Category:nintendo_switch"
+            },
+            {
+              "__ref": "Category:nintendo_3ds_family"
             }
           ],
           "edition": "Standard Edition",
@@ -17941,7 +17941,7 @@
   "query": {
     "slug": "fantasy-boy-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
