@@ -1,5 +1,5 @@
 {
-  "__INITIAL_CORRELATION_ID__": "a6771c217df5aa54-SEA",
+  "__INITIAL_CORRELATION_ID__": "a6b1046198fcd498-LAX",
   "__CONFIG__": {
     "app": {
       "url": {
@@ -511,7 +511,7 @@
               "isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814872,
+            "dataUpdatedAt": 1797459016192,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -562,7 +562,7 @@
               }
             ],
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814874,
+            "dataUpdatedAt": 1797459016216,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -638,7 +638,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814859,
+            "dataUpdatedAt": 1797459016187,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -821,7 +821,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814898,
+            "dataUpdatedAt": 1797459016217,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -854,7 +854,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814802,
+            "dataUpdatedAt": 1797459016126,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -1791,6 +1791,10 @@
                   "label": "buho game"
                 },
                 {
+                  "id": "BUKIMI Archives",
+                  "label": "BUKIMI Archives"
+                },
+                {
                   "id": "Bulbware",
                   "label": "Bulbware"
                 },
@@ -2681,6 +2685,10 @@
                 {
                   "id": "Eclipse Interactive",
                   "label": "Eclipse Interactive"
+                },
+                {
+                  "id": "EdCorp",
+                  "label": "EdCorp"
                 },
                 {
                   "id": "EDGLRD",
@@ -3919,6 +3927,10 @@
                   "label": "Inductance"
                 },
                 {
+                  "id": "Infini Fun",
+                  "label": "Infini Fun"
+                },
+                {
                   "id": "Infinite Dreams",
                   "label": "Infinite Dreams"
                 },
@@ -4531,6 +4543,10 @@
                   "label": "MAGES."
                 },
                 {
+                  "id": "Magetech",
+                  "label": "Magetech"
+                },
+                {
                   "id": "Magic Design Studios",
                   "label": "Magic Design Studios"
                 },
@@ -4813,6 +4829,10 @@
                 {
                   "id": "Mindscape",
                   "label": "Mindscape"
+                },
+                {
+                  "id": "Minicactus Games",
+                  "label": "Minicactus Games"
                 },
                 {
                   "id": "Minimol",
@@ -5455,8 +5475,8 @@
                   "label": "Panic Stations"
                 },
                 {
-                  "id": "ParadoxInteractive",
-                  "label": "ParadoxInteractive"
+                  "id": "Paradox Interactive",
+                  "label": "Paradox Interactive"
                 },
                 {
                   "id": "Parallel Circles",
@@ -5619,6 +5639,10 @@
                   "label": "Piotr Skalski"
                 },
                 {
+                  "id": "Pipedream Studio",
+                  "label": "Pipedream Studio"
+                },
+                {
                   "id": "Pipetka Games",
                   "label": "Pipetka Games"
                 },
@@ -5713,6 +5737,10 @@
                 {
                   "id": "Playful",
                   "label": "Playful"
+                },
+                {
+                  "id": "Playfusion",
+                  "label": "Playfusion"
                 },
                 {
                   "id": "Play Games",
@@ -8639,6 +8667,10 @@
                   "label": "デジマース"
                 },
                 {
+                  "id": "テックチャオ",
+                  "label": "テックチャオ"
+                },
+                {
                   "id": "テヨンジャパン",
                   "label": "テヨンジャパン"
                 },
@@ -9306,7 +9338,7 @@
               "c_isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814876,
+            "dataUpdatedAt": 1797459016191,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -9494,7 +9526,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814860,
+            "dataUpdatedAt": 1797459016208,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21118,7 +21150,7 @@
               ]
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814807,
+            "dataUpdatedAt": 1797459016130,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21159,7 +21191,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814871,
+            "dataUpdatedAt": 1797459016182,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21257,10 +21289,13 @@
               "manufacturerName": "REDDEER.GAMES",
               "master": {
                 "masterId": "D70010000136448",
-                "orderable": true
+                "orderable": true,
+                "price": 878
               },
               "minOrderQuantity": 1,
               "name": "The Barkeeper",
+              "price": 878,
+              "pricePerUnit": 878,
               "primaryCategoryId": "software",
               "productPromotions": [
                 {
@@ -21280,6 +21315,7 @@
                 {
                   "name": "The Barkeeper",
                   "orderable": true,
+                  "price": 878,
                   "productId": "70010000136448",
                   "variationValues": {
                     "color": "10010101",
@@ -21375,6 +21411,24 @@
               "c_upgradeRelatedTitles": "[]",
               "c_original_isDigital": true,
               "c_original_isMembershipOnly": false,
+              "c_original_relationalTags": [
+                {
+                  "label": "シミュレーション",
+                  "link": "/list/tag/0006?page=1"
+                },
+                {
+                  "label": "1台の本体でいっしょにあそべる",
+                  "link": "/list/tag/0064?page=1"
+                },
+                {
+                  "label": "手足や体と連動して操作",
+                  "link": "/list/tag/0076?page=1"
+                },
+                {
+                  "label": "ともだちや家族と集まって",
+                  "link": "/list/tag/0062?page=1"
+                }
+              ],
               "c_original_productName": "The Barkeeper",
               "c_original_hasCatalogTicket": false,
               "c_original_isSoft": true,
@@ -21383,11 +21437,11 @@
               "c_original_variationTypes": [
                 {
                   "id": "70010000136448",
-                  "price": 0,
+                  "price": 878,
                   "variationAttributeName": "ダウンロード版",
                   "isSoldOut": false,
                   "isDigital": true,
-                  "regularPriceOnSale": null,
+                  "regularPriceOnSale": 1098,
                   "variationMasterId": "D70010000136448",
                   "categoryId": "software",
                   "isDefaultProduct": true
@@ -21401,17 +21455,18 @@
                   "isSoldOut": false,
                   "categoryId": "software",
                   "isDefaultProduct": true,
-                  "regularPrice": 1098
+                  "regularPrice": 1098,
+                  "salePrice": 878
                 }
               ],
               "c_original_compositions": [
                 {
                   "id": "70010000136448",
                   "type": "HAC",
-                  "price": 0,
+                  "price": 878,
                   "isSoldOut": false,
                   "isDigital": true,
-                  "regularPriceOnSale": null,
+                  "regularPriceOnSale": 1098,
                   "inactive": false,
                   "variationMasterId": "D70010000136448",
                   "categoryId": "software",
@@ -21419,6 +21474,7 @@
                 }
               ],
               "c_original_nsUid": 70010000136448,
+              "c_original_regularPriceOnSale": 1098,
               "c_original_defaultVariationId": "70010000136448",
               "c_original_heroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw624f8dcb/products/D70010000136448/heroBanner/6567a3b3c2e662d777b6c4e3b45687c502da7794cf7b7cb03efc9ca5019fc0cb.jpg?sw=1368&strip=false",
               "c_original_squareHeroImageUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw26873ad3/products/D70010000136448/squareHeroBanner/f8e6ca0bf3b4ffffb54f746a0c888327631f55180373a437a2fc5991a3983995.jpg?sw=990&strip=false",
@@ -21469,7 +21525,7 @@
               "c_original_contentDescriptors": [
                 {
                   "label": "アルコール/タバコの使用",
-                  "imageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/v1796833539211/ratings/IARC_GENERIC/descriptor/22.svg"
+                  "imageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/v1797438321476/ratings/IARC_GENERIC/descriptor/22.svg"
                 }
               ],
               "c_original_needsAgeGate": false,
@@ -21512,15 +21568,15 @@
                 "isCustomizeSwitch": false,
                 "hasCustomizeSwitchInventory": null,
                 "searchPrice": {
-                  "isSale": false,
+                  "isSale": true,
                   "isRange": false,
-                  "discountRate": 0,
+                  "discountRate": 20,
                   "sale": {
-                    "value": null,
-                    "isFree": null
+                    "value": 878,
+                    "isFree": false
                   },
                   "regular": {
-                    "value": 1098,
+                    "value": 878,
                     "isFree": null
                   }
                 },
@@ -21552,6 +21608,12 @@
                     "label": "ソフト"
                   }
                 ],
+                [
+                  {
+                    "link": "/list/software/simulation?page=1",
+                    "label": "シミュレーション"
+                  }
+                ],
                 {
                   "label": "The Barkeeper"
                 }
@@ -21561,12 +21623,13 @@
               "c_original_compatibilityTarget": {
                 "nsUid": 70010000136448
               },
-              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"}]",
+              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"SHARING\",\"name\":\"1台の本体でいっしょにあそべる\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"MOTION_CONTROL\",\"name\":\"手足や体と連動して操作\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"SIMULATION\",\"name\":\"シミュレーション\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"FRIENDS_FAMILY\",\"name\":\"ともだちや家族と集まって\"}]",
               "c_original_regularPrice": 1098,
+              "c_original_salePrice": 878,
               "c_original_includesSuperPlatform": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814976,
+            "dataUpdatedAt": 1797459016259,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21600,7 +21663,7 @@
               "dummyDeviceId": "00FFDMYS7G2DZVJEUKJ6KEF2QC3BWM"
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814877,
+            "dataUpdatedAt": 1797459016187,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21623,7 +21686,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814802,
+            "dataUpdatedAt": 1797459016127,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21646,7 +21709,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814802,
+            "dataUpdatedAt": 1797459016126,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21669,7 +21732,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814802,
+            "dataUpdatedAt": 1797459016126,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21689,7 +21752,7 @@
           "state": {
             "data": null,
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851814798,
+            "dataUpdatedAt": 1797459016123,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,

@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2615,7 +2615,7 @@
             "@type": "Offer",
             "url": "/es-co/store/products/stardust-wish-of-witch-switch-2/",
             "priceCurrency": "COP",
-            "price": "58800.00",
+            "price": "47040.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2775,9 +2775,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "COP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 58800,
-            "finalPrice": 58800,
+            "finalPrice": 47040,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2823,7 +2823,8 @@
           "applicationId": "040020602a4f6000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2852,10 +2853,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000137959&v_loggedin=false&v_currency=COP&v_price=47040.00&v_country=CO",
+            "discountPriceEnd": "2027-01-04T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -2927,7 +2928,7 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": null,
-                "totalRomSize": "1397751808",
+                "totalRomSize": "1540358144",
                 "platform": "BEE"
               }
             ]
@@ -3118,7 +3119,7 @@
   "query": {
     "slug": "stardust-wish-of-witch-switch-2"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "lW2OfeTwX8BU2Epxw5TON",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

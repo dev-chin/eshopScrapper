@@ -1,5 +1,5 @@
 {
-  "__INITIAL_CORRELATION_ID__": "a676fc63dd3205a0-IAD",
+  "__INITIAL_CORRELATION_ID__": "a6b10d537b37bf90-ATL",
   "__CONFIG__": {
     "app": {
       "url": {
@@ -511,7 +511,7 @@
               "isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514759,
+            "dataUpdatedAt": 1797459382642,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -562,7 +562,7 @@
               }
             ],
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514764,
+            "dataUpdatedAt": 1797459382625,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -638,7 +638,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514759,
+            "dataUpdatedAt": 1797459382623,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -821,7 +821,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514786,
+            "dataUpdatedAt": 1797459382665,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -854,7 +854,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514707,
+            "dataUpdatedAt": 1797459382561,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -1791,6 +1791,10 @@
                   "label": "buho game"
                 },
                 {
+                  "id": "BUKIMI Archives",
+                  "label": "BUKIMI Archives"
+                },
+                {
                   "id": "Bulbware",
                   "label": "Bulbware"
                 },
@@ -2681,6 +2685,10 @@
                 {
                   "id": "Eclipse Interactive",
                   "label": "Eclipse Interactive"
+                },
+                {
+                  "id": "EdCorp",
+                  "label": "EdCorp"
                 },
                 {
                   "id": "EDGLRD",
@@ -3919,6 +3927,10 @@
                   "label": "Inductance"
                 },
                 {
+                  "id": "Infini Fun",
+                  "label": "Infini Fun"
+                },
+                {
                   "id": "Infinite Dreams",
                   "label": "Infinite Dreams"
                 },
@@ -4531,6 +4543,10 @@
                   "label": "MAGES."
                 },
                 {
+                  "id": "Magetech",
+                  "label": "Magetech"
+                },
+                {
                   "id": "Magic Design Studios",
                   "label": "Magic Design Studios"
                 },
@@ -4813,6 +4829,10 @@
                 {
                   "id": "Mindscape",
                   "label": "Mindscape"
+                },
+                {
+                  "id": "Minicactus Games",
+                  "label": "Minicactus Games"
                 },
                 {
                   "id": "Minimol",
@@ -5455,8 +5475,8 @@
                   "label": "Panic Stations"
                 },
                 {
-                  "id": "ParadoxInteractive",
-                  "label": "ParadoxInteractive"
+                  "id": "Paradox Interactive",
+                  "label": "Paradox Interactive"
                 },
                 {
                   "id": "Parallel Circles",
@@ -5619,6 +5639,10 @@
                   "label": "Piotr Skalski"
                 },
                 {
+                  "id": "Pipedream Studio",
+                  "label": "Pipedream Studio"
+                },
+                {
                   "id": "Pipetka Games",
                   "label": "Pipetka Games"
                 },
@@ -5713,6 +5737,10 @@
                 {
                   "id": "Playful",
                   "label": "Playful"
+                },
+                {
+                  "id": "Playfusion",
+                  "label": "Playfusion"
                 },
                 {
                   "id": "Play Games",
@@ -8639,6 +8667,10 @@
                   "label": "デジマース"
                 },
                 {
+                  "id": "テックチャオ",
+                  "label": "テックチャオ"
+                },
+                {
                   "id": "テヨンジャパン",
                   "label": "テヨンジャパン"
                 },
@@ -9306,7 +9338,7 @@
               "c_isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514774,
+            "dataUpdatedAt": 1797459382646,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -9494,7 +9526,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514762,
+            "dataUpdatedAt": 1797459382612,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21118,7 +21150,7 @@
               ]
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514711,
+            "dataUpdatedAt": 1797459382565,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21159,7 +21191,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514760,
+            "dataUpdatedAt": 1797459382640,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21257,10 +21289,13 @@
               "manufacturerName": "Hamgames",
               "master": {
                 "masterId": "D70010000143024",
-                "orderable": true
+                "orderable": true,
+                "price": 500
               },
               "minOrderQuantity": 1,
               "name": "スクイーズクリエイター",
+              "price": 500,
+              "pricePerUnit": 500,
               "primaryCategoryId": "software",
               "productPromotions": [
                 {
@@ -21280,6 +21315,7 @@
                 {
                   "name": "スクイーズクリエイター",
                   "orderable": true,
+                  "price": 500,
                   "productId": "70010000143024",
                   "variationValues": {
                     "color": "10010101",
@@ -21369,6 +21405,20 @@
               "c_upgradeRelatedTitles": "[]",
               "c_original_isDigital": true,
               "c_original_isMembershipOnly": false,
+              "c_original_relationalTags": [
+                {
+                  "label": "ツール",
+                  "link": "/list/tag/0039?page=1"
+                },
+                {
+                  "label": "手足や体と連動して操作",
+                  "link": "/list/tag/0076?page=1"
+                },
+                {
+                  "label": "つくれる・あそべる",
+                  "link": "/list/tag/0052?page=1"
+                }
+              ],
               "c_original_productName": "スクイーズクリエイター",
               "c_original_hasCatalogTicket": false,
               "c_original_isSoft": true,
@@ -21377,7 +21427,7 @@
               "c_original_variationTypes": [
                 {
                   "id": "70010000143024",
-                  "price": 0,
+                  "price": 500,
                   "variationAttributeName": "ダウンロード版",
                   "isSoldOut": false,
                   "isDigital": true,
@@ -21402,7 +21452,7 @@
                 {
                   "id": "70010000143024",
                   "type": "HAC",
-                  "price": 0,
+                  "price": 500,
                   "isSoldOut": false,
                   "isDigital": true,
                   "regularPriceOnSale": null,
@@ -21545,6 +21595,12 @@
                     "label": "ソフト"
                   }
                 ],
+                [
+                  {
+                    "link": "/list/software/tool?page=1",
+                    "label": "ツール"
+                  }
+                ],
                 {
                   "label": "スクイーズクリエイター"
                 }
@@ -21554,12 +21610,12 @@
               "c_original_compatibilityTarget": {
                 "nsUid": 70010000143024
               },
-              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"}]",
+              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"MOTION_CONTROL\",\"name\":\"手足や体と連動して操作\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"TOOL\",\"name\":\"ツール\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"CRAFT_PLAY\",\"name\":\"つくれる・あそべる\"}]",
               "c_original_regularPrice": 500,
               "c_original_includesSuperPlatform": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514856,
+            "dataUpdatedAt": 1797459382690,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21593,7 +21649,7 @@
               "dummyDeviceId": "00FFDMYS7G2DZVJEUKJ6KEF2QC3BWM"
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514767,
+            "dataUpdatedAt": 1797459382623,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21616,7 +21672,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514707,
+            "dataUpdatedAt": 1797459382561,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21639,7 +21695,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514708,
+            "dataUpdatedAt": 1797459382561,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21662,7 +21718,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514708,
+            "dataUpdatedAt": 1797459382561,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21682,7 +21738,7 @@
           "state": {
             "data": null,
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796850514704,
+            "dataUpdatedAt": 1797459382558,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,

@@ -1,5 +1,5 @@
 {
-  "__INITIAL_CORRELATION_ID__": "a6770d519b16ebea-SEA",
+  "__INITIAL_CORRELATION_ID__": "a6b0e2a9bba9841f-IAD",
   "__CONFIG__": {
     "app": {
       "url": {
@@ -511,7 +511,7 @@
               "isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208190,
+            "dataUpdatedAt": 1797457635093,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -562,7 +562,7 @@
               }
             ],
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208181,
+            "dataUpdatedAt": 1797457635093,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -638,7 +638,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208178,
+            "dataUpdatedAt": 1797457635101,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -821,7 +821,7 @@
               "visible": true
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208191,
+            "dataUpdatedAt": 1797457635116,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -854,7 +854,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208137,
+            "dataUpdatedAt": 1797457635034,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -1791,6 +1791,10 @@
                   "label": "buho game"
                 },
                 {
+                  "id": "BUKIMI Archives",
+                  "label": "BUKIMI Archives"
+                },
+                {
                   "id": "Bulbware",
                   "label": "Bulbware"
                 },
@@ -2681,6 +2685,10 @@
                 {
                   "id": "Eclipse Interactive",
                   "label": "Eclipse Interactive"
+                },
+                {
+                  "id": "EdCorp",
+                  "label": "EdCorp"
                 },
                 {
                   "id": "EDGLRD",
@@ -3919,6 +3927,10 @@
                   "label": "Inductance"
                 },
                 {
+                  "id": "Infini Fun",
+                  "label": "Infini Fun"
+                },
+                {
                   "id": "Infinite Dreams",
                   "label": "Infinite Dreams"
                 },
@@ -4531,6 +4543,10 @@
                   "label": "MAGES."
                 },
                 {
+                  "id": "Magetech",
+                  "label": "Magetech"
+                },
+                {
                   "id": "Magic Design Studios",
                   "label": "Magic Design Studios"
                 },
@@ -4813,6 +4829,10 @@
                 {
                   "id": "Mindscape",
                   "label": "Mindscape"
+                },
+                {
+                  "id": "Minicactus Games",
+                  "label": "Minicactus Games"
                 },
                 {
                   "id": "Minimol",
@@ -5455,8 +5475,8 @@
                   "label": "Panic Stations"
                 },
                 {
-                  "id": "ParadoxInteractive",
-                  "label": "ParadoxInteractive"
+                  "id": "Paradox Interactive",
+                  "label": "Paradox Interactive"
                 },
                 {
                   "id": "Parallel Circles",
@@ -5619,6 +5639,10 @@
                   "label": "Piotr Skalski"
                 },
                 {
+                  "id": "Pipedream Studio",
+                  "label": "Pipedream Studio"
+                },
+                {
                   "id": "Pipetka Games",
                   "label": "Pipetka Games"
                 },
@@ -5713,6 +5737,10 @@
                 {
                   "id": "Playful",
                   "label": "Playful"
+                },
+                {
+                  "id": "Playfusion",
+                  "label": "Playfusion"
                 },
                 {
                   "id": "Play Games",
@@ -8639,6 +8667,10 @@
                   "label": "デジマース"
                 },
                 {
+                  "id": "テックチャオ",
+                  "label": "テックチャオ"
+                },
+                {
                   "id": "テヨンジャパン",
                   "label": "テヨンジャパン"
                 },
@@ -9306,7 +9338,7 @@
               "c_isError": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208183,
+            "dataUpdatedAt": 1797457635094,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -9494,7 +9526,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208183,
+            "dataUpdatedAt": 1797457635100,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21118,7 +21150,7 @@
               ]
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208141,
+            "dataUpdatedAt": 1797457635042,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21159,7 +21191,7 @@
               }
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208202,
+            "dataUpdatedAt": 1797457635097,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21257,10 +21289,13 @@
               "manufacturerName": "Genuine Studio",
               "master": {
                 "masterId": "D70010000138983",
-                "orderable": true
+                "orderable": true,
+                "price": 1300
               },
               "minOrderQuantity": 1,
               "name": "心霊ビル",
+              "price": 1300,
+              "pricePerUnit": 1300,
               "primaryCategoryId": "software",
               "productPromotions": [
                 {
@@ -21280,6 +21315,7 @@
                 {
                   "name": "心霊ビル",
                   "orderable": true,
+                  "price": 1300,
                   "productId": "70010000138983",
                   "variationValues": {
                     "color": "10010101",
@@ -21377,6 +21413,16 @@
               "c_upgradeRelatedTitles": "[]",
               "c_original_isDigital": true,
               "c_original_isMembershipOnly": false,
+              "c_original_relationalTags": [
+                {
+                  "label": "アドベンチャー",
+                  "link": "/list/tag/0002?page=1"
+                },
+                {
+                  "label": "なぞ解き",
+                  "link": "/list/tag/0045?page=1"
+                }
+              ],
               "c_original_productName": "心霊ビル",
               "c_original_hasCatalogTicket": false,
               "c_original_isSoft": true,
@@ -21385,7 +21431,7 @@
               "c_original_variationTypes": [
                 {
                   "id": "70010000138983",
-                  "price": 0,
+                  "price": 1300,
                   "variationAttributeName": "ダウンロード版",
                   "isSoldOut": false,
                   "isDigital": true,
@@ -21410,7 +21456,7 @@
                 {
                   "id": "70010000138983",
                   "type": "HAC",
-                  "price": 0,
+                  "price": 1300,
                   "isSoldOut": false,
                   "isDigital": true,
                   "regularPriceOnSale": null,
@@ -21467,11 +21513,11 @@
               "c_original_contentDescriptors": [
                 {
                   "label": "恐怖",
-                  "imageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/v1796833539211/ratings/IARC_GENERIC/descriptor/10.svg"
+                  "imageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/v1797438321476/ratings/IARC_GENERIC/descriptor/10.svg"
                 },
                 {
                   "label": "ののしり言葉 (軽度)",
-                  "imageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/v1796833539211/ratings/IARC_GENERIC/descriptor/18.svg"
+                  "imageUrl": "https://store-jp.nintendo.com/on/demandware.static/-/Sites-all-master-catalog/ja_JP/v1797438321476/ratings/IARC_GENERIC/descriptor/18.svg"
                 }
               ],
               "c_original_needsAgeGate": false,
@@ -21554,6 +21600,12 @@
                     "label": "ソフト"
                   }
                 ],
+                [
+                  {
+                    "link": "/list/software/adventure?page=1",
+                    "label": "アドベンチャー"
+                  }
+                ],
                 {
                   "label": "心霊ビル"
                 }
@@ -21563,12 +21615,12 @@
               "c_original_compatibilityTarget": {
                 "nsUid": 70010000138983
               },
-              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"}]",
+              "c_original_assignedCategories": "[{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"software\",\"name\":\"ソフト\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"MYSTERY\",\"name\":\"なぞ解き\"},{\"catalogId\":\"mns-storefront-catalog\",\"categoryId\":\"ADVENTURE\",\"name\":\"アドベンチャー\"}]",
               "c_original_regularPrice": 1300,
               "c_original_includesSuperPlatform": false
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208290,
+            "dataUpdatedAt": 1797457635205,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21602,7 +21654,7 @@
               "dummyDeviceId": "00FFDMYS7G2DZVJEUKJ6KEF2QC3BWM"
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208191,
+            "dataUpdatedAt": 1797457635117,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21625,7 +21677,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208138,
+            "dataUpdatedAt": 1797457635033,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21648,7 +21700,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208138,
+            "dataUpdatedAt": 1797457635033,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21671,7 +21723,7 @@
               "httpRes": {}
             },
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208138,
+            "dataUpdatedAt": 1797457635033,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
@@ -21691,7 +21743,7 @@
           "state": {
             "data": null,
             "dataUpdateCount": 1,
-            "dataUpdatedAt": 1796851208119,
+            "dataUpdatedAt": 1797457635029,
             "error": null,
             "errorUpdateCount": 0,
             "errorUpdatedAt": 0,
