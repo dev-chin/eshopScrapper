@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2581,7 +2581,12 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/action-games",
+          "label": "Acción"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000143623/dfb596ff94b1371d8fb9df4b84b34c3a23b01515a667295967bdee6a1c639db5"
       },
@@ -2783,7 +2788,13 @@
           "tags": {
             "__typename": "Tags",
             "features": [],
-            "genres": [],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Acción"
+              }
+            ],
             "waysToPlay": []
           },
           "accessibilityTags": null,
@@ -3046,7 +3057,7 @@
   "query": {
     "slug": "canyon-gliding-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

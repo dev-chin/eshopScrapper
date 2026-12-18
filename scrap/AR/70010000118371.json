@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2627,7 +2627,7 @@
             "maxValue": null,
             "unitText": "players"
           },
-          "contentRating": "Aún sin calificar",
+          "contentRating": "Adolescentes",
           "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118371/51cb612f4412ed4701eb6d5ed408a1eb89c5c6fe4274ed4575f57e087d51efa5",
           "publisher": {
             "@type": "Organization",
@@ -2892,11 +2892,20 @@
           "backgroundColor": "1c72c4",
           "contentDescriptors": [
             {
-              "__ref": "ContentDescriptor:{\"id\":\"5UTNXhfUuweKbV9IlnH8oH\",\"locale\":\"es_AR\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"7KOoNYQ2rND5E5vgWQjxlt\",\"locale\":\"es_AR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_AR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_AR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_AR\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"2SIoM7BFS3Dd4wPi49hVxv\",\"locale\":\"es_AR\"}"
+            "__ref": "ContentRating:{\"id\":\"3kD4hFXDw4b8IC3rZo2YXs\",\"locale\":\"es_AR\"}"
           },
           "headline": "Disponible en verano de 2027. ¡Agrégalo a tu lista de deseos ahora!",
           "id": "70010000118371",
@@ -2981,22 +2990,43 @@
             "label": "Juegos"
           }
         },
-        "ContentDescriptor:{\"id\":\"5UTNXhfUuweKbV9IlnH8oH\",\"locale\":\"es_AR\"}": {
+        "ContentDescriptor:{\"id\":\"7KOoNYQ2rND5E5vgWQjxlt\",\"locale\":\"es_AR\"}": {
           "__typename": "ContentDescriptor",
-          "id": "5UTNXhfUuweKbV9IlnH8oH",
+          "id": "7KOoNYQ2rND5E5vgWQjxlt",
           "locale": "es_AR",
-          "label": "Puede tener contenido inadecuado para niños. Visite www.esrb.org para clasificar la información.",
+          "label": "Humor vulgar",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentRating:{\"id\":\"2SIoM7BFS3Dd4wPi49hVxv\",\"locale\":\"es_AR\"}": {
-          "__typename": "ContentRating",
-          "id": "2SIoM7BFS3Dd4wPi49hVxv",
+        "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "4rXfJg3rY2e58ECl3iULqU",
           "locale": "es_AR",
-          "code": "rp",
-          "label": "Aún sin calificar",
+          "label": "Violencia de fantasía",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "6jE2KH8jLDQfYywkrWMKEx",
+          "locale": "es_AR",
+          "label": "Bajo contenido de sangre",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "1fOO8u72qzax9Ei8Hhkj3b",
+          "locale": "es_AR",
+          "label": "Lenguaje moderado",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentRating:{\"id\":\"3kD4hFXDw4b8IC3rZo2YXs\",\"locale\":\"es_AR\"}": {
+          "__typename": "ContentRating",
+          "id": "3kD4hFXDw4b8IC3rZo2YXs",
+          "locale": "es_AR",
+          "code": "t",
+          "label": "Adolescentes",
           "requiresAgeGate": false,
           "system": "ESRB",
-          "order": 0,
+          "order": 13,
           "highestRating": null
         },
         "ROOT_QUERY": {
@@ -3013,7 +3043,7 @@
   "query": {
     "slug": "the-simpsons-hit-and-run-switch-2"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

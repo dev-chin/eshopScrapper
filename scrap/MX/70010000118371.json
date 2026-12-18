@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2627,7 +2627,7 @@
             "maxValue": null,
             "unitText": "players"
           },
-          "contentRating": "Aún sin calificar",
+          "contentRating": "+15 Años",
           "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118371/51cb612f4412ed4701eb6d5ed408a1eb89c5c6fe4274ed4575f57e087d51efa5",
           "publisher": {
             "@type": "Organization",
@@ -2892,11 +2892,20 @@
           "backgroundColor": "1c72c4",
           "contentDescriptors": [
             {
-              "__ref": "ContentDescriptor:{\"id\":\"7r0DKISvyONL3N70bxnJAY\",\"locale\":\"es_MX\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"32O1oF6A75rqEBul1NHj6V\",\"locale\":\"es_MX\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"6DHArzxDIJzzJhAF0qirqC\",\"locale\":\"es_MX\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"3cX4sEVhpkUDKavw5QIfBt\",\"locale\":\"es_MX\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"5huwQcQdUkJUi9BuRc0yme\",\"locale\":\"es_MX\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"5PXap2qmPev9QXmepG1wit\",\"locale\":\"es_MX\"}"
+            "__ref": "ContentRating:{\"id\":\"72HXGRIz9PoVNjb77GfbgW\",\"locale\":\"es_MX\"}"
           },
           "headline": "Disponible en verano de 2027. ¡Agrégalo a tu lista de deseos ahora!",
           "id": "70010000118371",
@@ -2981,22 +2990,43 @@
             "label": "Juegos"
           }
         },
-        "ContentDescriptor:{\"id\":\"7r0DKISvyONL3N70bxnJAY\",\"locale\":\"es_MX\"}": {
+        "ContentDescriptor:{\"id\":\"32O1oF6A75rqEBul1NHj6V\",\"locale\":\"es_MX\"}": {
           "__typename": "ContentDescriptor",
-          "id": "7r0DKISvyONL3N70bxnJAY",
+          "id": "32O1oF6A75rqEBul1NHj6V",
           "locale": "es_MX",
-          "label": "Puede tener contenido inadequado para niños.",
+          "label": "Humor vulgar",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentRating:{\"id\":\"5PXap2qmPev9QXmepG1wit\",\"locale\":\"es_MX\"}": {
-          "__typename": "ContentRating",
-          "id": "5PXap2qmPev9QXmepG1wit",
+        "ContentDescriptor:{\"id\":\"6DHArzxDIJzzJhAF0qirqC\",\"locale\":\"es_MX\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "6DHArzxDIJzzJhAF0qirqC",
           "locale": "es_MX",
-          "code": "rp",
-          "label": "Aún sin calificar",
+          "label": "Violencia de fantasia",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"3cX4sEVhpkUDKavw5QIfBt\",\"locale\":\"es_MX\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "3cX4sEVhpkUDKavw5QIfBt",
+          "locale": "es_MX",
+          "label": "Bajo contenido de sangre",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"5huwQcQdUkJUi9BuRc0yme\",\"locale\":\"es_MX\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "5huwQcQdUkJUi9BuRc0yme",
+          "locale": "es_MX",
+          "label": "Lenguaje moderado",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentRating:{\"id\":\"72HXGRIz9PoVNjb77GfbgW\",\"locale\":\"es_MX\"}": {
+          "__typename": "ContentRating",
+          "id": "72HXGRIz9PoVNjb77GfbgW",
+          "locale": "es_MX",
+          "code": "b15",
+          "label": "+15 Años",
           "requiresAgeGate": false,
           "system": "SMEC",
-          "order": 0,
+          "order": 15,
           "highestRating": null
         },
         "ROOT_QUERY": {
@@ -3013,7 +3043,7 @@
   "query": {
     "slug": "the-simpsons-hit-and-run-switch-2"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
