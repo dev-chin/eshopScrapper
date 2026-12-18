@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2581,7 +2581,20 @@
       "campaigns": [],
       "isEcApp": false,
       "merchBanner": null,
-      "customProductTags": [],
+      "customProductTags": [
+        {
+          "url": "/store/games/tags/tabletop-games",
+          "label": "Jogos de mesa"
+        },
+        {
+          "url": "/store/games/tags/online-scoreboard-games",
+          "label": "Placares online"
+        },
+        {
+          "url": "/store/games/tags/competitive-games",
+          "label": "Competição online"
+        }
+      ],
       "openGraph": {
         "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000132463/25725023f7103d7c6452e740bbdbfb14d9752eccf106de434644620d7b4990b2"
       },
@@ -2774,9 +2787,27 @@
           "url({\"relative\":true})": "/pt-br/store/products/kards-the-ww2-card-game-switch/",
           "tags": {
             "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "ONLINE_RANKING",
+                "label": "Placares online"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "TABLETOP",
+                "label": "Jogos de mesa"
+              }
+            ],
+            "waysToPlay": [
+              {
+                "__typename": "Tag",
+                "code": "ONLINE_BATTLE",
+                "label": "Competição online"
+              }
+            ]
           },
           "accessibilityTags": null,
           "applicationId": "0100a530293f4000",
@@ -3048,7 +3079,7 @@
   "query": {
     "slug": "kards-the-ww2-card-game-switch"
   },
-  "buildId": "mq62Pavy2CVKu_iv5pVuX",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
