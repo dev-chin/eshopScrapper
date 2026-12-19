@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2619,7 +2619,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/dancin-divas-switch/",
             "priceCurrency": "PEN",
-            "price": "45.00",
+            "price": "36.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2785,9 +2785,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 45,
-            "finalPrice": 45,
+            "finalPrice": 36,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2839,7 +2839,8 @@
           "applicationId": "0100d3c028a50000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Nuevos lanzamientos",
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2868,10 +2869,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000128083&v_loggedin=false&v_currency=PEN&v_price=36.00&v_country=PE",
+            "discountPriceEnd": "2027-01-06T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3138,7 +3139,7 @@
   "query": {
     "slug": "dancin-divas-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
