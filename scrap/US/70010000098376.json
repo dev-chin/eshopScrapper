@@ -2573,7 +2573,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": {
                 "nodeType": "document",
                 "data": {},
@@ -2635,7 +2635,7 @@
                       },
                       {
                         "nodeType": "text",
-                        "value": "Last chance to get it by 12/24 if you order by 12/13 (5 p.m. PT). ",
+                        "value": "Select 2-day shipping at checkout to get it by 12/24. Order by 12/20 (5 p.m. PT) ",
                         "marks": [],
                         "data": {}
                       },
@@ -2800,7 +2800,7 @@
             "@type": "Offer",
             "url": "/us/store/products/cant-sleep-meditation-deep-rest-and-relaxation-switch/",
             "priceCurrency": "USD",
-            "price": "4.49",
+            "price": "3.14",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2956,9 +2956,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "USD",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 4.49,
-            "finalPrice": 4.49,
+            "finalPrice": 3.14,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3019,8 +3019,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000098376&v_loggedin=false&v_currency=USD&v_price=4.49&v_country=US",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000098376&v_loggedin=false&v_currency=USD&v_price=3.14&v_country=US",
+            "discountPriceEnd": "2027-01-10T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3223,7 +3223,7 @@
   "query": {
     "slug": "cant-sleep-meditation-deep-rest-and-relaxation-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

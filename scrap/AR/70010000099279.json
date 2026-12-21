@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -3533,7 +3533,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700028286\"}"
+                "__ref": "Product:{\"sku\":\"7700025659\"}"
               }
             },
             {
@@ -3550,7 +3550,7 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700025659\"}"
+                "__ref": "Product:{\"sku\":\"7700028286\"}"
               }
             },
             {
@@ -3732,44 +3732,6 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700028286\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000028286",
-          "name": "Funko Fusion and Mega Man Pack Bundle",
-          "urlKey": "funko-fusion-and-mega-man-pack-bundle-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_AR",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "ARS",
-            "discounted": false,
-            "regularPrice": 41000,
-            "finalPrice": 41000,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000028286/e9f1fdd3124e1801cc2ab2e0c08ac6c97346a131eb1297e9da16bc93ae6ce1ab"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700028286",
-          "url({\"relative\":true})": "/es-ar/store/products/funko-fusion-and-mega-man-pack-bundle-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700025659\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3801,6 +3763,44 @@
           "soldOutPermanent": null,
           "sku": "7700025659",
           "url({\"relative\":true})": "/es-ar/store/products/funko-fusion-and-bob-ross-bundle-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700028286\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000028286",
+          "name": "Funko Fusion and Mega Man Pack Bundle",
+          "urlKey": "funko-fusion-and-mega-man-pack-bundle-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_AR",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "ARS",
+            "discounted": false,
+            "regularPrice": 41000,
+            "finalPrice": 41000,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000028286/e9f1fdd3124e1801cc2ab2e0c08ac6c97346a131eb1297e9da16bc93ae6ce1ab"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700028286",
+          "url({\"relative\":true})": "/es-ar/store/products/funko-fusion-and-mega-man-pack-bundle-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -3930,7 +3930,7 @@
   "query": {
     "slug": "funko-fusion-deluxe-edition-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

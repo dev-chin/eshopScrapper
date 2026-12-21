@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2726,6 +2726,11 @@
         }
       ],
       "initialApolloState": {
+        "Category:nintendo_3ds_family": {
+          "__typename": "Category",
+          "id": "nintendo_3ds_family",
+          "name": "Nintendo 3DS Family"
+        },
         "Category:games": {
           "__typename": "Category",
           "id": "games",
@@ -2735,11 +2740,6 @@
           "__typename": "Category",
           "id": "nintendo_switch",
           "name": "Nintendo Switch"
-        },
-        "Category:nintendo_3ds_family": {
-          "__typename": "Category",
-          "id": "nintendo_3ds_family",
-          "name": "Nintendo 3DS Family"
         },
         "Product:{\"sku\":\"7100097455\"}": {
           "__typename": "Product",
@@ -2808,13 +2808,13 @@
           "baseSoftware": [],
           "categories": [
             {
+              "__ref": "Category:nintendo_3ds_family"
+            },
+            {
               "__ref": "Category:games"
             },
             {
               "__ref": "Category:nintendo_switch"
-            },
-            {
-              "__ref": "Category:nintendo_3ds_family"
             }
           ],
           "capacity": null,
@@ -3069,7 +3069,7 @@
   "query": {
     "slug": "pirate-anime-quest-one-boys-journey-a-piece-of-island-love-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

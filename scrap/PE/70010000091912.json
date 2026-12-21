@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2749,6 +2749,13 @@
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
         },
+        "ContentDescriptor:{\"id\":\"1rY0FixUY9JBYh0QojE6LH\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "1rY0FixUY9JBYh0QojE6LH",
+          "locale": "es_PE",
+          "label": "Referencia al alcohol",
+          "type": "CONTENT_DESCRIPTOR"
+        },
         "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_PE\"}": {
           "__typename": "ContentDescriptor",
           "id": "4rXfJg3rY2e58ECl3iULqU",
@@ -2756,11 +2763,25 @@
           "label": "Violencia de fantasía",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_PE\"}": {
+        "ContentDescriptor:{\"id\":\"e9P6BVD54hYvrkChYrgXk\",\"locale\":\"es_PE\"}": {
           "__typename": "ContentDescriptor",
-          "id": "6jE2KH8jLDQfYywkrWMKEx",
+          "id": "e9P6BVD54hYvrkChYrgXk",
           "locale": "es_PE",
-          "label": "Bajo contenido de sangre",
+          "label": "Lenguaje",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"Xzh0bkCnhcZV1URA2wF96\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "Xzh0bkCnhcZV1URA2wF96",
+          "locale": "es_PE",
+          "label": "Temas insinuantes",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"whVhiOlf5dKb2zseJDgGr\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "whVhiOlf5dKb2zseJDgGr",
+          "locale": "es_PE",
+          "label": "Uso de tabaco",
           "type": "CONTENT_DESCRIPTOR"
         },
         "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}": {
@@ -2774,7 +2795,7 @@
           "order": 10,
           "highestRating": null
         },
-        "Product:{\"sku\":\"7100031498\"}": {
+        "Product:{\"sku\":\"7100065034\"}": {
           "__typename": "Product",
           "availability": [
             "Disponible ya"
@@ -2782,10 +2803,19 @@
           "color": null,
           "contentDescriptors": [
             {
+              "__ref": "ContentDescriptor:{\"id\":\"1rY0FixUY9JBYh0QojE6LH\",\"locale\":\"es_PE\"}"
+            },
+            {
               "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_PE\"}"
             },
             {
-              "__ref": "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_PE\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"e9P6BVD54hYvrkChYrgXk\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"Xzh0bkCnhcZV1URA2wF96\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"whVhiOlf5dKb2zseJDgGr\",\"locale\":\"es_PE\"}"
             }
           ],
           "contentRating": {
@@ -2806,8 +2836,8 @@
           "locale": "es_PE",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Pew Paw",
-          "nsuid": "70010000031498",
+          "name": "The Legend of Nayuta: Boundless Trails",
+          "nsuid": "70010000065034",
           "platform": {
             "__typename": "Platform",
             "label": "Nintendo Switch",
@@ -2819,42 +2849,42 @@
             "__typename": "Prices",
             "currency": "PEN",
             "discounted": false,
-            "regularPrice": 25.17,
-            "finalPrice": 25.17,
+            "regularPrice": 149.99,
+            "finalPrice": 149.99,
             "pricePerUnit": null,
             "percentOff": 0,
             "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000031498/ce3eb0b4bc236d4daefe6fd790432f38e77de2f581af8634e9e5acd2d6ee2863",
+            "publicId": "store/software/switch/70010000065034/0858e209d933219efbd31514da1a3be9a791146115610f4b944ed3850fc161f9",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/f4300a860c264c3da9fa67769cdfc1f7_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/8c72e5928a4f4e88b42eae5d73ed8133_1024",
             "resourceType": "image",
             "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2022-08-19T00:00:00.000Z",
+          "releaseDate": "2023-09-19T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100031498",
-          "softwarePublisher": "Drageus Games",
+          "sku": "7100065034",
+          "softwarePublisher": "NIS America",
           "softwareDeveloper": null,
           "tags": {
             "__typename": "Tags",
             "features": [
               {
                 "__typename": "Tag",
-                "code": "GROWTH",
-                "label": "Mejora tus atributos"
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Elige el nivel de dificultad"
               }
             ],
             "genres": [
@@ -2865,8 +2895,8 @@
               },
               {
                 "__typename": "Tag",
-                "code": "SHOOTING",
-                "label": "Disparos"
+                "code": "ROLE_PLAYING",
+                "label": "Juego de rol"
               }
             ],
             "waysToPlay": []
@@ -2876,218 +2906,75 @@
             "code": "GAMES",
             "label": "Juegos"
           },
-          "urlKey": "pew-paw-switch",
+          "urlKey": "the-legend-of-nayuta-boundless-trails-switch",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000031498/Video/046573460e3f48d59c80411df1023d805f43c93e026c4f2d81564bd9e419ebed",
+              "publicId": "/store/software/switch/70010000065034/Video/fe42da8e345dfc55fe554cb06f2eed95032acdde54a14b3865e2e2e2da103735",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000031498/93725cf03898169db90dd15c7a757357ddd998c5b17beb2d574599b5b9c3f574",
+              "publicId": "store/software/switch/70010000065034/c007a49993ae9abc530cc946d3e2b38e809c68ea3851ea7bbcda4e663970af28",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000031498/1119766538f44c41b2784d03d446cf9e5e9d24e013928d76c80d3dd25ba19758",
+              "publicId": "store/software/switch/70010000065034/60e0b2da30a8bd96f7b667b2a79e450fdc83cce18277cd26e99844a38b91d069",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000031498/4f55fb13309ff34cd32876c7940a3a4d18b753d35a32a9d8eb6a94a1a7ef4b8b",
+              "publicId": "store/software/switch/70010000065034/e47c0247f305b2140fbf377c2c425b6a482ef42d44b5117bee010f81fdc8ed58",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000031498/c60708985bff1ac4ee3c1335d24c179d22698bcd300a2956f129845e6f84c859",
+              "publicId": "store/software/switch/70010000065034/b0fac8b65a9bf07d4cc1ad1754903de3698c202558227c1b81bc570afc3dc0a7",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000031498/e72ac311a12fd89483bd89f2c81fc6ad3455ee2a7b7f85be342b43a1c769ddcc",
+              "publicId": "store/software/switch/70010000065034/fe3345fa88d8632e68cd97ce86cd215fc9a0c4844f6eaa7f0ea8e74a72354431",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000031498/f8a9ef8cfdb62a3b066ead0fa99c5a0086f629f7160f1faba47b1d23c93b4ddc",
+              "publicId": "store/software/switch/70010000065034/838a553e4a9ece5d1ed1962d5395d47d93072837166b0901db002692061d1f7b",
               "resourceType": "image",
               "type": "upload"
             }
           ]
         },
-        "ContentDescriptor:{\"id\":\"48NMszDk1XdHSyTR5xenri\",\"locale\":\"es_PE\"}": {
+        "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_PE\"}": {
           "__typename": "ContentDescriptor",
-          "id": "48NMszDk1XdHSyTR5xenri",
+          "id": "6jE2KH8jLDQfYywkrWMKEx",
           "locale": "es_PE",
-          "label": "Violencia moderada de fantasía",
+          "label": "Bajo contenido de sangre",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_PE\"}": {
-          "__typename": "ContentRating",
-          "id": "3PUsVpTIBTxVxmzL362ZkB",
+        "ContentDescriptor:{\"id\":\"5daPFry1u1yQnAF5m0vLuc\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "5daPFry1u1yQnAF5m0vLuc",
           "locale": "es_PE",
-          "code": "e",
-          "label": "Todos",
-          "requiresAgeGate": false,
-          "system": "ESRB",
-          "order": 6,
-          "highestRating": null
+          "label": "Temas insinuantes moderados",
+          "type": "CONTENT_DESCRIPTOR"
         },
-        "Product:{\"sku\":\"7100021918\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"48NMszDk1XdHSyTR5xenri\",\"locale\":\"es_PE\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_PE\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
+        "ContentDescriptor:{\"id\":\"45tDlAomCY9ukpHytMbwfl\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "45tDlAomCY9ukpHytMbwfl",
           "locale": "es_PE",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Aldred Knight",
-          "nsuid": "70010000021918",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "PEN",
-            "discounted": false,
-            "regularPrice": 15,
-            "finalPrice": 15,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000021918/a68c165cfec8bce905cbde86cca9fe2115ea381f4144c79917408590e7ba8bc1",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/0630b9ce33f94eaf8da027c2f8847fe6_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2023-11-24T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100021918",
-          "softwarePublisher": "QUByte Interactive",
-          "softwareDeveloper": "QUByte Interactive",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "JUMPING",
-                "label": "Plataformas"
-              },
-              {
-                "__typename": "Tag",
-                "code": "TIME_ATTACK",
-                "label": "Rompe récords de tiempo"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Acción"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "aldred-knight-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000021918/Video/b43716a922dc24de8950231d0c4e68d5ee68758930a714571fb1b4b64bed24c0",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021918/649c8b52089d7a3b33391c5fa6a2138a726a4e0ac6877a03064c59c500338787",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021918/e7ea810035ad964e4b3607bea5bb5d0e7164c8050113c64c7d861086fba9d4c9",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021918/82e9b00c5adb6daaf770ba0159c84511485577ff6e193308012ef7e1af4c5f26",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021918/8040bbcae8d46192c1bb60782e872843b66fda111f6ce921d88d16980c81a426",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021918/fd0bc1d3649322d55bc336c45f75cff80f72b4ff58b95b5235c2df10679900db",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021918/90cdebae97e50e4795c5bf6b35e36985a7f8b2241cbc8b235d39405085970f30",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
+          "label": "Uso de alcohol y tabaco",
+          "type": "CONTENT_DESCRIPTOR"
         },
-        "Product:{\"sku\":\"7100014341\"}": {
+        "Product:{\"sku\":\"7100079157\"}": {
           "__typename": "Product",
           "availability": [
             "Disponible ya"
@@ -3099,12 +2986,18 @@
             },
             {
               "__ref": "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"5daPFry1u1yQnAF5m0vLuc\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"45tDlAomCY9ukpHytMbwfl\",\"locale\":\"es_PE\"}"
             }
           ],
           "contentRating": {
             "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}"
           },
-          "demoNsuid": null,
+          "demoNsuid": "70030000022323",
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
@@ -3119,8 +3012,8 @@
           "locale": "es_PE",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Sydney Hunter and the Curse of Mayan",
-          "nsuid": "70010000014341",
+          "name": "FANTASIAN Neo Dimension",
+          "nsuid": "70010000079157",
           "platform": {
             "__typename": "Platform",
             "label": "Nintendo Switch",
@@ -3132,186 +3025,35 @@
             "__typename": "Prices",
             "currency": "PEN",
             "discounted": false,
-            "regularPrice": 39.2,
-            "finalPrice": 39.2,
+            "regularPrice": 185,
+            "finalPrice": 185,
             "pricePerUnit": null,
             "percentOff": 0,
             "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000014341/f81d955ad344806fa99af7cf62261ca0e8e842df61efc7d43eefaa0cb91897fa",
+            "publicId": "store/software/switch/70010000079157/0a3fd04d3dda2e664da4a47fabccddc60f9125111d97cd87f165a61955ff62d0",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/72ebc1ab96b6444483cfad8d7710a463_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/74b6e79e49434ab58c458e72b0363119_1024",
             "resourceType": "image",
             "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2021-10-21T00:00:00.000Z",
+          "releaseDate": "2024-12-05T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100014341",
-          "softwarePublisher": "CollectorVision Games",
-          "softwareDeveloper": "CollectorVision Games",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "PIXEL_ART",
-                "label": "Arte pixelado"
-              },
-              {
-                "__typename": "Tag",
-                "code": "PIONEERING",
-                "label": "Exploración"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Acción"
-              },
-              {
-                "__typename": "Tag",
-                "code": "ADVENTURE",
-                "label": "Aventura"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "sydney-hunter-and-the-curse-of-the-mayan-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000014341/Video/2ac40926961b40ae4d74bb12079ba047f02c18d26aa95612e197b3a5c0cfc8be",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000014341/33500af670f0331760e0229c9662ecc10536ee00abd21475b78653eda58287ac",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000014341/84ae2328905381890e865d3a1ac27c8c0e09454483209b4c5fc703348c4a88cf",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000014341/836b0b3d0b65a8270cfadec13213583101ef6bf2f9bd134b00c84d93460615e5",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000014341/39a1f719ed3a27e2b722cf3953d17ccc76b5b2c34822f9e6c9fe9fe317b8d1f7",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000014341/91f07e075be426bd426b4184a52fdd445787e115ccba1036df8d1b849ac07175",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000014341/cb7e1288a4f1c80c2defd2a2694a87fc3d99c6594cfc060d9cffea01bbefcf44",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
-        "Product:{\"sku\":\"7100010308\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_PE\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_PE",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Lost in Harmony",
-          "nsuid": "70010000010308",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "PEN",
-            "discounted": false,
-            "regularPrice": 17.48,
-            "finalPrice": 17.48,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000010308/82ae98a62ddb68bb33536d9e78144e53fa858446a33432e361fbc66b2723109c",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/bb24fbb4d8884adf88d98ff62ee680ab_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2025-08-14T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100010308",
-          "softwarePublisher": "THQ Nordic",
-          "softwareDeveloper": "Digixart, Midgar Studio",
+          "sku": "7100079157",
+          "softwarePublisher": "SQUARE ENIX",
+          "softwareDeveloper": "Mistwalker Corporation",
           "tags": {
             "__typename": "Tags",
             "features": [
@@ -3322,20 +3064,20 @@
               },
               {
                 "__typename": "Tag",
-                "code": "WITH_RHYTHM",
-                "label": "Mecánicas rítimicas"
+                "code": "GROWTH",
+                "label": "Mejora tus atributos"
               },
               {
                 "__typename": "Tag",
-                "code": "SCORE_ATTACK",
-                "label": "Rompe récords"
+                "code": "CHARACTER_VOICE",
+                "label": "Personajes con voz"
               }
             ],
             "genres": [
               {
                 "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Acción"
+                "code": "ROLE_PLAYING",
+                "label": "Juego de rol"
               }
             ],
             "waysToPlay": []
@@ -3345,74 +3087,82 @@
             "code": "GAMES",
             "label": "Juegos"
           },
-          "urlKey": "lost-in-harmony-switch",
+          "urlKey": "fantasian-neo-dimension-switch",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000010308/Video/73e9853c323925b46341fac00e7fbe210ed6240331d8921c59ad22309eea35a2",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000010308/Video/dc5deb75baf4359da3e4ccbb05609f60126e930bdbafa1f30a7e632bd06b7a30",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000010308/32196c961e08b9b76d0df24d5d60be20760ea014d6f9112ace54886fca70c3d5",
+              "publicId": "store/software/switch/70010000079157/99efa82ee0589f0b6145ecfa3b0252b2b0865c6f975ac731d08b3fcc36972705",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000010308/6bb276f754d6f1761c1bf04cf2c035eb2b217eea79f9c0af62a1ac0b20fbba5b",
+              "publicId": "store/software/switch/70010000079157/539c16ecb030ddcccde74233c2138fb6fca6f6a881108e8f9195dfe356418d47",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000010308/9a80265fcfd4217dede2ee25022ba62eb5a9e7d714c1da2145b92c4655aac121",
+              "publicId": "store/software/switch/70010000079157/1ed4b8cb949ede297ec78adffc873c78bd1f831bc6c02193780eb3bcb2818885",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000010308/8dd1af3839872a1c46edf76db8eb46f83aebf4422b156d5dc7c77fa1b3529dc6",
+              "publicId": "store/software/switch/70010000079157/1ae34872739b88f27c4e24afb4e9825164ac59d35095424a8f7be1e002fda478",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000010308/05b1b1c9c5df340ee8c047d8069768cd6adac9e7ff6f407fb9d991e99c0b9bb6",
+              "publicId": "store/software/switch/70010000079157/7a0d83b41c483224a56510cb3d4dcce5a72f18fcb8b2c59c18e40a03d7eab9dd",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000010308/788b3e50d6fb9adfb22697daf4ce2ec534b56d63ebf1e16e865c3b34185a394a",
+              "publicId": "store/software/switch/70010000079157/e77561ac80333312a307ca0b3de4492ffc69c2a516d761bab488e895787ce188",
               "resourceType": "image",
               "type": "upload"
             }
           ]
         },
-        "Product:{\"sku\":\"7100012133\"}": {
+        "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "1fOO8u72qzax9Ei8Hhkj3b",
+          "locale": "es_PE",
+          "label": "Lenguaje moderado",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "Product:{\"sku\":\"7100059382\"}": {
           "__typename": "Product",
           "availability": [
             "Disponible ya"
           ],
           "color": null,
-          "contentDescriptors": [],
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1rY0FixUY9JBYh0QojE6LH\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"5daPFry1u1yQnAF5m0vLuc\",\"locale\":\"es_PE\"}"
+            }
+          ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_PE\"}"
+            "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}"
           },
           "demoNsuid": null,
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-18T07:59:59Z",
+            "discountPriceEnd": "2027-01-05T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3423,8 +3173,8 @@
           "locale": "es_PE",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Stunt Kite Party",
-          "nsuid": "70010000012133",
+          "name": "Atelier Marie Remake: The Alchemist of Salburg",
+          "nsuid": "70010000059382",
           "platform": {
             "__typename": "Platform",
             "label": "Nintendo Switch",
@@ -3436,346 +3186,34 @@
             "__typename": "Prices",
             "currency": "PEN",
             "discounted": true,
-            "regularPrice": 34.99,
-            "finalPrice": 7.49,
+            "regularPrice": 212,
+            "finalPrice": 63.6,
             "pricePerUnit": null,
-            "percentOff": 78.59,
-            "amountOff": 27.5
+            "percentOff": 70,
+            "amountOff": 148.4
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000012133/83d71ae45ceafa12c3db758d84a0bf60e4b81fdd8dd0a13bcf251c5080c0b0e9",
+            "publicId": "store/software/switch/70010000059382/e331803711a3b867038ff667355b7a94a5c67dc0908b5f4516c5d72ae5387966",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/612714cba3fb47ca9ae32f89e73bac35_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/f0f006502eac402cbc20ea2ce475c299_1024",
             "resourceType": "image",
             "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2024-11-28T00:00:00.000Z",
+          "releaseDate": "2023-07-13T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100012133",
-          "softwarePublisher": "THQ Nordic Mobile",
-          "softwareDeveloper": "HandyGames™",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "VARIOUS_GAMES",
-                "label": "Minijuegos"
-              },
-              {
-                "__typename": "Tag",
-                "code": "SCORE_ATTACK",
-                "label": "Rompe récords"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "SPORTS",
-                "label": "Deportes"
-              },
-              {
-                "__typename": "Tag",
-                "code": "PARTY",
-                "label": "Fiesta"
-              }
-            ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "SHARING",
-                "label": "Juntos en una consola"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Partidas en grupo"
-              }
-            ]
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "stunt-kite-party-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000012133/803ed53d146834f5d2a68ea06adad892e4930a66034817de3427835cfdba49ac",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000012133/3ce687f0bfaf9b3917aa165e86a5d9f97d9869b8701e0f9de68abc7bf08923b6",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000012133/ed545fd0c8475b2406b7e458540ff559e9fd70598fec2b4c5b748ef7009c997b",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000012133/095a69244cddd73ba8b8d1bb04fc10a87613fbf3c7505b80ee20580fd68c10de",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000012133/0ddc019821759d86aa7a6e8a3340d9355c4d17a4649a605ae5b73994c0891128",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000012133/7ab90875d955ecf67913f4dfb4ccf544ae5475a7e2023ab45757854918d24b7a",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
-        "ContentDescriptor:{\"id\":\"Xzh0bkCnhcZV1URA2wF96\",\"locale\":\"es_PE\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "Xzh0bkCnhcZV1URA2wF96",
-          "locale": "es_PE",
-          "label": "Temas insinuantes",
-          "type": "CONTENT_DESCRIPTOR"
-        },
-        "Product:{\"sku\":\"7100021446\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"48NMszDk1XdHSyTR5xenri\",\"locale\":\"es_PE\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"Xzh0bkCnhcZV1URA2wF96\",\"locale\":\"es_PE\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_PE",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Sweet Witches",
-          "nsuid": "70010000021446",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "PEN",
-            "discounted": false,
-            "regularPrice": 35.96,
-            "finalPrice": 35.96,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000021446/90b2559abf33abc2ad172214825cdbb288e9afee6e68edabd0cc8fec877d4c24",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/a292108603db45689d3dd09ab3c9c70b_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2022-11-04T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100021446",
-          "softwarePublisher": "Drageus Games",
-          "softwareDeveloper": null,
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Acción"
-              }
-            ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "SHARING",
-                "label": "Juntos en una consola"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Partidas en grupo"
-              }
-            ]
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "sweet-witches-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000021446/Video/ed687c6480898f7097aa47837fbc5f92b87e469b41b15d2cc14d92cf72ba066c",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021446/8ef07f597d7823dd7883389a3a842c3736e4d1ce36fb731570cd5c285a50c37a",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021446/86f94b1ede139d3f472095891c5ffb88f0fd5e66a12931ad9569a4cb2557f562",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021446/fece8bf3f1935250ee3a35367c00a887d00d3d8e8622d640c90588359a96f049",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021446/8d448481854de539e59b9ef51db1d26623cfc13cda1a414f895021b1aa07f405",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021446/7487364bd610608998889150a4ad683a8130178c81b818624832f3c81a0da634",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021446/b83ba695b99c42626deae84ff5c968f61fb07bb760e6a19e32263048073a6104",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
-        "Product:{\"sku\":\"7100022835\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_PE\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_PE",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Spirit Roots",
-          "nsuid": "70010000022835",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "PEN",
-            "discounted": false,
-            "regularPrice": 25.17,
-            "finalPrice": 25.17,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000022835/1fc1b42152faf5fe046e49efba8767cc8165db618bab1c1eb5cfc8c2e34483da",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/adb1f2038a2243bf9d1bff1e5155374f_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2022-11-04T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100022835",
-          "softwarePublisher": "Drageus Games",
+          "sku": "7100059382",
+          "softwarePublisher": "KOEI TECMO AMERICA",
           "softwareDeveloper": null,
           "tags": {
             "__typename": "Tags",
@@ -3787,15 +3225,15 @@
               },
               {
                 "__typename": "Tag",
-                "code": "JUMPING",
-                "label": "Plataformas"
+                "code": "CHARACTER_VOICE",
+                "label": "Personajes con voz"
               }
             ],
             "genres": [
               {
                 "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Acción"
+                "code": "ROLE_PLAYING",
+                "label": "Juego de rol"
               }
             ],
             "waysToPlay": []
@@ -3805,54 +3243,405 @@
             "code": "GAMES",
             "label": "Juegos"
           },
-          "urlKey": "spirit-roots-switch",
+          "urlKey": "atelier-marie-remake-the-alchemist-of-salburg-switch",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000022835/Video/af88ea682871f146b198fd4f542d6e62b9966258b5e64d40033c811ac7626eff",
+              "publicId": "/store/software/switch/70010000059382/Video/e03ba83d30e01b73087c47ac9784944224ccd84d92465d3a55f6a76be5ae578a",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000022835/Video/8f1925ad49bd8d614bba51f4c407b0cd0623997a3a9386b9c1700b384497eac5",
+              "publicId": "/store/software/switch/70010000059382/Video/a80533d6d68de42546561806a608b4e05bce5e9879c67b47a23088094abbc1f8",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000022835/8a23bb69d2f51a830aa47dc37b992bd9e9667c0f44d063dac757d935ae18dbdd",
+              "publicId": "store/software/switch/70010000059382/55d8bbd1fadc1b0defc3c4f1d98674d392e1d258ea237312177962f5a5af6cb3",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000022835/f75738faeed42bb400fe57e6dc0efa9651827c293b3da04518f386a808e399b6",
+              "publicId": "store/software/switch/70010000059382/b7ce0b7bbaa1e49530a9ac1e19608f30dc69f717791e456f8d55e99e26b4e763",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000022835/68e1ad75e453328732ca431f62e011ac45c06ae977d95839a216e83f7a996bbb",
+              "publicId": "store/software/switch/70010000059382/15a003e81e44f7de840088eb107624645288319e866966cc9eb8c9ef1b448d4f",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000022835/e033742371c18fd6700dc78f6094578d6fcd1a4889d5fa3ea4acbff343bf7e4b",
+              "publicId": "store/software/switch/70010000059382/6853973e13808c6f22c611b6a9ad694e158c4bc4e9941ee9463e1d49502b1e44",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000022835/22efd13bfc1a4181edba5d1c47fc7b2f74654ee7f220d3dd61768ac217c09726",
+              "publicId": "store/software/switch/70010000059382/01cf0ea7a2a827729731a00935924e7f3825ebb23ec141fb23715fb9cc8321a3",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000022835/46b4480030183483512b289638c1f0ff0600db8077ee9e82755c8502bfe615bc",
+              "publicId": "store/software/switch/70010000059382/22abbb6b2e2d9afe58de817e6dc2e669988ca29a126d28b96f2ea7a57cdcca87",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "ContentDescriptor:{\"id\":\"acz6USAaDDrwhoMG08fsl\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "acz6USAaDDrwhoMG08fsl",
+          "locale": "es_PE",
+          "label": "Referencias al Uso de Alcohol y Tabaco",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "Product:{\"sku\":\"7100071635\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"acz6USAaDDrwhoMG08fsl\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"5daPFry1u1yQnAF5m0vLuc\",\"locale\":\"es_PE\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": null,
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "es_PE",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "SaGa Frontier 2 Remastered",
+          "nsuid": "70010000071635",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "PEN",
+            "discounted": false,
+            "regularPrice": 110,
+            "finalPrice": 110,
+            "pricePerUnit": null,
+            "percentOff": 0,
+            "amountOff": 0
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000071635/82c23f59e3c98974f5baa83de8629719df7dcae9107e2afc0ec65c5a48da218b",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/b6d6c7b3191d4123b30392f8230278cd_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2025-03-27T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100071635",
+          "softwarePublisher": "SQUARE ENIX",
+          "softwareDeveloper": null,
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "PIXEL_ART",
+                "label": "Arte pixelado"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Mejora tus atributos"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "Juego de rol"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "saga-frontier-2-remastered-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000071635/Video/ffa443c8b71b03b046bbf48353978df73fe76ec3d8f12fcbc7474938697912b4",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000071635/f4034c27c4975f141cc303ecefbdda89f88305534d5a83d7fc5b15795ced8b3f",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000071635/4320fede61acef5106f5456ca80a28ccd0a6a6b908e477aef140c5a792ed496a",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000071635/30bf17fcf8e43e9cb06b8c2b51f0363ce75c9be2fcc9360eae302291730d3302",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000071635/c19f0a895038a3e98e93428d0f5046a30ed2c3cad265b976453cffae7e607215",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000071635/762704dc78b8ed3cc81a2d44dcc964807c5993351b2514c7fb6c57104972bec9",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000071635/2ef83a8ae39abbd06996d67d4bd06398f9a0af39902c8756e27d3500bff477ee",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "ContentDescriptor:{\"id\":\"tJACbQjMzqwwY40TBCy1x\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "tJACbQjMzqwwY40TBCy1x",
+          "locale": "es_PE",
+          "label": "Travesuras cómicas",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentDescriptor:{\"id\":\"5uicHBTMphOYucWLfCKNxd\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "5uicHBTMphOYucWLfCKNxd",
+          "locale": "es_PE",
+          "label": "Uso de alcohol",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "Product:{\"sku\":\"7100070157\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"tJACbQjMzqwwY40TBCy1x\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"6jE2KH8jLDQfYywkrWMKEx\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"5daPFry1u1yQnAF5m0vLuc\",\"locale\":\"es_PE\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"5uicHBTMphOYucWLfCKNxd\",\"locale\":\"es_PE\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"4QzesqRbAOTJ05zgLM8Yce\",\"locale\":\"es_PE\"}"
+          },
+          "demoNsuid": "70030000020119",
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": null,
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "es_PE",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "DRAGON QUEST VII Reimagined",
+          "nsuid": "70010000070157",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "PEN",
+            "discounted": false,
+            "regularPrice": 200,
+            "finalPrice": 200,
+            "pricePerUnit": null,
+            "percentOff": 0,
+            "amountOff": 0
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000070157/78759e8c3ad458d67d31fae6519a364ef6eb6eda9d9dcebb19b72e7aa48290e0",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/dbd419013204422e845daa4e6b94fb71_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2026-02-05T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100070157",
+          "softwarePublisher": "SQUARE ENIX",
+          "softwareDeveloper": null,
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Elige el nivel de dificultad"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Mejora tus atributos"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personajes con voz"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "Juego de rol"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "dragon-quest-vii-reimagined-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000070157/Video/ef85e98b789e75a4c84a4c6af32e038bcc7808b119f831464d603f38bafc08a5",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000070157/Video/64f8b421262b0aa5a7e8a9d955ba6b164bb3030bf4161a0fdb0ec63b145079dd",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000070157/36bfc6d44a416740bca2a9411598209ac3b37ae1cbb2904a760a83135dd5aa0e",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000070157/ceb93b6924bb3f3eb6b8f0da54ab151dc91f38212e70c75064f0de1bb4c6b1bd",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000070157/a94f7f4b3d9e050a9be529763c246c09018ccdc52e401ebf04529845a722f617",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000070157/8829d66889e69aeb0507030ca23a0795484740d5b97c08b810e67ee7d7d7bfd9",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000070157/2add4cb82377e2fd1fe2ed0b05f4b8ab0e6880c4db7b77d1c7721f8d9b110967",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000070157/e1bc32bff8bc6a16cd3f9b14af1aae615cb25c331c3cc2e2abbdea57f3e42205",
               "resourceType": "image",
               "type": "upload"
             }
@@ -3938,25 +3727,19 @@
           "containsEmbeddedBattery": false,
           "crossSellProducts": [
             {
-              "__ref": "Product:{\"sku\":\"7100031498\"}"
+              "__ref": "Product:{\"sku\":\"7100065034\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100021918\"}"
+              "__ref": "Product:{\"sku\":\"7100079157\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100014341\"}"
+              "__ref": "Product:{\"sku\":\"7100059382\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100010308\"}"
+              "__ref": "Product:{\"sku\":\"7100071635\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100012133\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100021446\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100022835\"}"
+              "__ref": "Product:{\"sku\":\"7100070157\"}"
             }
           ],
           "countryOfOrigin": null,
@@ -4201,7 +3984,7 @@
   "query": {
     "slug": "pinball-spire-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

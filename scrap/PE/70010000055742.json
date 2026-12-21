@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2603,7 +2603,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/coloring-book-mandalas-switch/",
             "priceCurrency": "PEN",
-            "price": "15.15",
+            "price": "10.60",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2761,9 +2761,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 15.15,
-            "finalPrice": 15.15,
+            "finalPrice": 10.6,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2824,8 +2824,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000055742&v_loggedin=false&v_currency=PEN&v_price=15.15&v_country=PE",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000055742&v_loggedin=false&v_currency=PEN&v_price=10.60&v_country=PE",
+            "discountPriceEnd": "2027-01-10T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3043,7 +3043,7 @@
   "query": {
     "slug": "coloring-book-mandalas-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

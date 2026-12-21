@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "6LhkNTvdMObNqRWzmvxdPM",
+              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
               "richText": null
             }
           ],
@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/pt-br/store/products/fluffy-snakes-switch/",
             "priceCurrency": "BRL",
-            "price": "19.99",
+            "price": "46.99",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2765,9 +2765,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 46.99,
-            "finalPrice": 19.99,
+            "finalPrice": 46.99,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2834,8 +2834,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097813&v_loggedin=false&v_currency=BRL&v_price=19.99&v_country=BR",
-            "discountPriceEnd": "2026-12-14T07:59:59Z"
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097813&v_loggedin=false&v_currency=BRL&v_price=46.99&v_country=BR",
+            "discountPriceEnd": null
           },
           "exclusive": null,
           "facets": {
@@ -3063,7 +3063,7 @@
   "query": {
     "slug": "fluffy-snakes-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
