@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,18 +2527,18 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
-        "title": "Fashion Princess - Dress Up for Girls para Nintendo Switch - Sitio Oficial de Nintendo para Argentina",
-        "description": "Compra Fashion Princess - Dress Up for Girls para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
-        "canonicalUrl": "https://www.nintendo.com/es-ar/store/products/fashion-princess-dress-up-for-girls-switch/"
+        "title": "Fashion Dress Up for Girls para Nintendo Switch - Sitio Oficial de Nintendo para Argentina",
+        "description": "Compra Fashion Dress Up for Girls para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
+        "canonicalUrl": "https://www.nintendo.com/es-ar/store/products/fashion-dress-up-for-girls-switch/"
       },
       "analytics": {
         "pageType": "Game Detail Page",
-        "pageName": "Fashion Princess - Dress Up for Girls",
+        "pageName": "Fashion Dress Up for Girls",
         "pageCategory": "Store:Products",
         "product": {
-          "name": "Fashion Princess - Dress Up for Girls",
+          "name": "Fashion Dress Up for Girls",
           "sku": "7100129357",
           "nsuid": "70010000129357"
         }
@@ -2521,7 +2588,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/7adcf7822a921e066caa9d7687b30f3b52c4a5193ebf8d8b5bd0545d1eb32dd9"
       },
       "linkedData": [
         {
@@ -2529,12 +2596,12 @@
             "VideoGame",
             "Product"
           ],
-          "name": "Fashion Princess - Dress Up for Girls",
-          "description": "Compra Fashion Princess - Dress Up for Girls para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
-          "image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638",
+          "name": "Fashion Dress Up for Girls",
+          "description": "Compra Fashion Dress Up for Girls para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
+          "image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129357/7adcf7822a921e066caa9d7687b30f3b52c4a5193ebf8d8b5bd0545d1eb32dd9",
           "offers": {
             "@type": "Offer",
-            "url": "/es-ar/store/products/fashion-princess-dress-up-for-girls-switch/",
+            "url": "/es-ar/store/products/fashion-dress-up-for-girls-switch/",
             "priceCurrency": "ARS",
             "price": "6999.99",
             "seller": {
@@ -2564,7 +2631,7 @@
             "unitText": "players"
           },
           "contentRating": "Todos",
-          "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638",
+          "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129357/7adcf7822a921e066caa9d7687b30f3b52c4a5193ebf8d8b5bd0545d1eb32dd9",
           "publisher": {
             "@type": "Organization",
             "name": "ASI GAMES TECHNOLOGIES"
@@ -2573,42 +2640,42 @@
         [
           {
             "@type": "ImageObject",
-            "name": "Fashion Princess - Dress Up for Girls gallery item 0",
-            "description": "Fashion Princess - Dress Up for Girls gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638",
+            "name": "Fashion Dress Up for Girls gallery item 0",
+            "description": "Fashion Dress Up for Girls gallery item 0",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/7adcf7822a921e066caa9d7687b30f3b52c4a5193ebf8d8b5bd0545d1eb32dd9",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/7adcf7822a921e066caa9d7687b30f3b52c4a5193ebf8d8b5bd0545d1eb32dd9",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
-            "name": "Fashion Princess - Dress Up for Girls gallery item 1",
-            "description": "Fashion Princess - Dress Up for Girls gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/d3c9ee5ce9219503be6da56fe6f311e01f3c2553c81a7ac4dc0db3a8916fbfb3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/d3c9ee5ce9219503be6da56fe6f311e01f3c2553c81a7ac4dc0db3a8916fbfb3",
+            "name": "Fashion Dress Up for Girls gallery item 1",
+            "description": "Fashion Dress Up for Girls gallery item 1",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/d3c9ee5ce9219503be6da56fe6f311e01f3c2553c81a7ac4dc0db3a8916fbfb3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/d3c9ee5ce9219503be6da56fe6f311e01f3c2553c81a7ac4dc0db3a8916fbfb3",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
-            "name": "Fashion Princess - Dress Up for Girls gallery item 2",
-            "description": "Fashion Princess - Dress Up for Girls gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/da5a7d0720d0423939e05ea544a4cd69a3dde086aed1346b8e07250001144b50",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/da5a7d0720d0423939e05ea544a4cd69a3dde086aed1346b8e07250001144b50",
+            "name": "Fashion Dress Up for Girls gallery item 2",
+            "description": "Fashion Dress Up for Girls gallery item 2",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/da5a7d0720d0423939e05ea544a4cd69a3dde086aed1346b8e07250001144b50",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/da5a7d0720d0423939e05ea544a4cd69a3dde086aed1346b8e07250001144b50",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
-            "name": "Fashion Princess - Dress Up for Girls gallery item 3",
-            "description": "Fashion Princess - Dress Up for Girls gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/afb857f8144ce10c7734261437f6ca9ab8deea5d49178bfd5db580f7775fd7d3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/afb857f8144ce10c7734261437f6ca9ab8deea5d49178bfd5db580f7775fd7d3",
+            "name": "Fashion Dress Up for Girls gallery item 3",
+            "description": "Fashion Dress Up for Girls gallery item 3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/afb857f8144ce10c7734261437f6ca9ab8deea5d49178bfd5db580f7775fd7d3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/afb857f8144ce10c7734261437f6ca9ab8deea5d49178bfd5db580f7775fd7d3",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
-            "name": "Fashion Princess - Dress Up for Girls gallery item 4",
-            "description": "Fashion Princess - Dress Up for Girls gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/76d21469593ee9f1dc97727ba706cc546cd265dc18712069a6b026349d9112ee",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/76d21469593ee9f1dc97727ba706cc546cd265dc18712069a6b026349d9112ee",
+            "name": "Fashion Dress Up for Girls gallery item 4",
+            "description": "Fashion Dress Up for Girls gallery item 4",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/76d21469593ee9f1dc97727ba706cc546cd265dc18712069a6b026349d9112ee",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129357/76d21469593ee9f1dc97727ba706cc546cd265dc18712069a6b026349d9112ee",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           }
         ],
@@ -2630,7 +2697,7 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Fashion Princess - Dress Up for Girls",
+              "name": "Fashion Dress Up for Girls",
               "item": null
             }
           ]
@@ -2662,8 +2729,8 @@
             "details": []
           },
           "nsuid": "70010000129357",
-          "name": "Fashion Princess - Dress Up for Girls",
-          "urlKey": "fashion-princess-dress-up-for-girls-switch",
+          "name": "Fashion Dress Up for Girls",
+          "urlKey": "fashion-dress-up-for-girls-switch",
           "upgradeDescription": null,
           "isSalableQty": true,
           "isUpgrade": false,
@@ -2683,15 +2750,15 @@
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638",
+            "publicId": "store/software/switch/70010000129357/7adcf7822a921e066caa9d7687b30f3b52c4a5193ebf8d8b5bd0545d1eb32dd9",
             "resourceType": "image",
             "type": "upload",
-            "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638"
+            "url": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129357/7adcf7822a921e066caa9d7687b30f3b52c4a5193ebf8d8b5bd0545d1eb32dd9"
           },
           "size": null,
           "soldOutPermanent": null,
           "sku": "7100129357",
-          "url({\"relative\":true})": "/es-ar/store/products/fashion-princess-dress-up-for-girls-switch/",
+          "url({\"relative\":true})": "/es-ar/store/products/fashion-dress-up-for-girls-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -2704,10 +2771,10 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "01005e7028d04000",
           "appStoreUrl": null,
           "availability": [
-            "Nuevos lanzamientos",
             "Disponible ya"
           ],
           "baseSoftware": [],
@@ -2723,11 +2790,11 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
-          "description({\"html\":true})": "<p>Sumérgete en el mundo de la moda y el estilo con el nuevo juego &quot;Fashion Princess - Dress Up for Girls&quot;. Es ideal para chicas de todas las edades.<br><br>¡Siéntete como una auténtica princesa y diseñadora de moda!<br><br>En este juego encontrarás:<br>- Desafíos de estilismo: Viste a tu princesa con vestidos y accesorios espectaculares.<br>- Batallas de moda: Participa en duelos de estilo y demuestra que tu modelo es una verdadera reina de la belleza. Elige la ropa adecuada y consigue la mejor puntuación del jurado.<br>- Gran variedad de atuendos: Una amplia selección de prendas, que incluye vestidos de princesa, zapatos, joyas y mucho más. Da rienda suelta a tu creatividad y crea el look perfecto.<br><br>Demuestra tu talento como diseñadora de moda. ¡Juega ahora, desbloquea nuevos artículos y conviértete en una supermodelo!</p>",
+          "description({\"html\":true})": "<p>Sumérgete en el mundo de la moda y el estilo con el nuevo juego &quot;Fashion Dress Up for Girls&quot;. Es ideal para chicas de todas las edades.<br><br>¡Siéntete como una auténtica princesa y diseñadora de moda!<br><br>En este juego encontrarás:<br>- Desafíos de estilismo: Viste a tu princesa con vestidos y accesorios espectaculares.<br>- Batallas de moda: Participa en duelos de estilo y demuestra que tu modelo es una verdadera reina de la belleza. Elige la ropa adecuada y consigue la mejor puntuación del jurado.<br>- Gran variedad de atuendos: Una amplia selección de prendas, que incluye vestidos de princesa, zapatos, joyas y mucho más. Da rienda suelta a tu creatividad y crea el look perfecto.<br><br>Demuestra tu talento como diseñadora de moda. ¡Juega ahora, desbloquea nuevos artículos y conviértete en una supermodelo!</p>",
           "disclaimer": "<p>© 2026 ASI GAMES<br>© 2026 APP1<br>ALL RIGHTS RESERVED</p>",
           "displayChokingHazard": null,
           "displayProp65": null,
@@ -2772,7 +2839,7 @@
             "local": null,
             "online": null
           },
-          "description": "Sumérgete en el mundo de la moda y el estilo con el nuevo juego \"Fashion Princess - Dress Up for Girls\". Es ideal para chicas de todas las edades.\n\n¡Siéntete como una auténtica princesa y diseñadora de moda!\n\nEn este juego encontrarás:\n- Desafíos de estilismo: Viste a tu princesa con vestidos y accesorios espectaculares.\n- Batallas de moda: Participa en duelos de estilo y demuestra que tu modelo es una verdadera reina de la belleza. Elige la ropa adecuada y consigue la mejor puntuación del jurado.\n- Gran variedad de atuendos: Una amplia selección de prendas, que incluye vestidos de princesa, zapatos, joyas y mucho más. Da rienda suelta a tu creatividad y crea el look perfecto.\n\nDemuestra tu talento como diseñadora de moda. ¡Juega ahora, desbloquea nuevos artículos y conviértete en una supermodelo!",
+          "description": "Sumérgete en el mundo de la moda y el estilo con el nuevo juego \"Fashion Dress Up for Girls\". Es ideal para chicas de todas las edades.\n\n¡Siéntete como una auténtica princesa y diseñadora de moda!\n\nEn este juego encontrarás:\n- Desafíos de estilismo: Viste a tu princesa con vestidos y accesorios espectaculares.\n- Batallas de moda: Participa en duelos de estilo y demuestra que tu modelo es una verdadera reina de la belleza. Elige la ropa adecuada y consigue la mejor puntuación del jurado.\n- Gran variedad de atuendos: Una amplia selección de prendas, que incluye vestidos de princesa, zapatos, joyas y mucho más. Da rienda suelta a tu creatividad y crea el look perfecto.\n\nDemuestra tu talento como diseñadora de moda. ¡Juega ahora, desbloquea nuevos artículos y conviértete en una supermodelo!",
           "playerCountDescription": null,
           "platinumPoints": null,
           "prePurchase": null,
@@ -2790,7 +2857,7 @@
           "requiresSubscription": false,
           "seo": {
             "__typename": "SEO",
-            "canonicalUrl": "https://www.nintendo.com/es-ar/store/products/fashion-princess-dress-up-for-girls-switch/"
+            "canonicalUrl": "https://www.nintendo.com/es-ar/store/products/fashion-dress-up-for-girls-switch/"
           },
           "shipDateDisplay": null,
           "softwareDetails": {
@@ -2842,12 +2909,12 @@
             }
           ],
           "voucherNsuid": null,
-          "backgroundColor": "9ba5fb",
+          "backgroundColor": "fbf8fc",
           "contentDescriptors": [],
           "contentRating": {
             "__ref": "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_AR\"}"
           },
-          "headline": "Sumérgete en el mundo de la moda y el estilo con el nuevo juego \"Fashion Princess - Dress Up for Girls\".",
+          "headline": "Sumérgete en el mundo de la moda y el estilo con el nuevo juego \"Fashion Dress Up for Girls\".",
           "id": "70010000129357",
           "localeAlternates": [],
           "nsoFeatures": null,
@@ -2918,7 +2985,7 @@
         },
         "ROOT_QUERY": {
           "__typename": "Query",
-          "product({\"input\":{\"urlKey\":\"fashion-princess-dress-up-for-girls-switch\"}})": {
+          "product({\"input\":{\"urlKey\":\"fashion-dress-up-for-girls-switch\"}})": {
             "__ref": "Product:{\"sku\":\"7100129357\"}"
           }
         }
@@ -2928,9 +2995,9 @@
   },
   "page": "/store/products/[slug]",
   "query": {
-    "slug": "fashion-princess-dress-up-for-girls-switch"
+    "slug": "fashion-dress-up-for-girls-switch"
   },
-  "buildId": "jHQcHQb0hHeIDSf7L2_BE",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

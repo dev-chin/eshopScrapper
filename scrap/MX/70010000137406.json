@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Woodland Trail para Nintendo Switch - Sitio Oficial de Nintendo para Mexico",
         "description": "Compra Woodland Trail para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2521,7 +2588,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/2c164b715b9d1522c8e049aad795e16b928a60436dd4ed64a2d812822fe2cf8b"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/2c164b715b9d1522c8e049aad795e16b928a60436dd4ed64a2d812822fe2cf8b"
       },
       "linkedData": [
         {
@@ -2577,56 +2644,56 @@
             "@type": "ImageObject",
             "name": "Woodland Trail gallery item 0",
             "description": "Woodland Trail gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/2c164b715b9d1522c8e049aad795e16b928a60436dd4ed64a2d812822fe2cf8b",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/2c164b715b9d1522c8e049aad795e16b928a60436dd4ed64a2d812822fe2cf8b",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/2c164b715b9d1522c8e049aad795e16b928a60436dd4ed64a2d812822fe2cf8b",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/2c164b715b9d1522c8e049aad795e16b928a60436dd4ed64a2d812822fe2cf8b",
             "uploadDate": "2026-10-10T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Woodland Trail gallery item 1",
             "description": "Woodland Trail gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/b938c447ba532052d892d7ccf4b3e57475ac2e41cdabb77f36034e82af86dc6e",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/b938c447ba532052d892d7ccf4b3e57475ac2e41cdabb77f36034e82af86dc6e",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/b938c447ba532052d892d7ccf4b3e57475ac2e41cdabb77f36034e82af86dc6e",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/b938c447ba532052d892d7ccf4b3e57475ac2e41cdabb77f36034e82af86dc6e",
             "uploadDate": "2026-10-10T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Woodland Trail gallery item 2",
             "description": "Woodland Trail gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/9d5335b785b9d49d417f9ba645b0f59e50dd73284217ccb461e224e6b32d74d8",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/9d5335b785b9d49d417f9ba645b0f59e50dd73284217ccb461e224e6b32d74d8",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/9d5335b785b9d49d417f9ba645b0f59e50dd73284217ccb461e224e6b32d74d8",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/9d5335b785b9d49d417f9ba645b0f59e50dd73284217ccb461e224e6b32d74d8",
             "uploadDate": "2026-10-10T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Woodland Trail gallery item 3",
             "description": "Woodland Trail gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/1999f9446b81571ec5cb079cea342b1a11bac5993d17e7858382891d2d1d91ef",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/1999f9446b81571ec5cb079cea342b1a11bac5993d17e7858382891d2d1d91ef",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/1999f9446b81571ec5cb079cea342b1a11bac5993d17e7858382891d2d1d91ef",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/1999f9446b81571ec5cb079cea342b1a11bac5993d17e7858382891d2d1d91ef",
             "uploadDate": "2026-10-10T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Woodland Trail gallery item 4",
             "description": "Woodland Trail gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/5232f6fb8ca8ca3dbf2e3d2d8beeaa382faa167d6d46d126b2415138d39d8d6b",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/5232f6fb8ca8ca3dbf2e3d2d8beeaa382faa167d6d46d126b2415138d39d8d6b",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/5232f6fb8ca8ca3dbf2e3d2d8beeaa382faa167d6d46d126b2415138d39d8d6b",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/5232f6fb8ca8ca3dbf2e3d2d8beeaa382faa167d6d46d126b2415138d39d8d6b",
             "uploadDate": "2026-10-10T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Woodland Trail gallery item 5",
             "description": "Woodland Trail gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/656660e146a1b567f546272b391cdbd90b6bd5e5ac446dd5bbb6c4f730c795eb",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/656660e146a1b567f546272b391cdbd90b6bd5e5ac446dd5bbb6c4f730c795eb",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/656660e146a1b567f546272b391cdbd90b6bd5e5ac446dd5bbb6c4f730c795eb",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/656660e146a1b567f546272b391cdbd90b6bd5e5ac446dd5bbb6c4f730c795eb",
             "uploadDate": "2026-10-10T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Woodland Trail gallery item 6",
             "description": "Woodland Trail gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/042efc5bf8d7401b9f1abbc2c8d8c890c58605fd167522cb9ba23cfa4b9c8364",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137406/042efc5bf8d7401b9f1abbc2c8d8c890c58605fd167522cb9ba23cfa4b9c8364",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/042efc5bf8d7401b9f1abbc2c8d8c890c58605fd167522cb9ba23cfa4b9c8364",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000137406/042efc5bf8d7401b9f1abbc2c8d8c890c58605fd167522cb9ba23cfa4b9c8364",
             "uploadDate": "2026-10-10T00:00:00.000Z"
           }
         ],
@@ -2722,10 +2789,11 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "0100ee202a36e000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2740,7 +2808,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2754,9 +2822,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000137406&v_loggedin=false&v_currency=MXN&v_price=77.00&v_country=MX",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2969,7 +3037,7 @@
   "query": {
     "slug": "woodland-trail-switch"
   },
-  "buildId": "kqviNioiIY5sDFPjWpo9G",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

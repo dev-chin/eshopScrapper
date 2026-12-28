@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Scary Shawarma: Kiosk para Nintendo Switch - Sitio Oficial de Nintendo para Mexico",
         "description": "Compra Scary Shawarma: Kiosk para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2521,7 +2588,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c"
       },
       "linkedData": [
         {
@@ -2564,7 +2631,7 @@
             "maxValue": null,
             "unitText": "players"
           },
-          "contentRating": "+12 Años",
+          "contentRating": "+15 Años",
           "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c",
           "publisher": {
             "@type": "Organization",
@@ -2576,32 +2643,32 @@
             "@type": "ImageObject",
             "name": "Scary Shawarma: Kiosk gallery item 0",
             "description": "Scary Shawarma: Kiosk gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Scary Shawarma: Kiosk gallery item 1",
             "description": "Scary Shawarma: Kiosk gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/68c4651555e331843fb5d88030531aa07750485d6a8ba03de639787b87b1082d",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/68c4651555e331843fb5d88030531aa07750485d6a8ba03de639787b87b1082d",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/68c4651555e331843fb5d88030531aa07750485d6a8ba03de639787b87b1082d",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/68c4651555e331843fb5d88030531aa07750485d6a8ba03de639787b87b1082d",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Scary Shawarma: Kiosk gallery item 2",
             "description": "Scary Shawarma: Kiosk gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/656f57e8b0991e894ffb44f9a1089dc856c42e2a96ea8191d8eda70ad6c45848",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/656f57e8b0991e894ffb44f9a1089dc856c42e2a96ea8191d8eda70ad6c45848",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/656f57e8b0991e894ffb44f9a1089dc856c42e2a96ea8191d8eda70ad6c45848",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/656f57e8b0991e894ffb44f9a1089dc856c42e2a96ea8191d8eda70ad6c45848",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Scary Shawarma: Kiosk gallery item 3",
             "description": "Scary Shawarma: Kiosk gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/62a2ac09a3cebbb62239edad73053d747b52f166e064313f8423980c2df41e30",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/62a2ac09a3cebbb62239edad73053d747b52f166e064313f8423980c2df41e30",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/62a2ac09a3cebbb62239edad73053d747b52f166e064313f8423980c2df41e30",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000131689/62a2ac09a3cebbb62239edad73053d747b52f166e064313f8423980c2df41e30",
             "uploadDate": "2026-10-07T00:00:00.000Z"
           }
         ],
@@ -2697,10 +2764,10 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "0100280029398000",
           "appStoreUrl": null,
           "availability": [
-            "Nuevos lanzamientos",
             "Disponible ya"
           ],
           "baseSoftware": [],
@@ -2716,7 +2783,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2838,11 +2905,11 @@
           "backgroundColor": "0a0803",
           "contentDescriptors": [
             {
-              "__ref": "ContentDescriptor:{\"id\":\"6DHArzxDIJzzJhAF0qirqC\",\"locale\":\"es_MX\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"6EGFy1AkmokZK5cyPkDWih\",\"locale\":\"es_MX\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"3KBif4c4rptchAa0gqBv6s\",\"locale\":\"es_MX\"}"
+            "__ref": "ContentRating:{\"id\":\"72HXGRIz9PoVNjb77GfbgW\",\"locale\":\"es_MX\"}"
           },
           "headline": "Bienvenidos a Scary Shawarma: Kiosk, el lugar más extraño para conseguir shawarma... ¡sazonado con miedo!",
           "id": "70010000131689",
@@ -2901,22 +2968,22 @@
             "label": "Juegos"
           }
         },
-        "ContentDescriptor:{\"id\":\"6DHArzxDIJzzJhAF0qirqC\",\"locale\":\"es_MX\"}": {
+        "ContentDescriptor:{\"id\":\"6EGFy1AkmokZK5cyPkDWih\",\"locale\":\"es_MX\"}": {
           "__typename": "ContentDescriptor",
-          "id": "6DHArzxDIJzzJhAF0qirqC",
+          "id": "6EGFy1AkmokZK5cyPkDWih",
           "locale": "es_MX",
-          "label": "Violencia de fantasia",
+          "label": "Violencia moderada",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentRating:{\"id\":\"3KBif4c4rptchAa0gqBv6s\",\"locale\":\"es_MX\"}": {
+        "ContentRating:{\"id\":\"72HXGRIz9PoVNjb77GfbgW\",\"locale\":\"es_MX\"}": {
           "__typename": "ContentRating",
-          "id": "3KBif4c4rptchAa0gqBv6s",
+          "id": "72HXGRIz9PoVNjb77GfbgW",
           "locale": "es_MX",
-          "code": "b",
-          "label": "+12 Años",
+          "code": "b15",
+          "label": "+15 Años",
           "requiresAgeGate": false,
           "system": "SMEC",
-          "order": 12,
+          "order": 15,
           "highestRating": null
         },
         "ROOT_QUERY": {
@@ -2933,7 +3000,7 @@
   "query": {
     "slug": "scary-shawarma-kiosk-switch"
   },
-  "buildId": "jHQcHQb0hHeIDSf7L2_BE",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
