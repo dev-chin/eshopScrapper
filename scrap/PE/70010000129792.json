@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Solitaire Dreams - Lofi Cozy Coffee para Nintendo Switch - Sitio Oficial de Nintendo para Peru",
         "description": "Compra Solitaire Dreams - Lofi Cozy Coffee para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2525,7 +2592,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/3a2bda3695f4cf615327d2fefec339ea052450e04e1e4cef0659827abc31c659"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/3a2bda3695f4cf615327d2fefec339ea052450e04e1e4cef0659827abc31c659"
       },
       "linkedData": [
         {
@@ -2540,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/solitaire-dreams-lofi-cozy-coffee-switch/",
             "priceCurrency": "PEN",
-            "price": "9.99",
+            "price": "19.99",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2581,48 +2648,48 @@
             "@type": "ImageObject",
             "name": "Solitaire Dreams - Lofi Cozy Coffee gallery item 0",
             "description": "Solitaire Dreams - Lofi Cozy Coffee gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/3a2bda3695f4cf615327d2fefec339ea052450e04e1e4cef0659827abc31c659",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/3a2bda3695f4cf615327d2fefec339ea052450e04e1e4cef0659827abc31c659",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/3a2bda3695f4cf615327d2fefec339ea052450e04e1e4cef0659827abc31c659",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/3a2bda3695f4cf615327d2fefec339ea052450e04e1e4cef0659827abc31c659",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Solitaire Dreams - Lofi Cozy Coffee gallery item 1",
             "description": "Solitaire Dreams - Lofi Cozy Coffee gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/d2421054c41113cafb703478abdd614b647d68264f8ee889ae96ce1d19bbbe07",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/d2421054c41113cafb703478abdd614b647d68264f8ee889ae96ce1d19bbbe07",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/d2421054c41113cafb703478abdd614b647d68264f8ee889ae96ce1d19bbbe07",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/d2421054c41113cafb703478abdd614b647d68264f8ee889ae96ce1d19bbbe07",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Solitaire Dreams - Lofi Cozy Coffee gallery item 2",
             "description": "Solitaire Dreams - Lofi Cozy Coffee gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/292b0362d61c7ad9e39a05436d4412dbbeee368837d3c9359400350f8c24432f",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/292b0362d61c7ad9e39a05436d4412dbbeee368837d3c9359400350f8c24432f",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/292b0362d61c7ad9e39a05436d4412dbbeee368837d3c9359400350f8c24432f",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/292b0362d61c7ad9e39a05436d4412dbbeee368837d3c9359400350f8c24432f",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Solitaire Dreams - Lofi Cozy Coffee gallery item 3",
             "description": "Solitaire Dreams - Lofi Cozy Coffee gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/3111054a23e34bb6fdf90a3b1d5a6696a399cbc208e8e45335c9115096ba54f8",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/3111054a23e34bb6fdf90a3b1d5a6696a399cbc208e8e45335c9115096ba54f8",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/3111054a23e34bb6fdf90a3b1d5a6696a399cbc208e8e45335c9115096ba54f8",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/3111054a23e34bb6fdf90a3b1d5a6696a399cbc208e8e45335c9115096ba54f8",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Solitaire Dreams - Lofi Cozy Coffee gallery item 4",
             "description": "Solitaire Dreams - Lofi Cozy Coffee gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/bc853909ad6c5676197676d632d2e53ea988b1a5c83a128b66fb70c9da89b4d4",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/bc853909ad6c5676197676d632d2e53ea988b1a5c83a128b66fb70c9da89b4d4",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/bc853909ad6c5676197676d632d2e53ea988b1a5c83a128b66fb70c9da89b4d4",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/bc853909ad6c5676197676d632d2e53ea988b1a5c83a128b66fb70c9da89b4d4",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Solitaire Dreams - Lofi Cozy Coffee gallery item 5",
             "description": "Solitaire Dreams - Lofi Cozy Coffee gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/d64c0a2cc142d3f8770c815ac014d17ae7c4d7b7866f097caba9e8bb63aa6038",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129792/d64c0a2cc142d3f8770c815ac014d17ae7c4d7b7866f097caba9e8bb63aa6038",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/d64c0a2cc142d3f8770c815ac014d17ae7c4d7b7866f097caba9e8bb63aa6038",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000129792/d64c0a2cc142d3f8770c815ac014d17ae7c4d7b7866f097caba9e8bb63aa6038",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           }
         ],
@@ -2690,9 +2757,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 19.99,
-            "finalPrice": 9.99,
+            "finalPrice": 19.99,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2724,11 +2791,11 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "0100b26028e56000",
           "appStoreUrl": null,
           "availability": [
-            "Reserva",
-            "Próximos lanzamientos"
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2743,7 +2810,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2756,11 +2823,11 @@
           "enableRetailCrawler": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "isPreorderable": true,
+            "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000129792&v_loggedin=false&v_currency=PEN&v_price=9.99&v_country=PE",
-            "discountPriceEnd": "2026-10-26T06:59:59Z"
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000129792&v_loggedin=false&v_currency=PEN&v_price=19.99&v_country=PE",
+            "discountPriceEnd": null
           },
           "exclusive": null,
           "facets": {
@@ -2983,7 +3050,7 @@
   "query": {
     "slug": "solitaire-dreams-lofi-cozy-coffee-switch"
   },
-  "buildId": "Fe4Jjdjck2zFQNntuq1z6",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

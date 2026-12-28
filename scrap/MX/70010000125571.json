@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -2611,7 +2611,7 @@
             "@type": "Offer",
             "url": "/es-mx/store/products/such-a-guy-switch/",
             "priceCurrency": "MXN",
-            "price": "349.00",
+            "price": "279.20",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2730,11 +2730,6 @@
         }
       ],
       "initialApolloState": {
-        "Category:games": {
-          "__typename": "Category",
-          "id": "games",
-          "name": "Games"
-        },
         "Category:nintendo_switch": {
           "__typename": "Category",
           "id": "nintendo_switch",
@@ -2744,6 +2739,11 @@
           "__typename": "Category",
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
+        },
+        "Category:games": {
+          "__typename": "Category",
+          "id": "games",
+          "name": "Games"
         },
         "Product:{\"sku\":\"7100125571\"}": {
           "__typename": "Product",
@@ -2769,9 +2769,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 349,
-            "finalPrice": 349,
+            "finalPrice": 279.2,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2817,13 +2817,13 @@
           "baseSoftware": [],
           "categories": [
             {
-              "__ref": "Category:games"
-            },
-            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
+            },
+            {
+              "__ref": "Category:games"
             }
           ],
           "capacity": null,
@@ -2843,8 +2843,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000125571&v_loggedin=false&v_currency=MXN&v_price=349.00&v_country=MX",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000125571&v_loggedin=false&v_currency=MXN&v_price=279.20&v_country=MX",
+            "discountPriceEnd": "2027-01-09T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3097,7 +3097,7 @@
   "query": {
     "slug": "such-a-guy-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
