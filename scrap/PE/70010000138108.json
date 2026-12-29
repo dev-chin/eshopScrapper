@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Mother Simulator para Nintendo Switch - Sitio Oficial de Nintendo para Peru",
         "description": "Compra Mother Simulator para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2521,7 +2588,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/07ae210ea5b95b2b3cf4e5190f7a63caf683b65583f9733dfb909bb8c6b17aec"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/07ae210ea5b95b2b3cf4e5190f7a63caf683b65583f9733dfb909bb8c6b17aec"
       },
       "linkedData": [
         {
@@ -2536,7 +2603,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/mother-simulator-switch/",
             "priceCurrency": "PEN",
-            "price": "22.99",
+            "price": "11.49",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2577,64 +2644,64 @@
             "@type": "ImageObject",
             "name": "Mother Simulator gallery item 0",
             "description": "Mother Simulator gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/07ae210ea5b95b2b3cf4e5190f7a63caf683b65583f9733dfb909bb8c6b17aec",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/07ae210ea5b95b2b3cf4e5190f7a63caf683b65583f9733dfb909bb8c6b17aec",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/07ae210ea5b95b2b3cf4e5190f7a63caf683b65583f9733dfb909bb8c6b17aec",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/07ae210ea5b95b2b3cf4e5190f7a63caf683b65583f9733dfb909bb8c6b17aec",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "VideoObject",
             "name": "Mother Simulator gallery item 1",
             "description": "Mother Simulator gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0//store/software/switch/70010000138108/Video/25355cceebc0fb9f9161476a85d0fbc0b47a250fb8bdf35f856b8aebe902da15",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0//store/software/switch/70010000138108/Video/25355cceebc0fb9f9161476a85d0fbc0b47a250fb8bdf35f856b8aebe902da15",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000138108/Video/25355cceebc0fb9f9161476a85d0fbc0b47a250fb8bdf35f856b8aebe902da15",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000138108/Video/25355cceebc0fb9f9161476a85d0fbc0b47a250fb8bdf35f856b8aebe902da15",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Mother Simulator gallery item 2",
             "description": "Mother Simulator gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/43e8488df73516338e85be6b69fabdbcdcef90bbfccfa6c567491507ea9e85fe",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/43e8488df73516338e85be6b69fabdbcdcef90bbfccfa6c567491507ea9e85fe",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/43e8488df73516338e85be6b69fabdbcdcef90bbfccfa6c567491507ea9e85fe",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/43e8488df73516338e85be6b69fabdbcdcef90bbfccfa6c567491507ea9e85fe",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Mother Simulator gallery item 3",
             "description": "Mother Simulator gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/1b30e154fbc611a00a68cfffca9a7bca6dfe7b886cdd747a582d13f0b6e7c186",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/1b30e154fbc611a00a68cfffca9a7bca6dfe7b886cdd747a582d13f0b6e7c186",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/1b30e154fbc611a00a68cfffca9a7bca6dfe7b886cdd747a582d13f0b6e7c186",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/1b30e154fbc611a00a68cfffca9a7bca6dfe7b886cdd747a582d13f0b6e7c186",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Mother Simulator gallery item 4",
             "description": "Mother Simulator gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/7d88280e403bd01e4627defec84c38c6e5dd7463fa904331e172f6f907dc1edb",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/7d88280e403bd01e4627defec84c38c6e5dd7463fa904331e172f6f907dc1edb",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/7d88280e403bd01e4627defec84c38c6e5dd7463fa904331e172f6f907dc1edb",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/7d88280e403bd01e4627defec84c38c6e5dd7463fa904331e172f6f907dc1edb",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Mother Simulator gallery item 5",
             "description": "Mother Simulator gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/1b6667f60edf85ed69b56ccf7df7111d499dd505616e8c37731173ba7684a085",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/1b6667f60edf85ed69b56ccf7df7111d499dd505616e8c37731173ba7684a085",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/1b6667f60edf85ed69b56ccf7df7111d499dd505616e8c37731173ba7684a085",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/1b6667f60edf85ed69b56ccf7df7111d499dd505616e8c37731173ba7684a085",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Mother Simulator gallery item 6",
             "description": "Mother Simulator gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/c1cb29556e1729bef18016a904309db63141ac50e3198de81be8b34dfac96487",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/c1cb29556e1729bef18016a904309db63141ac50e3198de81be8b34dfac96487",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/c1cb29556e1729bef18016a904309db63141ac50e3198de81be8b34dfac96487",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/c1cb29556e1729bef18016a904309db63141ac50e3198de81be8b34dfac96487",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Mother Simulator gallery item 7",
             "description": "Mother Simulator gallery item 7",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/2db9d664ca73f176470fc08145265b3821b7c2c5b645de1b59157e81ae0d3f35",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138108/2db9d664ca73f176470fc08145265b3821b7c2c5b645de1b59157e81ae0d3f35",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/2db9d664ca73f176470fc08145265b3821b7c2c5b645de1b59157e81ae0d3f35",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000138108/2db9d664ca73f176470fc08145265b3821b7c2c5b645de1b59157e81ae0d3f35",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           }
         ],
@@ -2702,9 +2769,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 22.99,
-            "finalPrice": 22.99,
+            "finalPrice": 11.49,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2730,10 +2797,10 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "0100b0e02a564000",
           "appStoreUrl": null,
           "availability": [
-            "Nuevos lanzamientos",
             "Disponible ya"
           ],
           "baseSoftware": [],
@@ -2749,7 +2816,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2765,8 +2832,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000138108&v_loggedin=false&v_currency=PEN&v_price=22.99&v_country=PE",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000138108&v_loggedin=false&v_currency=PEN&v_price=11.49&v_country=PE",
+            "discountPriceEnd": "2027-01-12T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3003,7 +3070,7 @@
   "query": {
     "slug": "mother-simulator-switch"
   },
-  "buildId": "I8caFxgoFBdcXYJLrfA7_",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

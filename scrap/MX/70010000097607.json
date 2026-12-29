@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-mx/store/products/cipheur-switch/",
             "priceCurrency": "MXN",
-            "price": "77.92",
+            "price": "155.85",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -3128,9 +3128,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 155.85,
-            "finalPrice": 77.92,
+            "finalPrice": 155.85,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3197,8 +3197,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=MXN&v_price=77.92&v_country=MX",
-            "discountPriceEnd": "2026-12-21T07:59:59Z"
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000097607&v_loggedin=false&v_currency=MXN&v_price=155.85&v_country=MX",
+            "discountPriceEnd": null
           },
           "exclusive": null,
           "facets": {
@@ -3334,6 +3334,23 @@
                 }
               ],
               "product": {
+                "__ref": "Product:{\"sku\":\"7700032306\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
                 "__ref": "Product:{\"sku\":\"7700028830\"}"
               }
             },
@@ -3352,23 +3369,6 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700038646\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
-                "__ref": "Product:{\"sku\":\"7700032306\"}"
               }
             },
             {
@@ -3538,6 +3538,44 @@
             "label": "Juegos"
           }
         },
+        "Product:{\"sku\":\"7700032306\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000032306",
+          "name": "Cipheur - Season 3",
+          "urlKey": "cipheur-season-3-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_MX",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "MXN",
+            "discounted": false,
+            "regularPrice": 183.07,
+            "finalPrice": 183.07,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000032306/cc6f3108e5b16bc19ca0eefb09f3b1fd237a8ddef6bd1bce2891aca5ab8671b4"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700032306",
+          "url({\"relative\":true})": "/es-mx/store/products/cipheur-season-3-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
         "Product:{\"sku\":\"7700028830\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3556,9 +3594,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 164.98,
-            "finalPrice": 164.98,
+            "finalPrice": 82.49,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3594,9 +3632,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "MXN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 234.78,
-            "finalPrice": 117.39,
+            "finalPrice": 234.78,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3607,44 +3645,6 @@
           "soldOutPermanent": null,
           "sku": "7700038646",
           "url({\"relative\":true})": "/es-mx/store/products/cipheur-season-7-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
-        "Product:{\"sku\":\"7700032306\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000032306",
-          "name": "Cipheur - Season 3",
-          "urlKey": "cipheur-season-3-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_MX",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "MXN",
-            "discounted": false,
-            "regularPrice": 183.07,
-            "finalPrice": 183.07,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000032306/cc6f3108e5b16bc19ca0eefb09f3b1fd237a8ddef6bd1bce2891aca5ab8671b4"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700032306",
-          "url({\"relative\":true})": "/es-mx/store/products/cipheur-season-3-switch/",
           "tags": {
             "__typename": "Tags",
             "features": [],
