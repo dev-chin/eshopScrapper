@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Cozy Meowmory para Nintendo Switch - Sitio Oficial de Nintendo para Chile",
         "description": "Compra Cozy Meowmory para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2529,7 +2596,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/ce95a6fb75e2453f1da91f6f5998fcac495bff2ec05df2c003e4497935153fc3"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/ce95a6fb75e2453f1da91f6f5998fcac495bff2ec05df2c003e4497935153fc3"
       },
       "linkedData": [
         {
@@ -2585,56 +2652,64 @@
             "@type": "ImageObject",
             "name": "Cozy Meowmory gallery item 0",
             "description": "Cozy Meowmory gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/ce95a6fb75e2453f1da91f6f5998fcac495bff2ec05df2c003e4497935153fc3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/ce95a6fb75e2453f1da91f6f5998fcac495bff2ec05df2c003e4497935153fc3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/ce95a6fb75e2453f1da91f6f5998fcac495bff2ec05df2c003e4497935153fc3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/ce95a6fb75e2453f1da91f6f5998fcac495bff2ec05df2c003e4497935153fc3",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
-            "@type": "ImageObject",
+            "@type": "VideoObject",
             "name": "Cozy Meowmory gallery item 1",
             "description": "Cozy Meowmory gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/c70f1f61fd137d095b7f5e6a449a929d2cd121de8052229e4248c80478c253aa",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/c70f1f61fd137d095b7f5e6a449a929d2cd121de8052229e4248c80478c253aa",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000135036/Video/5044e057ba5da4e3fe90efb0ff270a74d9d536b3f5b19e452f6841e11d1b99c2",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000135036/Video/5044e057ba5da4e3fe90efb0ff270a74d9d536b3f5b19e452f6841e11d1b99c2",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Cozy Meowmory gallery item 2",
             "description": "Cozy Meowmory gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/0c2bed51fe88a9e726d293d2fd96acb9880845802263ad30915300bf7416da00",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/0c2bed51fe88a9e726d293d2fd96acb9880845802263ad30915300bf7416da00",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/c70f1f61fd137d095b7f5e6a449a929d2cd121de8052229e4248c80478c253aa",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/c70f1f61fd137d095b7f5e6a449a929d2cd121de8052229e4248c80478c253aa",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Cozy Meowmory gallery item 3",
             "description": "Cozy Meowmory gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/a9d89f12c393096123a0b79959e78f8c2b844ffc3575fd24cb6ee8139ab7b558",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/a9d89f12c393096123a0b79959e78f8c2b844ffc3575fd24cb6ee8139ab7b558",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/0c2bed51fe88a9e726d293d2fd96acb9880845802263ad30915300bf7416da00",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/0c2bed51fe88a9e726d293d2fd96acb9880845802263ad30915300bf7416da00",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Cozy Meowmory gallery item 4",
             "description": "Cozy Meowmory gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/9fe57f98d27684e078f722a7a231fabfffa75a4f69ba1952dde739b1b383ba9c",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/9fe57f98d27684e078f722a7a231fabfffa75a4f69ba1952dde739b1b383ba9c",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/a9d89f12c393096123a0b79959e78f8c2b844ffc3575fd24cb6ee8139ab7b558",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/a9d89f12c393096123a0b79959e78f8c2b844ffc3575fd24cb6ee8139ab7b558",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Cozy Meowmory gallery item 5",
             "description": "Cozy Meowmory gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/826d29a7f92131cffe9ce8cd73819f88a1f28856a0163de5fb6e9701fed5e985",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/826d29a7f92131cffe9ce8cd73819f88a1f28856a0163de5fb6e9701fed5e985",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/9fe57f98d27684e078f722a7a231fabfffa75a4f69ba1952dde739b1b383ba9c",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/9fe57f98d27684e078f722a7a231fabfffa75a4f69ba1952dde739b1b383ba9c",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Cozy Meowmory gallery item 6",
             "description": "Cozy Meowmory gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/80e6d9a3d91eb66fb76d04f5d0a7a5b1f897c3901759a3a4ccef16779f210e20",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135036/80e6d9a3d91eb66fb76d04f5d0a7a5b1f897c3901759a3a4ccef16779f210e20",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/826d29a7f92131cffe9ce8cd73819f88a1f28856a0163de5fb6e9701fed5e985",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/826d29a7f92131cffe9ce8cd73819f88a1f28856a0163de5fb6e9701fed5e985",
+            "uploadDate": "2026-10-09T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Cozy Meowmory gallery item 7",
+            "description": "Cozy Meowmory gallery item 7",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/80e6d9a3d91eb66fb76d04f5d0a7a5b1f897c3901759a3a4ccef16779f210e20",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000135036/80e6d9a3d91eb66fb76d04f5d0a7a5b1f897c3901759a3a4ccef16779f210e20",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           }
         ],
@@ -2677,6 +2752,165 @@
           "__typename": "Category",
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
+        },
+        "Product:{\"sku\":\"7500081979\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "demoNsuid": null,
+          "dlcType": {
+            "__typename": "DlcType",
+            "label": "Individual",
+            "code": "INDIVIDUAL"
+          },
+          "exclusive": null,
+          "facets": {
+            "__typename": "Facets",
+            "corePlatforms": [
+              "Nintendo Switch"
+            ]
+          },
+          "id": "70050000081979",
+          "isSalableQty": true,
+          "locale": "es_CL",
+          "name": "Cozy Meowmory: Sleepy DLC",
+          "nsuid": "70050000081979",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": true,
+            "regularPrice": 1600,
+            "finalPrice": 1280,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70050000081979/b933c68754ea10ab657248698ce04288b73b9c1a3c4a7febf9671be00da550f9",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "releaseDate": "2026-10-09T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "showWidely": true,
+          "sku": "7500081979",
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "cozy-meowmory-sleepy-dlc-70050000081979-switch"
+        },
+        "Product:{\"sku\":\"7500081980\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "demoNsuid": null,
+          "dlcType": {
+            "__typename": "DlcType",
+            "label": "Individual",
+            "code": "INDIVIDUAL"
+          },
+          "exclusive": null,
+          "facets": {
+            "__typename": "Facets",
+            "corePlatforms": [
+              "Nintendo Switch"
+            ]
+          },
+          "id": "70050000081980",
+          "isSalableQty": true,
+          "locale": "es_CL",
+          "name": "Cozy Meowmory: Relaxing DLC",
+          "nsuid": "70050000081980",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": true,
+            "regularPrice": 1600,
+            "finalPrice": 1280,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70050000081980/a02832b258b5058fe4aafd3d13acc02a3beb92dd883a20a288cde7c127cfe86a",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "releaseDate": "2026-10-09T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "showWidely": true,
+          "sku": "7500081980",
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "cozy-meowmory-relaxing-dlc-70050000081980-switch"
+        },
+        "Product:{\"sku\":\"7500081978\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "demoNsuid": null,
+          "dlcType": {
+            "__typename": "DlcType",
+            "label": "Individual",
+            "code": "INDIVIDUAL"
+          },
+          "exclusive": null,
+          "facets": {
+            "__typename": "Facets",
+            "corePlatforms": [
+              "Nintendo Switch"
+            ]
+          },
+          "id": "70050000081978",
+          "isSalableQty": true,
+          "locale": "es_CL",
+          "name": "Cozy Meowmory: Groovy DLC",
+          "nsuid": "70050000081978",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": true,
+            "regularPrice": 1600,
+            "finalPrice": 1280,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70050000081978/b1dffb382d7dee48b39787e7d49bf8a23545961ffbb7a2d4889380c6a1c04c50",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "releaseDate": "2026-10-09T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "showWidely": true,
+          "sku": "7500081978",
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "cozy-meowmory-groovy-dlc-70050000081978-switch"
         },
         "Product:{\"sku\":\"7100135036\"}": {
           "__typename": "Product",
@@ -2741,10 +2975,11 @@
               }
             ]
           },
+          "accessibilityTags": null,
           "applicationId": "010031f029ccc000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2759,7 +2994,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2773,9 +3008,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000135036&v_loggedin=false&v_currency=CLP&v_price=4000.00&v_country=CL",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2820,7 +3055,17 @@
           "publisherNotifications({\"html\":true})": null,
           "relatedArticles": [],
           "qtyAllowedPerCustomer": null,
-          "downloadableContents": [],
+          "downloadableContents": [
+            {
+              "__ref": "Product:{\"sku\":\"7500081979\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7500081980\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7500081978\"}"
+            }
+          ],
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
@@ -2940,6 +3185,12 @@
             }
           ],
           "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000135036/Video/5044e057ba5da4e3fe90efb0ff270a74d9d536b3f5b19e452f6841e11d1b99c2",
+              "resourceType": "video",
+              "type": "upload"
+            },
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch/70010000135036/c70f1f61fd137d095b7f5e6a449a929d2cd121de8052229e4248c80478c253aa",
@@ -3073,7 +3324,7 @@
   "query": {
     "slug": "cozy-meowmory-switch"
   },
-  "buildId": "Fe4Jjdjck2zFQNntuq1z6",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

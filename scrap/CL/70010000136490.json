@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Neatly Organized para Nintendo Switch - Sitio Oficial de Nintendo para Chile",
         "description": "Compra Neatly Organized para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2525,7 +2592,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/befde1d51829c8d3c46ee31a57541af40704c2ff404ca4503d50477f1e3e03e3"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/befde1d51829c8d3c46ee31a57541af40704c2ff404ca4503d50477f1e3e03e3"
       },
       "linkedData": [
         {
@@ -2581,56 +2648,64 @@
             "@type": "ImageObject",
             "name": "Neatly Organized gallery item 0",
             "description": "Neatly Organized gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/befde1d51829c8d3c46ee31a57541af40704c2ff404ca4503d50477f1e3e03e3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/befde1d51829c8d3c46ee31a57541af40704c2ff404ca4503d50477f1e3e03e3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/befde1d51829c8d3c46ee31a57541af40704c2ff404ca4503d50477f1e3e03e3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/befde1d51829c8d3c46ee31a57541af40704c2ff404ca4503d50477f1e3e03e3",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
-            "@type": "ImageObject",
+            "@type": "VideoObject",
             "name": "Neatly Organized gallery item 1",
             "description": "Neatly Organized gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/1636b29760f4e69dc751ef5d26cbda2b88f6ebd14d0df8357902de06ab115380",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/1636b29760f4e69dc751ef5d26cbda2b88f6ebd14d0df8357902de06ab115380",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000136490/Video/2875c3ac939266a8538bd435cd26baa18ea08c2482a2461aa6cf501120214bc7",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000136490/Video/2875c3ac939266a8538bd435cd26baa18ea08c2482a2461aa6cf501120214bc7",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Neatly Organized gallery item 2",
             "description": "Neatly Organized gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/39b562275fe717a517595756a188a16c0ee0c704370a13b7a672f13931020129",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/39b562275fe717a517595756a188a16c0ee0c704370a13b7a672f13931020129",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/1636b29760f4e69dc751ef5d26cbda2b88f6ebd14d0df8357902de06ab115380",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/1636b29760f4e69dc751ef5d26cbda2b88f6ebd14d0df8357902de06ab115380",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Neatly Organized gallery item 3",
             "description": "Neatly Organized gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/b86d423972e0cfd37d0b1dc3214f3b94098288548db85df882d65d5b874386e3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/b86d423972e0cfd37d0b1dc3214f3b94098288548db85df882d65d5b874386e3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/39b562275fe717a517595756a188a16c0ee0c704370a13b7a672f13931020129",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/39b562275fe717a517595756a188a16c0ee0c704370a13b7a672f13931020129",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Neatly Organized gallery item 4",
             "description": "Neatly Organized gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/954c59eaae36f5c660a8a2296b5e841ae8cdbe9b5639723e394a487b423e84af",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/954c59eaae36f5c660a8a2296b5e841ae8cdbe9b5639723e394a487b423e84af",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/b86d423972e0cfd37d0b1dc3214f3b94098288548db85df882d65d5b874386e3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/b86d423972e0cfd37d0b1dc3214f3b94098288548db85df882d65d5b874386e3",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Neatly Organized gallery item 5",
             "description": "Neatly Organized gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/f49d78be5f9728ba2e97abaa727aac199a2f0ade5a92298464155e94419afa62",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/f49d78be5f9728ba2e97abaa727aac199a2f0ade5a92298464155e94419afa62",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/954c59eaae36f5c660a8a2296b5e841ae8cdbe9b5639723e394a487b423e84af",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/954c59eaae36f5c660a8a2296b5e841ae8cdbe9b5639723e394a487b423e84af",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Neatly Organized gallery item 6",
             "description": "Neatly Organized gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/7b663653d35abc8923db8a7ec8ac6cbfc3ce203801b512869085511756ba7526",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136490/7b663653d35abc8923db8a7ec8ac6cbfc3ce203801b512869085511756ba7526",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/f49d78be5f9728ba2e97abaa727aac199a2f0ade5a92298464155e94419afa62",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/f49d78be5f9728ba2e97abaa727aac199a2f0ade5a92298464155e94419afa62",
+            "uploadDate": "2026-10-08T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Neatly Organized gallery item 7",
+            "description": "Neatly Organized gallery item 7",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/7b663653d35abc8923db8a7ec8ac6cbfc3ce203801b512869085511756ba7526",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000136490/7b663653d35abc8923db8a7ec8ac6cbfc3ce203801b512869085511756ba7526",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           }
         ],
@@ -2731,10 +2806,11 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "010007702a05c000",
           "appStoreUrl": null,
           "availability": [
-            "Próximos lanzamientos"
+            "Disponible ya"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2749,7 +2825,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2763,9 +2839,9 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000136490&v_loggedin=false&v_currency=CLP&v_price=7541.00&v_country=CL",
             "discountPriceEnd": null
           },
           "exclusive": null,
@@ -2911,6 +2987,12 @@
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000136490/Video/2875c3ac939266a8538bd435cd26baa18ea08c2482a2461aa6cf501120214bc7",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch/70010000136490/1636b29760f4e69dc751ef5d26cbda2b88f6ebd14d0df8357902de06ab115380",
               "resourceType": "image",
               "type": "upload"
@@ -2991,7 +3073,7 @@
   "query": {
     "slug": "neatly-organized-switch"
   },
-  "buildId": "Fe4Jjdjck2zFQNntuq1z6",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

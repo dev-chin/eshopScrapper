@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Arcade Archives BALLOON BOMBER para Nintendo Switch - Sitio Oficial de Nintendo para Colombia",
         "description": "Compra Arcade Archives BALLOON BOMBER para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2541,7 +2608,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/2a66f6217add600d51267f8190368ee4ff4460c6066622739720858289cd2725"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/2a66f6217add600d51267f8190368ee4ff4460c6066622739720858289cd2725"
       },
       "linkedData": [
         {
@@ -2597,56 +2664,56 @@
             "@type": "ImageObject",
             "name": "Arcade Archives BALLOON BOMBER gallery item 0",
             "description": "Arcade Archives BALLOON BOMBER gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/2a66f6217add600d51267f8190368ee4ff4460c6066622739720858289cd2725",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/2a66f6217add600d51267f8190368ee4ff4460c6066622739720858289cd2725",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/2a66f6217add600d51267f8190368ee4ff4460c6066622739720858289cd2725",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/2a66f6217add600d51267f8190368ee4ff4460c6066622739720858289cd2725",
             "uploadDate": "2026-10-01T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Arcade Archives BALLOON BOMBER gallery item 1",
             "description": "Arcade Archives BALLOON BOMBER gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/9f71953e60140f6cb3258ddf12e98f1eb02a1e53b2aad722b4ccf369fc5e8c73",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/9f71953e60140f6cb3258ddf12e98f1eb02a1e53b2aad722b4ccf369fc5e8c73",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/9f71953e60140f6cb3258ddf12e98f1eb02a1e53b2aad722b4ccf369fc5e8c73",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/9f71953e60140f6cb3258ddf12e98f1eb02a1e53b2aad722b4ccf369fc5e8c73",
             "uploadDate": "2026-10-01T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Arcade Archives BALLOON BOMBER gallery item 2",
             "description": "Arcade Archives BALLOON BOMBER gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/a8aacb5f9e7a75baff3b097f18507d3d8701551b990a5f7ba4ad618526e2f039",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/a8aacb5f9e7a75baff3b097f18507d3d8701551b990a5f7ba4ad618526e2f039",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/a8aacb5f9e7a75baff3b097f18507d3d8701551b990a5f7ba4ad618526e2f039",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/a8aacb5f9e7a75baff3b097f18507d3d8701551b990a5f7ba4ad618526e2f039",
             "uploadDate": "2026-10-01T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Arcade Archives BALLOON BOMBER gallery item 3",
             "description": "Arcade Archives BALLOON BOMBER gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/2124d294bddc34163fba6a2af24c9e99288ccdba973f14dc418e6ca7b72d5c7d",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/2124d294bddc34163fba6a2af24c9e99288ccdba973f14dc418e6ca7b72d5c7d",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/2124d294bddc34163fba6a2af24c9e99288ccdba973f14dc418e6ca7b72d5c7d",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/2124d294bddc34163fba6a2af24c9e99288ccdba973f14dc418e6ca7b72d5c7d",
             "uploadDate": "2026-10-01T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Arcade Archives BALLOON BOMBER gallery item 4",
             "description": "Arcade Archives BALLOON BOMBER gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/bf03c19cc3d59bca60a460be87e53076ff246fb2cb24a462fd757767ff7a49ec",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/bf03c19cc3d59bca60a460be87e53076ff246fb2cb24a462fd757767ff7a49ec",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/bf03c19cc3d59bca60a460be87e53076ff246fb2cb24a462fd757767ff7a49ec",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/bf03c19cc3d59bca60a460be87e53076ff246fb2cb24a462fd757767ff7a49ec",
             "uploadDate": "2026-10-01T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Arcade Archives BALLOON BOMBER gallery item 5",
             "description": "Arcade Archives BALLOON BOMBER gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/9ea1c407c30a41cff2c9b09cd87292ac57d56545441478cd8e980a3058e8c23a",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/9ea1c407c30a41cff2c9b09cd87292ac57d56545441478cd8e980a3058e8c23a",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/9ea1c407c30a41cff2c9b09cd87292ac57d56545441478cd8e980a3058e8c23a",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/9ea1c407c30a41cff2c9b09cd87292ac57d56545441478cd8e980a3058e8c23a",
             "uploadDate": "2026-10-01T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Arcade Archives BALLOON BOMBER gallery item 6",
             "description": "Arcade Archives BALLOON BOMBER gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/8641203f1901a189955614b047e113caef269d9a066fdf1e44a42f8363dae92f",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133216/8641203f1901a189955614b047e113caef269d9a066fdf1e44a42f8363dae92f",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/8641203f1901a189955614b047e113caef269d9a066fdf1e44a42f8363dae92f",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133216/8641203f1901a189955614b047e113caef269d9a066fdf1e44a42f8363dae92f",
             "uploadDate": "2026-10-01T00:00:00.000Z"
           }
         ],
@@ -2769,10 +2836,10 @@
               }
             ]
           },
+          "accessibilityTags": null,
           "applicationId": "010020b0297ec000",
           "appStoreUrl": null,
           "availability": [
-            "Nuevos lanzamientos",
             "Disponible ya"
           ],
           "baseSoftware": [],
@@ -2788,7 +2855,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -3042,7 +3109,7 @@
   "query": {
     "slug": "arcade-archives-balloon-bomber-switch"
   },
-  "buildId": "Fe4Jjdjck2zFQNntuq1z6",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

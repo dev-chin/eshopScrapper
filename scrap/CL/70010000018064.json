@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "The Church in the Darkness  para Nintendo Switch - Sitio Oficial de Nintendo para Chile",
         "description": "Compra The Church in the Darkness  para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2541,7 +2608,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/288e7faad66c5d52eaddaa9937b6c9d03fa794c6ae22c8375d750e9f070f55b1"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/288e7faad66c5d52eaddaa9937b6c9d03fa794c6ae22c8375d750e9f070f55b1"
       },
       "linkedData": [
         {
@@ -2556,7 +2623,7 @@
             "@type": "Offer",
             "url": "/es-cl/store/products/the-church-in-the-darkness-switch/",
             "priceCurrency": "CLP",
-            "price": "11999.00",
+            "price": "1990.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2597,56 +2664,56 @@
             "@type": "ImageObject",
             "name": "The Church in the Darkness  gallery item 0",
             "description": "The Church in the Darkness  gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/288e7faad66c5d52eaddaa9937b6c9d03fa794c6ae22c8375d750e9f070f55b1",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/288e7faad66c5d52eaddaa9937b6c9d03fa794c6ae22c8375d750e9f070f55b1",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/288e7faad66c5d52eaddaa9937b6c9d03fa794c6ae22c8375d750e9f070f55b1",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/288e7faad66c5d52eaddaa9937b6c9d03fa794c6ae22c8375d750e9f070f55b1",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "The Church in the Darkness  gallery item 1",
             "description": "The Church in the Darkness  gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/ea56a77756768e5874dc7ac6e23a0b7df595b41db5a2be5cfe21e8fb3868391e",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/ea56a77756768e5874dc7ac6e23a0b7df595b41db5a2be5cfe21e8fb3868391e",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/ea56a77756768e5874dc7ac6e23a0b7df595b41db5a2be5cfe21e8fb3868391e",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/ea56a77756768e5874dc7ac6e23a0b7df595b41db5a2be5cfe21e8fb3868391e",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "The Church in the Darkness  gallery item 2",
             "description": "The Church in the Darkness  gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/7c19fde07d74b63c34650b7c33d830ce805472cdb37d9d849d23c374548b05ca",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/7c19fde07d74b63c34650b7c33d830ce805472cdb37d9d849d23c374548b05ca",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/7c19fde07d74b63c34650b7c33d830ce805472cdb37d9d849d23c374548b05ca",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/7c19fde07d74b63c34650b7c33d830ce805472cdb37d9d849d23c374548b05ca",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "The Church in the Darkness  gallery item 3",
             "description": "The Church in the Darkness  gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/442a3d0c19b6c8963fcdadcf1cc27117c5e9a0845678ccbaba3d74f40b27e63d",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/442a3d0c19b6c8963fcdadcf1cc27117c5e9a0845678ccbaba3d74f40b27e63d",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/442a3d0c19b6c8963fcdadcf1cc27117c5e9a0845678ccbaba3d74f40b27e63d",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/442a3d0c19b6c8963fcdadcf1cc27117c5e9a0845678ccbaba3d74f40b27e63d",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "The Church in the Darkness  gallery item 4",
             "description": "The Church in the Darkness  gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/66f7237f3040b2425a12e0f54c7af897a13d85fdd5e496dff929a318ae1a4653",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/66f7237f3040b2425a12e0f54c7af897a13d85fdd5e496dff929a318ae1a4653",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/66f7237f3040b2425a12e0f54c7af897a13d85fdd5e496dff929a318ae1a4653",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/66f7237f3040b2425a12e0f54c7af897a13d85fdd5e496dff929a318ae1a4653",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "The Church in the Darkness  gallery item 5",
             "description": "The Church in the Darkness  gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/5d75bc5959ff3a07a9824589ea4ec69674b1d8277cbb15ba9eb35bda8da93ae3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/5d75bc5959ff3a07a9824589ea4ec69674b1d8277cbb15ba9eb35bda8da93ae3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/5d75bc5959ff3a07a9824589ea4ec69674b1d8277cbb15ba9eb35bda8da93ae3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/5d75bc5959ff3a07a9824589ea4ec69674b1d8277cbb15ba9eb35bda8da93ae3",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "The Church in the Darkness  gallery item 6",
             "description": "The Church in the Darkness  gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/87953de084276df79a0aee34bad4513f803b5fbba9b044e7aaf7e7782f22acb3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000018064/87953de084276df79a0aee34bad4513f803b5fbba9b044e7aaf7e7782f22acb3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/87953de084276df79a0aee34bad4513f803b5fbba9b044e7aaf7e7782f22acb3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000018064/87953de084276df79a0aee34bad4513f803b5fbba9b044e7aaf7e7782f22acb3",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           }
         ],
@@ -2766,7 +2833,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-03T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -2789,12 +2856,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 20046,
-            "finalPrice": 20046,
+            "finalPrice": 1990,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 90.07,
+            "amountOff": 18056
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -2804,7 +2871,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b96c4de860664a468ccb315b7bd90e28_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/b96c4de860664a468ccb315b7bd90e28_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2023-05-26T00:00:00.000Z",
@@ -2813,6 +2882,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100060603",
           "softwarePublisher": "REDDEER.GAMES",
           "softwareDeveloper": null,
@@ -2969,7 +3039,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cc6f194194f047ffb9baee72ced15d1f_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/cc6f194194f047ffb9baee72ced15d1f_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2025-08-14T00:00:00.000Z",
@@ -2978,6 +3050,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100005322",
           "softwarePublisher": "PLAION",
           "softwareDeveloper": "Parabole",
@@ -3075,7 +3148,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-05T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3098,12 +3171,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 7193,
-            "finalPrice": 7193,
+            "finalPrice": 1990,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 72.33,
+            "amountOff": 5203
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -3113,7 +3186,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/af4b2e13a1ae4b9daf418b68af65818a_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/af4b2e13a1ae4b9daf418b68af65818a_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-09-30T00:00:00.000Z",
@@ -3122,6 +3197,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100017653",
           "softwarePublisher": "Drageus Games",
           "softwareDeveloper": null,
@@ -3226,7 +3302,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-13T06:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3249,12 +3325,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 3596,
-            "finalPrice": 1990,
+            "finalPrice": 3596,
             "pricePerUnit": null,
-            "percentOff": 44.66,
-            "amountOff": 1606
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -3264,7 +3340,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4d0ccc5b73814122938163b33bb4a05f_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4d0ccc5b73814122938163b33bb4a05f_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-07-29T00:00:00.000Z",
@@ -3273,6 +3351,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100025757",
           "softwarePublisher": "Drageus Games",
           "softwareDeveloper": null,
@@ -3388,7 +3467,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-11T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3411,12 +3490,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 16000,
-            "finalPrice": 16000,
+            "finalPrice": 1990,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 87.56,
+            "amountOff": 14010
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -3426,7 +3505,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a8b847898e81485e81dd1eeb62091fbc_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/a8b847898e81485e81dd1eeb62091fbc_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-08-29T00:00:00.000Z",
@@ -3435,6 +3516,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100046815",
           "softwarePublisher": "Assemble Entertainment",
           "softwareDeveloper": null,
@@ -3513,6 +3595,167 @@
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch/70010000046815/9c72abc6ac99944f2ca7346299c30e9a9cecb4e5f2904e5007e72c2575cf11ab",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "Product:{\"sku\":\"7100036838\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2yLZuBB4hcU7TFOhEj94R2\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1lbCvz4PMXBDkFLGOcI5v8\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"WryG3A1fNX7p9xKPnSi81\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"3Gud6CWa1ofpx3C7HlLLSp\",\"locale\":\"es_CL\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"7MYka5X3z3ACtgouHykKPf\",\"locale\":\"es_CL\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": null,
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "es_CL",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "Los pilares de la Tierra de Ken Follett",
+          "nsuid": "70010000036838",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": false,
+            "regularPrice": 11000,
+            "finalPrice": 11000,
+            "pricePerUnit": null,
+            "percentOff": 0,
+            "amountOff": 0
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000036838/abb99fe04544848f8404f3cfd665885554141c6a1ec3edfadc37c59559b22e0d",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/69f93e7300ab4cc39e418978c4b55449_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2023-03-01T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100036838",
+          "softwarePublisher": "Daedalic Entertainment",
+          "softwareDeveloper": "Daedalic Entertainment",
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "MYSTERY",
+                "label": "Acertijos y deducción"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personajes con voz"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ADVENTURE",
+                "label": "Aventura"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "ken-folletts-the-pillars-of-the-earth-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000036838/Video/646e0e305b6dd9a0297939d179e0b72e0d3cec6de5f22480cbaca6133b980814",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000036838/Video/270c5b48c814234acd706a0e6c06295f63d53a87ebe16bcebf5c26fdbdfdcc67",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000036838/0dcebc51ef9aa7ad84e4f43c5ff6cb119a1ca7143dafb574a16188294f46e9b8",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000036838/7452a4120b482c715fa33e2e57c774df1a2f324304512d281f0e8062c6d5eb50",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000036838/dd5c39a377de2b1c0666b47eb2ee7c8cdbfdbb534c37805e141fc80bf697a03d",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000036838/17f3eafbc828eef1461e8c6a5faae6aaa42a018dc0db83ae63f4612aa135c2c6",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000036838/bde0b914a51d2722eb11e5421122e119f5bb0795ebe47a9a792ec9422e89b911",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000036838/92e0585550b6ca0b1c10278c9e17750c9e46d83730ef83f6c405a1da88f2c53f",
               "resourceType": "image",
               "type": "upload"
             }
@@ -3607,7 +3850,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/12063043dc9a47b98454f4ea2cd998f4_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/12063043dc9a47b98454f4ea2cd998f4_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-02-04T00:00:00.000Z",
@@ -3616,6 +3861,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100039059",
           "softwarePublisher": "Maximum Entertainment",
           "softwareDeveloper": "Jutsu Games",
@@ -3699,164 +3945,6 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100036838\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2yLZuBB4hcU7TFOhEj94R2\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"1lbCvz4PMXBDkFLGOcI5v8\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"WryG3A1fNX7p9xKPnSi81\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"3Gud6CWa1ofpx3C7HlLLSp\",\"locale\":\"es_CL\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"7MYka5X3z3ACtgouHykKPf\",\"locale\":\"es_CL\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-30T06:59:59Z",
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_CL",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Los pilares de la Tierra de Ken Follett",
-          "nsuid": "70010000036838",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "CLP",
-            "discounted": true,
-            "regularPrice": 11000,
-            "finalPrice": 1990,
-            "pricePerUnit": null,
-            "percentOff": 81.91,
-            "amountOff": 9010
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000036838/abb99fe04544848f8404f3cfd665885554141c6a1ec3edfadc37c59559b22e0d",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/69f93e7300ab4cc39e418978c4b55449_1024"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2023-03-01T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "sku": "7100036838",
-          "softwarePublisher": "Daedalic Entertainment",
-          "softwareDeveloper": "Daedalic Entertainment",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "MYSTERY",
-                "label": "Acertijos y deducción"
-              },
-              {
-                "__typename": "Tag",
-                "code": "CHARACTER_VOICE",
-                "label": "Personajes con voz"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ADVENTURE",
-                "label": "Aventura"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "ken-folletts-the-pillars-of-the-earth-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000036838/Video/646e0e305b6dd9a0297939d179e0b72e0d3cec6de5f22480cbaca6133b980814",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000036838/Video/270c5b48c814234acd706a0e6c06295f63d53a87ebe16bcebf5c26fdbdfdcc67",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000036838/0dcebc51ef9aa7ad84e4f43c5ff6cb119a1ca7143dafb574a16188294f46e9b8",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000036838/7452a4120b482c715fa33e2e57c774df1a2f324304512d281f0e8062c6d5eb50",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000036838/dd5c39a377de2b1c0666b47eb2ee7c8cdbfdbb534c37805e141fc80bf697a03d",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000036838/17f3eafbc828eef1461e8c6a5faae6aaa42a018dc0db83ae63f4612aa135c2c6",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000036838/bde0b914a51d2722eb11e5421122e119f5bb0795ebe47a9a792ec9422e89b911",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000036838/92e0585550b6ca0b1c10278c9e17750c9e46d83730ef83f6c405a1da88f2c53f",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "ContentDescriptor:{\"id\":\"1rY0FixUY9JBYh0QojE6LH\",\"locale\":\"es_CL\"}": {
           "__typename": "ContentDescriptor",
           "id": "1rY0FixUY9JBYh0QojE6LH",
@@ -3929,7 +4017,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0b14b41a917e4afdbaa328a4de9b8f38_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/0b14b41a917e4afdbaa328a4de9b8f38_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2023-08-01T00:00:00.000Z",
@@ -3938,6 +4028,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100023007",
           "softwarePublisher": "Devolver Digital",
           "softwareDeveloper": "No Code",
@@ -4039,7 +4130,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-27T06:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4062,12 +4153,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 7193,
-            "finalPrice": 1990,
+            "finalPrice": 7193,
             "pricePerUnit": null,
-            "percentOff": 72.33,
-            "amountOff": 5203
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -4077,7 +4168,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/29fb6acec7a1419ba75ce1d4c3e1b200_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/29fb6acec7a1419ba75ce1d4c3e1b200_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-10-28T00:00:00.000Z",
@@ -4086,6 +4179,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100032161",
           "softwarePublisher": "Drageus Games",
           "softwareDeveloper": null,
@@ -4246,7 +4340,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/333f918986c446f8b9c938c29cb4ca31_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/333f918986c446f8b9c938c29cb4ca31_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2021-11-08T00:00:00.000Z",
@@ -4255,6 +4351,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100027550",
           "softwarePublisher": "Baltoro Minis",
           "softwareDeveloper": null,
@@ -4352,7 +4449,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4375,12 +4472,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 2400,
-            "finalPrice": 2400,
+            "finalPrice": 1990,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 17.08,
+            "amountOff": 410
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -4390,7 +4487,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/18e5759ee5774e0cb7d26e6b5fc77dc2_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/18e5759ee5774e0cb7d26e6b5fc77dc2_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-04-29T00:00:00.000Z",
@@ -4399,6 +4498,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100050808",
           "softwarePublisher": "Bad Vices Games",
           "softwareDeveloper": "Troglobytes Games",
@@ -4509,7 +4609,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-20T06:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4532,12 +4632,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 8300,
-            "finalPrice": 1990,
+            "finalPrice": 8300,
             "pricePerUnit": null,
-            "percentOff": 76.02,
-            "amountOff": 6310
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -4547,7 +4647,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f67ff1a5dec347d3a4ee990a5fe142f6_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/f67ff1a5dec347d3a4ee990a5fe142f6_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2023-08-01T00:00:00.000Z",
@@ -4556,6 +4658,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100016348",
           "softwarePublisher": "Devolver Digital",
           "softwareDeveloper": "Deconstructeam",
@@ -4701,7 +4804,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0525ef8aa0ae4d8bbd0020f5bb42ea6d_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/0525ef8aa0ae4d8bbd0020f5bb42ea6d_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2023-08-01T00:00:00.000Z",
@@ -4710,6 +4815,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100009411",
           "softwarePublisher": "Devolver Digital",
           "softwareDeveloper": "Fourattic",
@@ -4852,7 +4958,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b9d2bba55093477ca8534dd88c07e0c5_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/b9d2bba55093477ca8534dd88c07e0c5_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2021-10-25T00:00:00.000Z",
@@ -4861,6 +4969,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100015364",
           "softwarePublisher": "DYA GAMES",
           "softwareDeveloper": "DYA GAMES",
@@ -4971,7 +5080,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-05T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4994,12 +5103,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 7193,
-            "finalPrice": 7193,
+            "finalPrice": 2499,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 65.26,
+            "amountOff": 4694
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -5009,7 +5118,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4b1c34475589419cba3ad4a2a6bb46a4_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4b1c34475589419cba3ad4a2a6bb46a4_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-05-24T00:00:00.000Z",
@@ -5018,6 +5129,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100030138",
           "softwarePublisher": "MD GAMES",
           "softwareDeveloper": null,
@@ -5133,7 +5245,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-30T06:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -5156,12 +5268,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 11000,
-            "finalPrice": 1990,
+            "finalPrice": 11000,
             "pricePerUnit": null,
-            "percentOff": 81.91,
-            "amountOff": 9010
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -5171,7 +5283,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/25caff55ad784e28a4cf1f9cf683eedd_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/25caff55ad784e28a4cf1f9cf683eedd_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-02-23T00:00:00.000Z",
@@ -5180,6 +5294,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100010629",
           "softwarePublisher": "Daedalic Entertainment",
           "softwareDeveloper": "Daedalic Entertainment",
@@ -5324,7 +5439,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b60447e603d040edb01fdab46ce0c2db_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/b60447e603d040edb01fdab46ce0c2db_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2021-12-20T00:00:00.000Z",
@@ -5333,6 +5450,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100031287",
           "softwarePublisher": "tinyBuild Games",
           "softwareDeveloper": "Pinokl Games",
@@ -5504,7 +5622,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/be54082333654d638e4ea55a27e56f48_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/be54082333654d638e4ea55a27e56f48_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2021-11-30T00:00:00.000Z",
@@ -5513,6 +5633,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100044557",
           "softwarePublisher": "Brave At Night",
           "softwareDeveloper": null,
@@ -5590,6 +5711,151 @@
             }
           ]
         },
+        "ContentDescriptor:{\"id\":\"5uPwGhjVIx0Kn0AdAAZJXf\",\"locale\":\"es_CL\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "5uPwGhjVIx0Kn0AdAAZJXf",
+          "locale": "es_CL",
+          "label": "Violencia moderada",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "Product:{\"sku\":\"7100025435\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2yLZuBB4hcU7TFOhEj94R2\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"5uPwGhjVIx0Kn0AdAAZJXf\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1lbCvz4PMXBDkFLGOcI5v8\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"WryG3A1fNX7p9xKPnSi81\",\"locale\":\"es_CL\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"7MYka5X3z3ACtgouHykKPf\",\"locale\":\"es_CL\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": "2027-01-03T07:59:59Z",
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "es_CL",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "Vampire: The Masquerade - Coteries of New York",
+          "nsuid": "70010000025435",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": true,
+            "regularPrice": 12999,
+            "finalPrice": 2599,
+            "pricePerUnit": null,
+            "percentOff": 80.01,
+            "amountOff": 10400
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000025435/23c12b0747427680997445d64c520d9cd70fef954c001c2060020be51bee460f",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/f5952741c68048f8a9d9d7692f176032_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2023-02-13T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100025435",
+          "softwarePublisher": "Plug In Digital",
+          "softwareDeveloper": "Draw Distance",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "TEXT_ADVENTURE",
+                "label": "Aventura narrativa"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "vampire-the-masquerade-coteries-of-new-york-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000025435/b8eec52d86846e7c6057645bcca5d5ace4f0bc9704efaf20d8e7379315ec3332",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000025435/fb43b03ce41b458c4090253dc5565e0cf47e2f29c169f85db55c761690dd0415",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000025435/c2fd7aecaaba07e072e55aa1b8420ca2bd94ab635a3e89fd93249516a77cf587",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000025435/2330ad43f024b364ae11d3188211456b5fb18f3927b730a70f435e00977e234a",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000025435/866d29a2b3dc92389449a7ca8c4df12d4e088196d470acb219b11ed4aa5e075b",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000025435/95924f2354bae9b116022de0a8f848736550cbf1313cb05eb6c1e3eb9a4ca003",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
         "Product:{\"sku\":\"7100057095\"}": {
           "__typename": "Product",
           "availability": [
@@ -5617,7 +5883,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-11T06:59:59Z",
+            "discountPriceEnd": "2027-01-10T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -5655,7 +5921,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d88715ba50764c65aa64d00e8c8ae87e_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/d88715ba50764c65aa64d00e8c8ae87e_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2025-10-21T00:00:00.000Z",
@@ -5664,6 +5932,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100057095",
           "softwarePublisher": "Untold Tales",
           "softwareDeveloper": null,
@@ -5763,148 +6032,6 @@
             }
           ]
         },
-        "ContentDescriptor:{\"id\":\"5uPwGhjVIx0Kn0AdAAZJXf\",\"locale\":\"es_CL\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "5uPwGhjVIx0Kn0AdAAZJXf",
-          "locale": "es_CL",
-          "label": "Violencia moderada",
-          "type": "CONTENT_DESCRIPTOR"
-        },
-        "Product:{\"sku\":\"7100025435\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2yLZuBB4hcU7TFOhEj94R2\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"5uPwGhjVIx0Kn0AdAAZJXf\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"1lbCvz4PMXBDkFLGOcI5v8\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"WryG3A1fNX7p9xKPnSi81\",\"locale\":\"es_CL\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"7MYka5X3z3ACtgouHykKPf\",\"locale\":\"es_CL\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_CL",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Vampire: The Masquerade - Coteries of New York",
-          "nsuid": "70010000025435",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "CLP",
-            "discounted": false,
-            "regularPrice": 12999,
-            "finalPrice": 12999,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000025435/23c12b0747427680997445d64c520d9cd70fef954c001c2060020be51bee460f",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f5952741c68048f8a9d9d7692f176032_1024"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2023-02-13T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "sku": "7100025435",
-          "softwarePublisher": "Plug In Digital",
-          "softwareDeveloper": "Draw Distance",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "TEXT_ADVENTURE",
-                "label": "Aventura narrativa"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "vampire-the-masquerade-coteries-of-new-york-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000025435/b8eec52d86846e7c6057645bcca5d5ace4f0bc9704efaf20d8e7379315ec3332",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000025435/fb43b03ce41b458c4090253dc5565e0cf47e2f29c169f85db55c761690dd0415",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000025435/c2fd7aecaaba07e072e55aa1b8420ca2bd94ab635a3e89fd93249516a77cf587",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000025435/2330ad43f024b364ae11d3188211456b5fb18f3927b730a70f435e00977e234a",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000025435/866d29a2b3dc92389449a7ca8c4df12d4e088196d470acb219b11ed4aa5e075b",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000025435/95924f2354bae9b116022de0a8f848736550cbf1313cb05eb6c1e3eb9a4ca003",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "Product:{\"sku\":\"7100022839\"}": {
           "__typename": "Product",
           "availability": [
@@ -5976,7 +6103,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9c851e9ce3bd4b26b2984add1bfb9a88_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/9c851e9ce3bd4b26b2984add1bfb9a88_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-02-08T00:00:00.000Z",
@@ -5985,6 +6114,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100022839",
           "softwarePublisher": "Stormind Games",
           "softwareDeveloper": "Stormind Games",
@@ -6106,7 +6236,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-30T06:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6129,12 +6259,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 11000,
-            "finalPrice": 1990,
+            "finalPrice": 11000,
             "pricePerUnit": null,
-            "percentOff": 81.91,
-            "amountOff": 9010
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -6144,7 +6274,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d2772bb4acee47c1a34cc58fa3f1ac6a_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/d2772bb4acee47c1a34cc58fa3f1ac6a_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-02-23T00:00:00.000Z",
@@ -6153,6 +6285,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100001140",
           "softwarePublisher": "Daedalic Entertainment",
           "softwareDeveloper": "Daedalic Entertainment GmbH",
@@ -6288,7 +6421,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/89dfc0560ebf4ba689a45872ce85600e_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/89dfc0560ebf4ba689a45872ce85600e_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2023-06-01T00:00:00.000Z",
@@ -6297,6 +6432,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100057384",
           "softwarePublisher": "Team17",
           "softwareDeveloper": null,
@@ -6381,6 +6517,159 @@
             }
           ]
         },
+        "Product:{\"sku\":\"7100024603\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Disponible ya"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2yLZuBB4hcU7TFOhEj94R2\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"e9P6BVD54hYvrkChYrgXk\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"3pdWe5kEEmHzuuOxmlYmqd\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1lbCvz4PMXBDkFLGOcI5v8\",\"locale\":\"es_CL\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"3Gud6CWa1ofpx3C7HlLLSp\",\"locale\":\"es_CL\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"7MYka5X3z3ACtgouHykKPf\",\"locale\":\"es_CL\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": "2027-01-12T07:59:59Z",
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "es_CL",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "The Wardrobe: Even Better Edition",
+          "nsuid": "70010000024603",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": true,
+            "regularPrice": 10499,
+            "finalPrice": 1990,
+            "pricePerUnit": null,
+            "percentOff": 81.05,
+            "amountOff": 8509
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000024603/506db9f9a89d1d33600e30ebee1753eb14d2d9a1f146c9efd167beb9291e54eb",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4083c7dbc3af42d39242861f75017f38_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2025-10-02T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100024603",
+          "softwarePublisher": "CINIC Games",
+          "softwareDeveloper": "CINIC Games",
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "MYSTERY",
+                "label": "Acertijos y deducción"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ADVENTURE",
+                "label": "Aventura"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Juegos"
+          },
+          "urlKey": "the-wardrobe-even-better-edition-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000024603/Video/e493c4a34b67e1e21ceb4436ad6e0ae6b83bccc1a6676fd6154ca3b0783c9adf",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000024603/1af806004a4405792f013211abfb4f66d861af681d73ac8b4c5d3922460b3104",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000024603/7bd3f4c9fb7bcf09292310929e71dcc412b00aaf56b5929b79485093f680aaba",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000024603/54bfafb7a6a7325f33d0f827e2bc5945324bed2053dda86be5013faf0cd080ee",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000024603/f3e6c829f2be69b152196e53ad7d0977542508a630a595520bcf93f0b052a5ea",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000024603/e7897419b5deec10221ad17f856e5690596549b6b9ef4c9f5799df75fda89ff4",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000024603/8c22b42bab3323b64a2c572ee2565c71817fc1dc4ce7ee5daadb65d2a4cf2e42",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
         "Product:{\"sku\":\"7100039990\"}": {
           "__typename": "Product",
           "availability": [
@@ -6443,7 +6732,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/6174df7e580248ed878b5c97e63a51a7_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/6174df7e580248ed878b5c97e63a51a7_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2021-09-28T00:00:00.000Z",
@@ -6452,6 +6743,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100039990",
           "softwarePublisher": "Versus Evil",
           "softwareDeveloper": "UnEpic Fran",
@@ -6567,7 +6859,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-03T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6590,12 +6882,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 9200,
-            "finalPrice": 9200,
+            "finalPrice": 3220,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 65,
+            "amountOff": 5980
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -6605,7 +6897,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5b9d3887d6b6443b9474e3d832ccdd17_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/5b9d3887d6b6443b9474e3d832ccdd17_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-11-21T00:00:00.000Z",
@@ -6614,6 +6908,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100030175",
           "softwarePublisher": "Neon Doctrine",
           "softwareDeveloper": "Baroque Decay",
@@ -6693,156 +6988,6 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100024603\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2yLZuBB4hcU7TFOhEj94R2\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"e9P6BVD54hYvrkChYrgXk\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"3pdWe5kEEmHzuuOxmlYmqd\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"1lbCvz4PMXBDkFLGOcI5v8\",\"locale\":\"es_CL\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"3Gud6CWa1ofpx3C7HlLLSp\",\"locale\":\"es_CL\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"7MYka5X3z3ACtgouHykKPf\",\"locale\":\"es_CL\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_CL",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "The Wardrobe: Even Better Edition",
-          "nsuid": "70010000024603",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "CLP",
-            "discounted": false,
-            "regularPrice": 10499,
-            "finalPrice": 10499,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000024603/506db9f9a89d1d33600e30ebee1753eb14d2d9a1f146c9efd167beb9291e54eb",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4083c7dbc3af42d39242861f75017f38_1024"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2025-10-02T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "sku": "7100024603",
-          "softwarePublisher": "CINIC Games",
-          "softwareDeveloper": "CINIC Games",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "MYSTERY",
-                "label": "Acertijos y deducción"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ADVENTURE",
-                "label": "Aventura"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "the-wardrobe-even-better-edition-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000024603/Video/e493c4a34b67e1e21ceb4436ad6e0ae6b83bccc1a6676fd6154ca3b0783c9adf",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000024603/1af806004a4405792f013211abfb4f66d861af681d73ac8b4c5d3922460b3104",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000024603/7bd3f4c9fb7bcf09292310929e71dcc412b00aaf56b5929b79485093f680aaba",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000024603/54bfafb7a6a7325f33d0f827e2bc5945324bed2053dda86be5013faf0cd080ee",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000024603/f3e6c829f2be69b152196e53ad7d0977542508a630a595520bcf93f0b052a5ea",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000024603/e7897419b5deec10221ad17f856e5690596549b6b9ef4c9f5799df75fda89ff4",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000024603/8c22b42bab3323b64a2c572ee2565c71817fc1dc4ce7ee5daadb65d2a4cf2e42",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "Product:{\"sku\":\"7100046726\"}": {
           "__typename": "Product",
           "availability": [
@@ -6870,7 +7015,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-10-13T06:59:59Z",
+            "discountPriceEnd": null,
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6893,12 +7038,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 7193,
-            "finalPrice": 2799,
+            "finalPrice": 7193,
             "pricePerUnit": null,
-            "percentOff": 61.09,
-            "amountOff": 4394
+            "percentOff": 0,
+            "amountOff": 0
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -6908,7 +7053,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e1206077cbd243b4a5dd1c2e139f0625_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/e1206077cbd243b4a5dd1c2e139f0625_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-01-28T00:00:00.000Z",
@@ -6917,6 +7064,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100046726",
           "softwarePublisher": "Drageus Games",
           "softwareDeveloper": null,
@@ -7054,7 +7202,9 @@
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "url": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/66cccef6f871430191e511ba92551cc8_1024"
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/66cccef6f871430191e511ba92551cc8_1024",
+            "resourceType": "image",
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
           "releaseDate": "2022-10-07T00:00:00.000Z",
@@ -7063,6 +7213,7 @@
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
+          "showWidely": true,
           "sku": "7100014125",
           "softwarePublisher": "Team17",
           "softwareDeveloper": null,
@@ -7170,9 +7321,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 11999,
-            "finalPrice": 11999,
+            "finalPrice": 1990,
             "pricePerUnit": null
           },
           "productImage": {
@@ -7224,10 +7375,10 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "010000b00d800000",
           "appStoreUrl": null,
           "availability": [
-            "Nuevos lanzamientos",
             "Disponible ya"
           ],
           "baseSoftware": [],
@@ -7243,7 +7394,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": [
             {
               "__ref": "Product:{\"sku\":\"7100060603\"}"
@@ -7261,10 +7412,10 @@
               "__ref": "Product:{\"sku\":\"7100046815\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100039059\"}"
+              "__ref": "Product:{\"sku\":\"7100036838\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100036838\"}"
+              "__ref": "Product:{\"sku\":\"7100039059\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100023007\"}"
@@ -7300,10 +7451,10 @@
               "__ref": "Product:{\"sku\":\"7100044557\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100057095\"}"
+              "__ref": "Product:{\"sku\":\"7100025435\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100025435\"}"
+              "__ref": "Product:{\"sku\":\"7100057095\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100022839\"}"
@@ -7315,13 +7466,13 @@
               "__ref": "Product:{\"sku\":\"7100057384\"}"
             },
             {
+              "__ref": "Product:{\"sku\":\"7100024603\"}"
+            },
+            {
               "__ref": "Product:{\"sku\":\"7100039990\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100030175\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100024603\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100046726\"}"
@@ -7344,8 +7495,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000018064&v_loggedin=false&v_currency=CLP&v_price=11999.00&v_country=CL",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000018064&v_loggedin=false&v_currency=CLP&v_price=1990.00&v_country=CL",
+            "discountPriceEnd": "2027-01-06T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -7565,7 +7716,7 @@
   "query": {
     "slug": "the-church-in-the-darkness-switch"
   },
-  "buildId": "I8caFxgoFBdcXYJLrfA7_",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

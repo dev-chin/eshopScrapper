@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -3775,9 +3775,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 31.46,
-            "finalPrice": 31.46,
+            "finalPrice": 15.73,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3813,9 +3813,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 47.82,
-            "finalPrice": 23.91,
+            "finalPrice": 47.82,
             "pricePerUnit": null
           },
           "productImage": {
@@ -4048,7 +4048,7 @@
   "query": {
     "slug": "pixel-cross-stitch-color-by-number-seasons-collection-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

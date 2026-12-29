@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "¡Hola, Luigi! para Nintendo Switch - Sitio Oficial de Nintendo para Chile",
         "description": "Compra ¡Hola, Luigi! para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2525,7 +2592,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/fa7891783610c7bc5722a194baa07bd06433bc23fb1576b4de39d9281bbcd6cf"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/fa7891783610c7bc5722a194baa07bd06433bc23fb1576b4de39d9281bbcd6cf"
       },
       "linkedData": [
         {
@@ -2579,56 +2646,56 @@
             "@type": "ImageObject",
             "name": "¡Hola, Luigi! gallery item 0",
             "description": "¡Hola, Luigi! gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/fa7891783610c7bc5722a194baa07bd06433bc23fb1576b4de39d9281bbcd6cf",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/fa7891783610c7bc5722a194baa07bd06433bc23fb1576b4de39d9281bbcd6cf",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/fa7891783610c7bc5722a194baa07bd06433bc23fb1576b4de39d9281bbcd6cf",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/fa7891783610c7bc5722a194baa07bd06433bc23fb1576b4de39d9281bbcd6cf",
             "uploadDate": "2026-10-05T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "¡Hola, Luigi! gallery item 1",
             "description": "¡Hola, Luigi! gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/eb3ea2af7317a8e58ee6390c957eadaeaea94d25ccc40a52bb8b87fa493966ac",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/eb3ea2af7317a8e58ee6390c957eadaeaea94d25ccc40a52bb8b87fa493966ac",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/eb3ea2af7317a8e58ee6390c957eadaeaea94d25ccc40a52bb8b87fa493966ac",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/eb3ea2af7317a8e58ee6390c957eadaeaea94d25ccc40a52bb8b87fa493966ac",
             "uploadDate": "2026-10-05T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "¡Hola, Luigi! gallery item 2",
             "description": "¡Hola, Luigi! gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/1d4f5ec22d75f6daa247af27d035ec7f250cdebb58da64a7cd633f182db6858b",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/1d4f5ec22d75f6daa247af27d035ec7f250cdebb58da64a7cd633f182db6858b",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/1d4f5ec22d75f6daa247af27d035ec7f250cdebb58da64a7cd633f182db6858b",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/1d4f5ec22d75f6daa247af27d035ec7f250cdebb58da64a7cd633f182db6858b",
             "uploadDate": "2026-10-05T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "¡Hola, Luigi! gallery item 3",
             "description": "¡Hola, Luigi! gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/ef4089055370c3e81efd91818ecc5c7704d9fcf910caeeb4d46e807b206fa44d",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/ef4089055370c3e81efd91818ecc5c7704d9fcf910caeeb4d46e807b206fa44d",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/ef4089055370c3e81efd91818ecc5c7704d9fcf910caeeb4d46e807b206fa44d",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/ef4089055370c3e81efd91818ecc5c7704d9fcf910caeeb4d46e807b206fa44d",
             "uploadDate": "2026-10-05T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "¡Hola, Luigi! gallery item 4",
             "description": "¡Hola, Luigi! gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/cef7531d214bcc33815ec65f4ba5eb2cba24f669f0fbe44ef164c1b009aa60c8",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/cef7531d214bcc33815ec65f4ba5eb2cba24f669f0fbe44ef164c1b009aa60c8",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/cef7531d214bcc33815ec65f4ba5eb2cba24f669f0fbe44ef164c1b009aa60c8",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/cef7531d214bcc33815ec65f4ba5eb2cba24f669f0fbe44ef164c1b009aa60c8",
             "uploadDate": "2026-10-05T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "¡Hola, Luigi! gallery item 5",
             "description": "¡Hola, Luigi! gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/62827d58715987ec85225e8b34648828ce5065a342436d717d54061eeb3c3ee0",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/62827d58715987ec85225e8b34648828ce5065a342436d717d54061eeb3c3ee0",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/62827d58715987ec85225e8b34648828ce5065a342436d717d54061eeb3c3ee0",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/62827d58715987ec85225e8b34648828ce5065a342436d717d54061eeb3c3ee0",
             "uploadDate": "2026-10-05T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "¡Hola, Luigi! gallery item 6",
             "description": "¡Hola, Luigi! gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/93296d2b7f2574cf95e1406bc10a05af1b04e9ff43cfbaa5ebeed567cdbdfab7",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/93296d2b7f2574cf95e1406bc10a05af1b04e9ff43cfbaa5ebeed567cdbdfab7",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/93296d2b7f2574cf95e1406bc10a05af1b04e9ff43cfbaa5ebeed567cdbdfab7",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133320/93296d2b7f2574cf95e1406bc10a05af1b04e9ff43cfbaa5ebeed567cdbdfab7",
             "uploadDate": "2026-10-05T00:00:00.000Z"
           }
         ],
@@ -2729,10 +2796,41 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": [
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITH_TOUCH_ONLY",
+              "label": "Se puede jugar solo con controles táctiles"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_BUTTON_HOLDS",
+              "label": "Se puede jugar sin mantener presionados los botones"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_MOTION_CONTROLS",
+              "label": "Se puede jugar sin controles de movimiento"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_RAPID_BUTTON_PRESSES",
+              "label": "Se puede jugar sin tener que presionar botones rápidamente"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "CLEAR_TEXT",
+              "label": "Texto legible"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "COLOR_ALTERNATIVES",
+              "label": "Alternativas al color"
+            }
+          ],
           "applicationId": "0100d8c0251ae000",
           "appStoreUrl": null,
           "availability": [
-            "Nuevos lanzamientos",
             "Disponible ya"
           ],
           "baseSoftware": [],
@@ -2748,7 +2846,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2982,7 +3080,7 @@
   "query": {
     "slug": "hello-luigi-switch"
   },
-  "buildId": "kqviNioiIY5sDFPjWpo9G",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

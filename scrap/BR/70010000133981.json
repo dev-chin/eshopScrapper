@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": false,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1718,7 +1769,7 @@
             {
               "__contentType": "menuItem",
               "__entryId": "Rq5tKcZCeWvs1lREiXcV8",
-              "label": "Sobre a Nintendo  (en inglés)",
+              "label": "Sobre a Nintendo  (em inglês)",
               "caption": "",
               "url": "/about/",
               "icon": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Jogos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Jogos do Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Jogos do Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Unlock Merge para Nintendo Switch - Site Oficial da Nintendo para Brasil",
         "description": "Compre Unlock Merge para Nintendo Switch na Nintendo Store. Confira detalhes do jogo, edições e disponibilidade.",
@@ -2521,7 +2588,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/10271ee535deb3af03645a623a674a38b03142f9495386027a9ec2c25b5b98ad"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/10271ee535deb3af03645a623a674a38b03142f9495386027a9ec2c25b5b98ad"
       },
       "linkedData": [
         {
@@ -2577,64 +2644,64 @@
             "@type": "ImageObject",
             "name": "Unlock Merge gallery item 0",
             "description": "Unlock Merge gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/10271ee535deb3af03645a623a674a38b03142f9495386027a9ec2c25b5b98ad",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/10271ee535deb3af03645a623a674a38b03142f9495386027a9ec2c25b5b98ad",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/10271ee535deb3af03645a623a674a38b03142f9495386027a9ec2c25b5b98ad",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/10271ee535deb3af03645a623a674a38b03142f9495386027a9ec2c25b5b98ad",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           },
           {
             "@type": "VideoObject",
             "name": "Unlock Merge gallery item 1",
             "description": "Unlock Merge gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0//store/software/switch/70010000133981/Video/8d1419dca904dd3b23c7dcf3c293a07526b75aaf0e2ba3975df686a7203ba6d9",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0//store/software/switch/70010000133981/Video/8d1419dca904dd3b23c7dcf3c293a07526b75aaf0e2ba3975df686a7203ba6d9",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000133981/Video/8d1419dca904dd3b23c7dcf3c293a07526b75aaf0e2ba3975df686a7203ba6d9",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000133981/Video/8d1419dca904dd3b23c7dcf3c293a07526b75aaf0e2ba3975df686a7203ba6d9",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Unlock Merge gallery item 2",
             "description": "Unlock Merge gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/bd7eac1383362ec5a520511631cccaaa7f2535090a22bbea063bbd605f553a07",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/bd7eac1383362ec5a520511631cccaaa7f2535090a22bbea063bbd605f553a07",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/bd7eac1383362ec5a520511631cccaaa7f2535090a22bbea063bbd605f553a07",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/bd7eac1383362ec5a520511631cccaaa7f2535090a22bbea063bbd605f553a07",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Unlock Merge gallery item 3",
             "description": "Unlock Merge gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/8dda6a1a6629a859569602cd23e0e2a56ded012173afdf070463a8ad9f073df5",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/8dda6a1a6629a859569602cd23e0e2a56ded012173afdf070463a8ad9f073df5",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/8dda6a1a6629a859569602cd23e0e2a56ded012173afdf070463a8ad9f073df5",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/8dda6a1a6629a859569602cd23e0e2a56ded012173afdf070463a8ad9f073df5",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Unlock Merge gallery item 4",
             "description": "Unlock Merge gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/f1a360997c4a6f2e5ddfac9c5bd39e22081696c5f851039a67f15843134c0386",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/f1a360997c4a6f2e5ddfac9c5bd39e22081696c5f851039a67f15843134c0386",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/f1a360997c4a6f2e5ddfac9c5bd39e22081696c5f851039a67f15843134c0386",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/f1a360997c4a6f2e5ddfac9c5bd39e22081696c5f851039a67f15843134c0386",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Unlock Merge gallery item 5",
             "description": "Unlock Merge gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/d1193d376f6e07ba8abb5c3c2636de15cc31d4f60d0c8658ba4fea7943711a47",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/d1193d376f6e07ba8abb5c3c2636de15cc31d4f60d0c8658ba4fea7943711a47",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/d1193d376f6e07ba8abb5c3c2636de15cc31d4f60d0c8658ba4fea7943711a47",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/d1193d376f6e07ba8abb5c3c2636de15cc31d4f60d0c8658ba4fea7943711a47",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Unlock Merge gallery item 6",
             "description": "Unlock Merge gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/732dc1980f5bf035d6e096705c4def7b97add837af1f9eb3d04c1141d713fabf",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/732dc1980f5bf035d6e096705c4def7b97add837af1f9eb3d04c1141d713fabf",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/732dc1980f5bf035d6e096705c4def7b97add837af1f9eb3d04c1141d713fabf",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/732dc1980f5bf035d6e096705c4def7b97add837af1f9eb3d04c1141d713fabf",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Unlock Merge gallery item 7",
             "description": "Unlock Merge gallery item 7",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/671bf9356ca350d5cc73ba9580b3e9ad47582e81360653e03b41ea2dc471305e",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133981/671bf9356ca350d5cc73ba9580b3e9ad47582e81360653e03b41ea2dc471305e",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/671bf9356ca350d5cc73ba9580b3e9ad47582e81360653e03b41ea2dc471305e",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133981/671bf9356ca350d5cc73ba9580b3e9ad47582e81360653e03b41ea2dc471305e",
             "uploadDate": "2026-10-03T00:00:00.000Z"
           }
         ],
@@ -2730,10 +2797,10 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "0100bf5029a32000",
           "appStoreUrl": null,
           "availability": [
-            "Novos lançamentos",
             "Já disponivel"
           ],
           "baseSoftware": [],
@@ -2749,7 +2816,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2990,7 +3057,7 @@
   "query": {
     "slug": "unlock-merge-switch"
   },
-  "buildId": "Fe4Jjdjck2zFQNntuq1z6",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

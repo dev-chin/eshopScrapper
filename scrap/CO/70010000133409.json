@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": true,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Juegos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Juegos de Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Juegos de Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": "Uncle Lee's Cookbook: Five Recipes for Disaster para Nintendo Switch - Sitio Oficial de Nintendo para Colombia",
         "description": "Compra Uncle Lee's Cookbook: Five Recipes for Disaster para Nintendo Switch en Nintendo Store. Consulta detalles del juego, ediciones y disponibilidad.",
@@ -2533,7 +2600,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/e079ca9792368e51e20ee3b49c9077c290cccd789b2db02d5c93a16b31211ea1"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/e079ca9792368e51e20ee3b49c9077c290cccd789b2db02d5c93a16b31211ea1"
       },
       "linkedData": [
         {
@@ -2548,7 +2615,7 @@
             "@type": "Offer",
             "url": "/es-co/store/products/uncle-lees-cookbook-five-recipes-for-disaster-switch/",
             "priceCurrency": "COP",
-            "price": "24400.00",
+            "price": "30500.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2577,7 +2644,7 @@
             "maxValue": null,
             "unitText": "players"
           },
-          "contentRating": "Todos",
+          "contentRating": "Adolescentes",
           "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133409/e079ca9792368e51e20ee3b49c9077c290cccd789b2db02d5c93a16b31211ea1",
           "publisher": {
             "@type": "Organization",
@@ -2589,56 +2656,64 @@
             "@type": "ImageObject",
             "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 0",
             "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/e079ca9792368e51e20ee3b49c9077c290cccd789b2db02d5c93a16b31211ea1",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/e079ca9792368e51e20ee3b49c9077c290cccd789b2db02d5c93a16b31211ea1",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/e079ca9792368e51e20ee3b49c9077c290cccd789b2db02d5c93a16b31211ea1",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/e079ca9792368e51e20ee3b49c9077c290cccd789b2db02d5c93a16b31211ea1",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
-            "@type": "ImageObject",
+            "@type": "VideoObject",
             "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 1",
             "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/9a1383a382e17dd1db263d9e01ba48564cfdc9f9e9ea2f16c85599a83de5d739",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/9a1383a382e17dd1db263d9e01ba48564cfdc9f9e9ea2f16c85599a83de5d739",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000133409/Video/a7419059fc4b4b7f886d23c8927de1bc4a074c396975d38ec3502be2f0256ff3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000133409/Video/a7419059fc4b4b7f886d23c8927de1bc4a074c396975d38ec3502be2f0256ff3",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 2",
             "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/9cbd4eaa1290b3bce1f61efe2c7e37ced0fee1a4e3e45462075f84002b483905",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/9cbd4eaa1290b3bce1f61efe2c7e37ced0fee1a4e3e45462075f84002b483905",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/9a1383a382e17dd1db263d9e01ba48564cfdc9f9e9ea2f16c85599a83de5d739",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/9a1383a382e17dd1db263d9e01ba48564cfdc9f9e9ea2f16c85599a83de5d739",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 3",
             "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/58ad5a948f0b46b6075980ec25e9cffbbd01089b1cc9b0165e0a8b47e4fa3a16",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/58ad5a948f0b46b6075980ec25e9cffbbd01089b1cc9b0165e0a8b47e4fa3a16",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/9cbd4eaa1290b3bce1f61efe2c7e37ced0fee1a4e3e45462075f84002b483905",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/9cbd4eaa1290b3bce1f61efe2c7e37ced0fee1a4e3e45462075f84002b483905",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 4",
             "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/3893b05e33855f9578198390382c17ddf1a000e7a762e788a47703b35bb87835",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/3893b05e33855f9578198390382c17ddf1a000e7a762e788a47703b35bb87835",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/58ad5a948f0b46b6075980ec25e9cffbbd01089b1cc9b0165e0a8b47e4fa3a16",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/58ad5a948f0b46b6075980ec25e9cffbbd01089b1cc9b0165e0a8b47e4fa3a16",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 5",
             "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/763feb9b617897209c1dafdcd122b9929bf7b0cf9ab6b3f91cb290c8bb003010",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/763feb9b617897209c1dafdcd122b9929bf7b0cf9ab6b3f91cb290c8bb003010",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/3893b05e33855f9578198390382c17ddf1a000e7a762e788a47703b35bb87835",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/3893b05e33855f9578198390382c17ddf1a000e7a762e788a47703b35bb87835",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 6",
             "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/60aff5588e3d485042551fc095af11fd2efb068178fda274905db89571654bb0",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133409/60aff5588e3d485042551fc095af11fd2efb068178fda274905db89571654bb0",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/763feb9b617897209c1dafdcd122b9929bf7b0cf9ab6b3f91cb290c8bb003010",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/763feb9b617897209c1dafdcd122b9929bf7b0cf9ab6b3f91cb290c8bb003010",
+            "uploadDate": "2026-10-08T00:00:00.000Z"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 7",
+            "description": "Uncle Lee's Cookbook: Five Recipes for Disaster gallery item 7",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/60aff5588e3d485042551fc095af11fd2efb068178fda274905db89571654bb0",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000133409/60aff5588e3d485042551fc095af11fd2efb068178fda274905db89571654bb0",
             "uploadDate": "2026-10-08T00:00:00.000Z"
           }
         ],
@@ -2706,9 +2781,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "COP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 30500,
-            "finalPrice": 24400,
+            "finalPrice": 30500,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2750,10 +2825,10 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "01000b3029888000",
           "appStoreUrl": null,
           "availability": [
-            "Nuevos lanzamientos",
             "Disponible ya"
           ],
           "baseSoftware": [],
@@ -2769,7 +2844,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2785,8 +2860,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000133409&v_loggedin=false&v_currency=COP&v_price=24400.00&v_country=CO",
-            "discountPriceEnd": "2026-10-23T06:59:59Z"
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000133409&v_loggedin=false&v_currency=COP&v_price=30500.00&v_country=CO",
+            "discountPriceEnd": null
           },
           "exclusive": null,
           "facets": {
@@ -2852,13 +2927,13 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "185597952",
-                "totalRomSize": "182452224",
+                "totalRomSize": "250609664",
                 "platform": "HAC"
               },
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "185597952",
-                "totalRomSize": "182452224",
+                "totalRomSize": "250609664",
                 "platform": "BEE"
               }
             ]
@@ -2891,14 +2966,14 @@
           "backgroundColor": "2c0e4a",
           "contentDescriptors": [
             {
-              "__ref": "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_CO\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"6J04EzHn8F68LQivQWA8sw\",\"locale\":\"es_CO\"}"
             },
             {
-              "__ref": "ContentDescriptor:{\"id\":\"7o99wFctGPNOnJYgz2OKW5\",\"locale\":\"es_CO\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_CO\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_CO\"}"
+            "__ref": "ContentRating:{\"id\":\"3kD4hFXDw4b8IC3rZo2YXs\",\"locale\":\"es_CO\"}"
           },
           "headline": "Uncle Lee has done it again. And again. And again. And again. And again. It’s up to you to pick up the pieces.",
           "id": "70010000133409",
@@ -2936,6 +3011,12 @@
             }
           ],
           "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch/70010000133409/Video/a7419059fc4b4b7f886d23c8927de1bc4a074c396975d38ec3502be2f0256ff3",
+              "resourceType": "video",
+              "type": "upload"
+            },
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch/70010000133409/9a1383a382e17dd1db263d9e01ba48564cfdc9f9e9ea2f16c85599a83de5d739",
@@ -2989,29 +3070,29 @@
             "label": "Juegos"
           }
         },
-        "ContentDescriptor:{\"id\":\"1fOO8u72qzax9Ei8Hhkj3b\",\"locale\":\"es_CO\"}": {
+        "ContentDescriptor:{\"id\":\"6J04EzHn8F68LQivQWA8sw\",\"locale\":\"es_CO\"}": {
           "__typename": "ContentDescriptor",
-          "id": "1fOO8u72qzax9Ei8Hhkj3b",
+          "id": "6J04EzHn8F68LQivQWA8sw",
           "locale": "es_CO",
-          "label": "Lenguaje moderado",
+          "label": "Referencia a drogas",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentDescriptor:{\"id\":\"7o99wFctGPNOnJYgz2OKW5\",\"locale\":\"es_CO\"}": {
+        "ContentDescriptor:{\"id\":\"4rXfJg3rY2e58ECl3iULqU\",\"locale\":\"es_CO\"}": {
           "__typename": "ContentDescriptor",
-          "id": "7o99wFctGPNOnJYgz2OKW5",
+          "id": "4rXfJg3rY2e58ECl3iULqU",
           "locale": "es_CO",
-          "label": "Referencias violentas",
+          "label": "Violencia de fantasía",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_CO\"}": {
+        "ContentRating:{\"id\":\"3kD4hFXDw4b8IC3rZo2YXs\",\"locale\":\"es_CO\"}": {
           "__typename": "ContentRating",
-          "id": "3PUsVpTIBTxVxmzL362ZkB",
+          "id": "3kD4hFXDw4b8IC3rZo2YXs",
           "locale": "es_CO",
-          "code": "e",
-          "label": "Todos",
+          "code": "t",
+          "label": "Adolescentes",
           "requiresAgeGate": false,
           "system": "ESRB",
-          "order": 6,
+          "order": 13,
           "highestRating": null
         },
         "ROOT_QUERY": {
@@ -3028,7 +3109,7 @@
   "query": {
     "slug": "uncle-lees-cookbook-five-recipes-for-disaster-switch"
   },
-  "buildId": "jHQcHQb0hHeIDSf7L2_BE",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
