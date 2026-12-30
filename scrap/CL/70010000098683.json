@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -3478,23 +3478,6 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700037360\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
                 "__ref": "Product:{\"sku\":\"7700035741\"}"
               }
             },
@@ -3564,6 +3547,23 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700038523\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700037360\"}"
               }
             },
             {
@@ -3757,44 +3757,6 @@
             "waysToPlay": []
           }
         },
-        "Product:{\"sku\":\"7700037360\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000037360",
-          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 6",
-          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_CL",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "CLP",
-            "discounted": false,
-            "regularPrice": 100000,
-            "finalPrice": 100000,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70070000037360/ba4686cbe3bf69191a78833cc1c7e3e9d87ae41d2674b85d364311486c7d666a"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700037360",
-          "url({\"relative\":true})": "/es-cl/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700035741\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -3851,9 +3813,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 8801,
-            "finalPrice": 8801,
+            "finalPrice": 4400,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3889,9 +3851,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": true,
+            "discounted": false,
             "regularPrice": 13138,
-            "finalPrice": 6569,
+            "finalPrice": 13138,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3985,6 +3947,44 @@
             "waysToPlay": []
           }
         },
+        "Product:{\"sku\":\"7700037360\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000037360",
+          "name": "Pixel Cross Stitch Color by Number Seasons Collection Season 6",
+          "urlKey": "pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_CL",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "CLP",
+            "discounted": false,
+            "regularPrice": 100000,
+            "finalPrice": 100000,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70070000037360/ba4686cbe3bf69191a78833cc1c7e3e9d87ae41d2674b85d364311486c7d666a"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700037360",
+          "url({\"relative\":true})": "/es-cl/store/products/pixel-cross-stitch-color-by-number-seasons-collection-season-6-switch/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
         "Product:{\"sku\":\"7700032303\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -4048,7 +4048,7 @@
   "query": {
     "slug": "pixel-cross-stitch-color-by-number-seasons-collection-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -3780,23 +3780,6 @@
                 }
               ],
               "product": {
-                "__ref": "Product:{\"sku\":\"7700038823\"}"
-              }
-            },
-            {
-              "__typename": "ProductVariation",
-              "label": "ROM Bundle",
-              "value": "ROM Bundle",
-              "type": "edition",
-              "attributes": [
-                {
-                  "__typename": "ProductVariationAttribute",
-                  "label": "ROM Bundle",
-                  "type": "edition",
-                  "value": "ROM Bundle"
-                }
-              ],
-              "product": {
                 "__ref": "Product:{\"sku\":\"7700040739\"}"
               }
             },
@@ -3815,6 +3798,23 @@
               ],
               "product": {
                 "__ref": "Product:{\"sku\":\"7700038712\"}"
+              }
+            },
+            {
+              "__typename": "ProductVariation",
+              "label": "ROM Bundle",
+              "value": "ROM Bundle",
+              "type": "edition",
+              "attributes": [
+                {
+                  "__typename": "ProductVariationAttribute",
+                  "label": "ROM Bundle",
+                  "type": "edition",
+                  "value": "ROM Bundle"
+                }
+              ],
+              "product": {
+                "__ref": "Product:{\"sku\":\"7700038823\"}"
               }
             }
           ],
@@ -3946,44 +3946,6 @@
             "label": "Juegos"
           }
         },
-        "Product:{\"sku\":\"7700038823\"}": {
-          "__typename": "Product",
-          "compatibility": null,
-          "nsuid": "70070000038823",
-          "name": "Call of Duty®: Modern Warfare® 4 - Edición Estándar",
-          "urlKey": "call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2",
-          "upgradeDescription": null,
-          "isSalableQty": true,
-          "isUpgrade": false,
-          "locale": "es_CO",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch 2",
-            "code": "NINTENDO_SWITCH_2"
-          },
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "COP",
-            "discounted": false,
-            "regularPrice": 339900,
-            "finalPrice": 339900,
-            "pricePerUnit": null
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70070000038823/e8ad473f084ee76207c2bd574593e32ecd95ca05a792f23941952f1a0dcd5569"
-          },
-          "size": null,
-          "soldOutPermanent": null,
-          "sku": "7700038823",
-          "url({\"relative\":true})": "/es-co/store/products/call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2/",
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [],
-            "waysToPlay": []
-          }
-        },
         "Product:{\"sku\":\"7700040739\"}": {
           "__typename": "Product",
           "compatibility": null,
@@ -4040,9 +4002,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "COP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 466900,
-            "finalPrice": 466900,
+            "finalPrice": 350175,
             "pricePerUnit": null
           },
           "productImage": {
@@ -4053,6 +4015,44 @@
           "soldOutPermanent": null,
           "sku": "7700038712",
           "url({\"relative\":true})": "/es-co/store/products/call-of-duty-modern-warfare-4-vault-edition-switch-2/",
+          "tags": {
+            "__typename": "Tags",
+            "features": [],
+            "genres": [],
+            "waysToPlay": []
+          }
+        },
+        "Product:{\"sku\":\"7700038823\"}": {
+          "__typename": "Product",
+          "compatibility": null,
+          "nsuid": "70070000038823",
+          "name": "Call of Duty®: Modern Warfare® 4 - Edición Estándar",
+          "urlKey": "call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2",
+          "upgradeDescription": null,
+          "isSalableQty": true,
+          "isUpgrade": false,
+          "locale": "es_CO",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "COP",
+            "discounted": true,
+            "regularPrice": 339900,
+            "finalPrice": 237930,
+            "pricePerUnit": null
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70070000038823/e8ad473f084ee76207c2bd574593e32ecd95ca05a792f23941952f1a0dcd5569"
+          },
+          "size": null,
+          "soldOutPermanent": null,
+          "sku": "7700038823",
+          "url({\"relative\":true})": "/es-co/store/products/call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2/",
           "tags": {
             "__typename": "Tags",
             "features": [],
@@ -4127,7 +4127,7 @@
   "query": {
     "slug": "call-of-duty-switch-2"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

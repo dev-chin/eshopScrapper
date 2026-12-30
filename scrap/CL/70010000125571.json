@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -2611,7 +2611,7 @@
             "@type": "Offer",
             "url": "/es-cl/store/products/such-a-guy-switch/",
             "priceCurrency": "CLP",
-            "price": "19299.00",
+            "price": "15439.00",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2769,9 +2769,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "CLP",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 19299,
-            "finalPrice": 19299,
+            "finalPrice": 15439,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2843,8 +2843,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000125571&v_loggedin=false&v_currency=CLP&v_price=19299.00&v_country=CL",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000125571&v_loggedin=false&v_currency=CLP&v_price=15439.00&v_country=CL",
+            "discountPriceEnd": "2027-01-09T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3097,7 +3097,7 @@
   "query": {
     "slug": "such-a-guy-switch"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

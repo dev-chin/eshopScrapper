@@ -146,18 +146,29 @@
               "url": "/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
               "icon": null,
               "image": {
-                "url": "http://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
-                "tags": [],
+                "url": "http://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+                "tags": [
+                  "70010000130792",
+                  "70010000130792-C"
+                ],
                 "type": "upload",
-                "bytes": 960941,
+                "bytes": 802243,
                 "width": 1920,
                 "format": "jpg",
                 "height": 1080,
-                "version": 1788887970,
+                "version": 1795462901,
                 "metadata": {},
-                "public_id": "ncom/en_US/merchandising/feature-banner/2026/Zelda 40th Anniversary/Ocarina_of_Time",
-                "created_at": "2026-09-08T17:19:30Z",
-                "secure_url": "https://assets.nintendo.com/image/upload/v1788887970/ncom/en_US/merchandising/feature-banner/2026/Zelda%2040th%20Anniversary/Ocarina_of_Time.jpg",
+                "context": {
+                  "custom": {
+                    "en-CA:70010000130792": "1",
+                    "en-CA:70010000130792-C": "1",
+                    "en-US:70010000130792": "1",
+                    "en-US:70010000130792-C": "1"
+                  }
+                },
+                "public_id": "store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+                "created_at": "2026-11-23T19:41:41Z",
+                "secure_url": "https://assets.nintendo.com/image/upload/v1795462901/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
                 "resource_type": "image"
               },
               "hideOn": null,
@@ -1174,26 +1185,6 @@
                   "hideOnLocale": false,
                   "characterColor": "#484848",
                   "background": null
-                },
-                {
-                  "__contentType": "menuItem",
-                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
-                  "label": "My Mario",
-                  "caption": "",
-                  "url": "/my-mario/",
-                  "icon": {
-                    "__contentType": "icon",
-                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
-                    "id": "MyMarioLogoIcon"
-                  },
-                  "image": null,
-                  "hideOn": null,
-                  "subItems": [],
-                  "activeMatch": "",
-                  "id": null,
-                  "hideOnLocale": true,
-                  "characterColor": null,
-                  "background": null
                 }
               ],
               "activeMatch": "",
@@ -1452,6 +1443,66 @@
                   },
                   "image": null,
                   "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "5qlcQTGuWVO9IlkgqTRBei",
+                  "label": "My Mario",
+                  "caption": "",
+                  "url": "/store/merchandise/my-mario-products/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "nyEH0EPa3f2s44ytAIT7y",
+                    "id": "MyMarioLogoIcon"
+                  },
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1ZADEc8Fu4p5BuJzAHazjm",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Mobile",
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": true,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "1Onn8q8W2PPe8KT2dYgzpG",
+                  "label": "",
+                  "caption": "",
+                  "url": "/store/holiday-gifts/",
+                  "icon": {
+                    "__contentType": "icon",
+                    "__entryId": "3Waz7zSwto3PGdrzKVoyl7",
+                    "id": "SnowflakeIcon"
+                  },
+                  "image": null,
+                  "hideOn": "Desktop",
                   "subItems": [],
                   "activeMatch": "",
                   "id": null,
@@ -1718,7 +1769,7 @@
             {
               "__contentType": "menuItem",
               "__entryId": "Rq5tKcZCeWvs1lREiXcV8",
-              "label": "Sobre a Nintendo  (en inglés)",
+              "label": "Sobre a Nintendo  (em inglês)",
               "caption": "",
               "url": "/about/",
               "icon": null,
@@ -1776,10 +1827,26 @@
               "subItems": [
                 {
                   "__contentType": "menuItem",
-                  "__entryId": "2sVJPtataio37KjnrbS4SL",
-                  "label": "Jogos",
+                  "__entryId": "4DaPrguKbquhuDkk2SK32r",
+                  "label": "Jogos do Nintendo Switch 2",
                   "caption": "",
-                  "url": "/store/games/",
+                  "url": "/store/games/nintendo-switch-2-games/",
+                  "icon": null,
+                  "image": null,
+                  "hideOn": null,
+                  "subItems": [],
+                  "activeMatch": "",
+                  "id": null,
+                  "hideOnLocale": false,
+                  "characterColor": null,
+                  "background": null
+                },
+                {
+                  "__contentType": "menuItem",
+                  "__entryId": "2sVJPtataio37KjnrbS4SL",
+                  "label": "Jogos do Nintendo Switch",
+                  "caption": "",
+                  "url": "/store/games/nintendo-switch-games/",
                   "icon": null,
                   "image": null,
                   "hideOn": null,
@@ -2460,7 +2527,7 @@
           "/switch/choose-your-joy-con-color"
         ]
       },
-      "w9303Feature": true,
+      "w9876Feature": false,
       "meta": {
         "title": " Wrap House Simulator para Nintendo Switch - Site Oficial da Nintendo para Brasil",
         "description": "Compre  Wrap House Simulator para Nintendo Switch na Nintendo Store. Confira detalhes do jogo, edições e disponibilidade.",
@@ -2525,7 +2592,7 @@
         }
       ],
       "openGraph": {
-        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/feb43ff0839f0fc275dce0b53bf4b5967548f76436d5cec074f11acacecdf72d"
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/feb43ff0839f0fc275dce0b53bf4b5967548f76436d5cec074f11acacecdf72d"
       },
       "linkedData": [
         {
@@ -2540,7 +2607,7 @@
             "@type": "Offer",
             "url": "/pt-br/store/products/wrap-house-simulator-switch/",
             "priceCurrency": "BRL",
-            "price": "51.20",
+            "price": "43.52",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2569,7 +2636,7 @@
             "maxValue": null,
             "unitText": "players"
           },
-          "contentRating": "Livre",
+          "contentRating": "Não recomendado para menores de doze anos",
           "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128999/feb43ff0839f0fc275dce0b53bf4b5967548f76436d5cec074f11acacecdf72d",
           "publisher": {
             "@type": "Organization",
@@ -2581,64 +2648,64 @@
             "@type": "ImageObject",
             "name": " Wrap House Simulator gallery item 0",
             "description": " Wrap House Simulator gallery item 0",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/feb43ff0839f0fc275dce0b53bf4b5967548f76436d5cec074f11acacecdf72d",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/feb43ff0839f0fc275dce0b53bf4b5967548f76436d5cec074f11acacecdf72d",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/feb43ff0839f0fc275dce0b53bf4b5967548f76436d5cec074f11acacecdf72d",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/feb43ff0839f0fc275dce0b53bf4b5967548f76436d5cec074f11acacecdf72d",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "VideoObject",
             "name": " Wrap House Simulator gallery item 1",
             "description": " Wrap House Simulator gallery item 1",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0//store/software/switch/70010000128999/Video/fae22909ae595e2312daf5cc0a5411f165aac9d6f97b7c06e3fdda2cc04d9df6",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0//store/software/switch/70010000128999/Video/fae22909ae595e2312daf5cc0a5411f165aac9d6f97b7c06e3fdda2cc04d9df6",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000128999/Video/fae22909ae595e2312daf5cc0a5411f165aac9d6f97b7c06e3fdda2cc04d9df6",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//store/software/switch/70010000128999/Video/fae22909ae595e2312daf5cc0a5411f165aac9d6f97b7c06e3fdda2cc04d9df6",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": " Wrap House Simulator gallery item 2",
             "description": " Wrap House Simulator gallery item 2",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/39f141eceba304cf2d0cea658a11d021a96ce6dbdeffc43e65ccc578ed9ab5b3",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/39f141eceba304cf2d0cea658a11d021a96ce6dbdeffc43e65ccc578ed9ab5b3",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/39f141eceba304cf2d0cea658a11d021a96ce6dbdeffc43e65ccc578ed9ab5b3",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/39f141eceba304cf2d0cea658a11d021a96ce6dbdeffc43e65ccc578ed9ab5b3",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": " Wrap House Simulator gallery item 3",
             "description": " Wrap House Simulator gallery item 3",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/01c262a134fc1d6f4d8823c2a4a23bac78d576c2c382e6bf5585438ffac0f508",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/01c262a134fc1d6f4d8823c2a4a23bac78d576c2c382e6bf5585438ffac0f508",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/01c262a134fc1d6f4d8823c2a4a23bac78d576c2c382e6bf5585438ffac0f508",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/01c262a134fc1d6f4d8823c2a4a23bac78d576c2c382e6bf5585438ffac0f508",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": " Wrap House Simulator gallery item 4",
             "description": " Wrap House Simulator gallery item 4",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/64e5dd83bc3bfbc0a6dd84719494218b40316639d24f80ceda4179bb8321118e",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/64e5dd83bc3bfbc0a6dd84719494218b40316639d24f80ceda4179bb8321118e",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/64e5dd83bc3bfbc0a6dd84719494218b40316639d24f80ceda4179bb8321118e",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/64e5dd83bc3bfbc0a6dd84719494218b40316639d24f80ceda4179bb8321118e",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": " Wrap House Simulator gallery item 5",
             "description": " Wrap House Simulator gallery item 5",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/452af3fa1e2204d590d173af24a45c4df9358b2e33de2ae0cad7a1844ac09454",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/452af3fa1e2204d590d173af24a45c4df9358b2e33de2ae0cad7a1844ac09454",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/452af3fa1e2204d590d173af24a45c4df9358b2e33de2ae0cad7a1844ac09454",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/452af3fa1e2204d590d173af24a45c4df9358b2e33de2ae0cad7a1844ac09454",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": " Wrap House Simulator gallery item 6",
             "description": " Wrap House Simulator gallery item 6",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/f31fd822c8b00d28ab9c6a3b3b34d95e8a308405bebb78b18d1dc9bb171d1262",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/f31fd822c8b00d28ab9c6a3b3b34d95e8a308405bebb78b18d1dc9bb171d1262",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/f31fd822c8b00d28ab9c6a3b3b34d95e8a308405bebb78b18d1dc9bb171d1262",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/f31fd822c8b00d28ab9c6a3b3b34d95e8a308405bebb78b18d1dc9bb171d1262",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           },
           {
             "@type": "ImageObject",
             "name": " Wrap House Simulator gallery item 7",
             "description": " Wrap House Simulator gallery item 7",
-            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/56aabcdf6a648ba336f5ca0de8bb5f0c10a7dc46ab25a1541f63274ec9422946",
-            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128999/56aabcdf6a648ba336f5ca0de8bb5f0c10a7dc46ab25a1541f63274ec9422946",
+            "contentUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/56aabcdf6a648ba336f5ca0de8bb5f0c10a7dc46ab25a1541f63274ec9422946",
+            "thumbnailUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0/store/software/switch/70010000128999/56aabcdf6a648ba336f5ca0de8bb5f0c10a7dc46ab25a1541f63274ec9422946",
             "uploadDate": "2026-10-09T00:00:00.000Z"
           }
         ],
@@ -2706,9 +2773,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 51.2,
-            "finalPrice": 51.2,
+            "finalPrice": 43.52,
             "pricePerUnit": null
           },
           "productImage": {
@@ -2740,10 +2807,11 @@
             ],
             "waysToPlay": []
           },
+          "accessibilityTags": null,
           "applicationId": "0100b77028c78000",
           "appStoreUrl": null,
           "availability": [
-            "Em breve"
+            "Já disponivel"
           ],
           "baseSoftware": [],
           "categories": [
@@ -2758,7 +2826,7 @@
             }
           ],
           "capacity": null,
-          "containsBattery": null,
+          "containsEmbeddedBattery": false,
           "crossSellProducts": null,
           "countryOfOrigin": null,
           "demoNsuid": null,
@@ -2772,10 +2840,10 @@
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
             "isPreorderable": false,
-            "isPurchasable": false,
-            "goldPoints": null,
-            "purchaseUrl": null,
-            "discountPriceEnd": null
+            "isPurchasable": true,
+            "goldPoints": 0,
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000128999&v_loggedin=false&v_currency=BRL&v_price=43.52&v_country=BR",
+            "discountPriceEnd": "2027-01-05T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -2878,9 +2946,13 @@
           ],
           "voucherNsuid": null,
           "backgroundColor": "271610",
-          "contentDescriptors": [],
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            }
+          ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"iUuAOjCUcLd4OIchPuRmz\",\"locale\":\"pt_BR\"}"
+            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
           },
           "headline": null,
           "id": "70010000128999",
@@ -2987,15 +3059,22 @@
             "label": "Jogos"
           }
         },
-        "ContentRating:{\"id\":\"iUuAOjCUcLd4OIchPuRmz\",\"locale\":\"pt_BR\"}": {
-          "__typename": "ContentRating",
-          "id": "iUuAOjCUcLd4OIchPuRmz",
+        "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "53jUD584Tx7hI4qBCCzqLI",
           "locale": "pt_BR",
-          "code": "livre",
-          "label": "Livre",
+          "label": "Violência",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentRating",
+          "id": "42AaRtWfQWuYEkAjYIf4ZG",
+          "locale": "pt_BR",
+          "code": "e12",
+          "label": "Não recomendado para menores de doze anos",
           "requiresAgeGate": false,
           "system": "CLASSIND",
-          "order": 0,
+          "order": 12,
           "highestRating": null
         },
         "ROOT_QUERY": {
@@ -3012,7 +3091,7 @@
   "query": {
     "slug": "wrap-house-simulator-switch"
   },
-  "buildId": "Fe4Jjdjck2zFQNntuq1z6",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,

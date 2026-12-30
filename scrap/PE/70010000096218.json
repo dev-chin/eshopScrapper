@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -2607,7 +2607,7 @@
             "@type": "Offer",
             "url": "/es-pe/store/products/wilmot-works-it-out-switch/",
             "priceCurrency": "PEN",
-            "price": "39.99",
+            "price": "19.99",
             "seller": {
               "@type": "Organization",
               "@id": "https://www.nintendo.com/us#organization",
@@ -2749,328 +2749,6 @@
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
         },
-        "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_PE\"}": {
-          "__typename": "ContentRating",
-          "id": "3PUsVpTIBTxVxmzL362ZkB",
-          "locale": "es_PE",
-          "code": "e",
-          "label": "Todos",
-          "requiresAgeGate": false,
-          "system": "ESRB",
-          "order": 6,
-          "highestRating": null
-        },
-        "Product:{\"sku\":\"7100021831\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_PE\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": "2027-01-11T07:59:59Z",
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_PE",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Wreckin' Ball Adventure",
-          "nsuid": "70010000021831",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "PEN",
-            "discounted": true,
-            "regularPrice": 17.14,
-            "finalPrice": 7.49,
-            "pricePerUnit": null,
-            "percentOff": 56.3,
-            "amountOff": 9.65
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000021831/b7eba5d593c78e42810709aa201629cb3ebbf82db97971cd8c01cf49a09ea210",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/4b91b32e0d124a50a455badba3e13d31_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2026-12-04T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100021831",
-          "softwarePublisher": "No Gravity Games",
-          "softwareDeveloper": "Don't Bite Devs",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "TIME_ATTACK",
-                "label": "Rompe récords de tiempo"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Acción"
-              },
-              {
-                "__typename": "Tag",
-                "code": "PUZZLE",
-                "label": "Rompecabezas"
-              }
-            ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "SHARING",
-                "label": "Juntos en una consola"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Partidas en grupo"
-              }
-            ]
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "wreckin-ball-adventure-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000021831/Video/73d8b230462f967a01183a2a4a0222b94709d2884fb2a8354ac4617474de0fd8",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021831/f4c0db2d303657a4660dc1d0bf9143b353e23b6e46b90d5cd8ad2d858d5991b6",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021831/9ae9c8363858661a00ecb2c8b25c885d51ccc3c74731908cc48968616f0337c3",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021831/e19b7cd4faaa2b859e75229024b57ed4213a3422a22c5ce3758aa5f903b3d755",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021831/cba8ad61d3274d8809a60b8ec10c7288c6b7d96a6bb87fc956205d300804b3b1",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021831/1b051e61c85d89979f9eff6ff430023ace628a62a35591625c86932d280201c4",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000021831/17ee398fac27a8c6fdc3c36619d08560ac97928550cebfe72998ca0921985a04",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
-        "ContentDescriptor:{\"id\":\"48NMszDk1XdHSyTR5xenri\",\"locale\":\"es_PE\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "48NMszDk1XdHSyTR5xenri",
-          "locale": "es_PE",
-          "label": "Violencia moderada de fantasía",
-          "type": "CONTENT_DESCRIPTOR"
-        },
-        "Product:{\"sku\":\"7100028508\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Disponible ya"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"48NMszDk1XdHSyTR5xenri\",\"locale\":\"es_PE\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_PE\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "es_PE",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "Genetic Disaster",
-          "nsuid": "70010000028508",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "PEN",
-            "discounted": false,
-            "regularPrice": 53.94,
-            "finalPrice": 53.94,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000028508/76bc91d3c6a64672c960787aa3cdca09666a92d150df1905ef97874da4c15ffc",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/1e088f48fedb43bab7ca370fc3e6ef48_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2022-11-03T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100028508",
-          "softwarePublisher": "Drageus Games",
-          "softwareDeveloper": null,
-          "tags": {
-            "__typename": "Tags",
-            "features": [],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Acción"
-              },
-              {
-                "__typename": "Tag",
-                "code": "SHOOTING",
-                "label": "Disparos"
-              }
-            ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "SHARING",
-                "label": "Juntos en una consola"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Partidas en grupo"
-              }
-            ]
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Juegos"
-          },
-          "urlKey": "genetic-disaster-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000028508/Video/95014ea596b4e7ba85ef237aef93e2592d56840ff825e18ca2fb0cb61b4689a3",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000028508/438421d2396f96ebd90e6f85dfbefb9cd36b7b75597061f871886c93723d9952",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000028508/3011e511c1dd7f7c311f4ffa5fd43f0f89e6f5eaaa473352607902126c5aba09",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000028508/20cf0325393ee415a243f4c98cb68ff8d10a4151f403d6951f309acf5017830b",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000028508/34c1d11499137a53388100619a75a6d3eac258a4982070a4d313b2ed8b209a2d",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000028508/64cf9a9e317a064907ed80cdf01d4aaa53746599dd1bca5d76e5d7343fc3dba1",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000028508/08254ee45b19470aa655cf790275f4a98f0da6ae74f1bfe53323eadf25cb154e",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "Product:{\"sku\":\"7100096218\"}": {
           "__typename": "Product",
           "compatibility": {
@@ -3095,9 +2773,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "PEN",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 39.99,
-            "finalPrice": 39.99,
+            "finalPrice": 19.99,
             "pricePerUnit": null
           },
           "productImage": {
@@ -3148,14 +2826,7 @@
           ],
           "capacity": null,
           "containsEmbeddedBattery": false,
-          "crossSellProducts": [
-            {
-              "__ref": "Product:{\"sku\":\"7100021831\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100028508\"}"
-            }
-          ],
+          "crossSellProducts": [],
           "countryOfOrigin": null,
           "demoNsuid": null,
           "description({\"html\":true})": "<p>Encarnas a Wilmot, a quien le gusta relajarse después de ordenar un almacén ordenando piezas de rompecabezas. El rompecabezas de ayer era una serpiente con sombrero, pero el de hoy parece que podría ser un pulpo... ¿O será una hamburguesa?<br><br>Una vez completado, tú decides dónde colgarlo. ¡Luego, el cartero te entregará un rompecabezas nuevo! Uy, este tiene unas cuantas piezas extras. ¡Espero que no haya habido un error en el servicio de envío de rompecabezas!<br><br>Completa una serie de rompecabezas para desbloquear nuevas opciones de personalización para tu casa, como colores, papel tapiz, estanterías y gatos. ¡Esta casa parecerá un hogar en un abrir y cerrar de ojos!<br><br>Características<br>-Arma más de 60 rompecabezas originales de Richard Hogg (Hohokum, Flock)<br>-Desbloquea nuevas habitaciones y elementos de personalización para decorar<br>-Una suave banda sonora electrónica con toques de jazz para escuchar mientras meditas y armas, obra de la compositora y artista sonora Eli Rainsberry (Wilmot's Warehouse)<br>-Secuela del aclamado juego de organización Wilmot's Warehouse</p>",
@@ -3170,8 +2841,8 @@
             "isPreorderable": false,
             "isPurchasable": true,
             "goldPoints": 0,
-            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000096218&v_loggedin=false&v_currency=PEN&v_price=39.99&v_country=PE",
-            "discountPriceEnd": null
+            "purchaseUrl": "https://ec.nintendo.com/title_purchase_confirm?title=70010000096218&v_loggedin=false&v_currency=PEN&v_price=19.99&v_country=PE",
+            "discountPriceEnd": "2027-01-04T07:59:59Z"
           },
           "exclusive": null,
           "facets": {
@@ -3377,6 +3048,17 @@
             "code": "GAMES",
             "label": "Juegos"
           }
+        },
+        "ContentRating:{\"id\":\"3PUsVpTIBTxVxmzL362ZkB\",\"locale\":\"es_PE\"}": {
+          "__typename": "ContentRating",
+          "id": "3PUsVpTIBTxVxmzL362ZkB",
+          "locale": "es_PE",
+          "code": "e",
+          "label": "Todos",
+          "requiresAgeGate": false,
+          "system": "ESRB",
+          "order": 6,
+          "highestRating": null
         },
         "ROOT_QUERY": {
           "__typename": "Query",
