@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -2780,7 +2780,68 @@
             "genres": [],
             "waysToPlay": []
           },
-          "accessibilityTags": null,
+          "accessibilityTags": [
+            {
+              "__typename": "AccessibilityTag",
+              "code": "MULTIPLE_VOLUME_CONTROLS",
+              "label": "Vários controles de volume"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "STEREO_SOUND",
+              "label": "Som estéreo"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "DIFFICULTY_LEVELS",
+              "label": "Níveis de dificuldade"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "SAVE_ANYTIME",
+              "label": "Salvar a qualquer momento"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITH_MOUSE_ONLY",
+              "label": "Pode ser jogado apenas com mouse"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITH_TOUCH_ONLY",
+              "label": "Pode ser jogado apenas com controles de toque"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_BUTTON_HOLDS",
+              "label": "Pode ser jogado sem necessidade de manter botões pressionados"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_MOTION_CONTROLS",
+              "label": "Pode ser jogado sem controles de movimento"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_RAPID_BUTTON_PRESSES",
+              "label": "Pode ser jogado sem necessidade de pressionar botões rapidamente"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "PLAYABLE_WITHOUT_TOUCH_CONTROLS",
+              "label": "Pode ser jogado sem controles de toque"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "CAMERA_COMFORT",
+              "label": "Conforto da câmera"
+            },
+            {
+              "__typename": "AccessibilityTag",
+              "code": "LARGE_AND_CLEAR_SUBTITLES",
+              "label": "Legendas grandes e legíveis"
+            }
+          ],
           "applicationId": "01001b9025e48000",
           "appStoreUrl": null,
           "availability": [
@@ -3143,7 +3204,7 @@
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70050000086940/4086752a2afddb8ddbcec23fa10dc150010cf92cc2e3d9ce38005e866318484a"
+            "publicId": "store/software/switch2/70050000086940/e0b2308e37707b0fbeafbaeb038cf5b3fc7f350316cd1bed3e52730f2e6870d2"
           },
           "size": null,
           "soldOutPermanent": null,
