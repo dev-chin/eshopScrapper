@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -2725,6 +2725,11 @@
         }
       ],
       "initialApolloState": {
+        "Category:games": {
+          "__typename": "Category",
+          "id": "games",
+          "name": "Games"
+        },
         "Category:nintendo_switch": {
           "__typename": "Category",
           "id": "nintendo_switch",
@@ -2734,11 +2739,6 @@
           "__typename": "Category",
           "id": "nintendo_3ds_family",
           "name": "Nintendo 3DS Family"
-        },
-        "Category:games": {
-          "__typename": "Category",
-          "id": "games",
-          "name": "Games"
         },
         "Product:{\"sku\":\"7100142257\"}": {
           "__typename": "Product",
@@ -2795,13 +2795,13 @@
           "baseSoftware": [],
           "categories": [
             {
+              "__ref": "Category:games"
+            },
+            {
               "__ref": "Category:nintendo_switch"
             },
             {
               "__ref": "Category:nintendo_3ds_family"
-            },
-            {
-              "__ref": "Category:games"
             }
           ],
           "capacity": null,
@@ -2888,13 +2888,13 @@
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": "538968064",
-                "totalRomSize": "593494016",
+                "totalRomSize": "693108736",
                 "platform": "HAC"
               },
               {
                 "__typename": "RomSize",
                 "estimatedRomSize": null,
-                "totalRomSize": "593494016",
+                "totalRomSize": "693108736",
                 "platform": "BEE"
               }
             ]

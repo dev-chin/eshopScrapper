@@ -2475,7 +2475,7 @@
             },
             {
               "__contentType": "moduleRichText",
-              "__entryId": "7Jgq9B2KMK4myI5CjpbUG6",
+              "__entryId": "3YVISk8XezYDkd7UI5hy3q",
               "richText": null
             }
           ],
@@ -2825,7 +2825,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -2848,12 +2848,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 284.9,
-            "finalPrice": 284.9,
+            "finalPrice": 42.73,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 85,
+            "amountOff": 242.17
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -2986,7 +2986,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3009,12 +3009,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 284.9,
-            "finalPrice": 284.9,
+            "finalPrice": 256.41,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 10,
+            "amountOff": 28.49
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -3155,7 +3155,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3178,12 +3178,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 199.5,
-            "finalPrice": 199.5,
+            "finalPrice": 139.65,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 30,
+            "amountOff": 59.85
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -3306,7 +3306,7 @@
           "label": "Linguagem Imprópria",
           "type": "CONTENT_DESCRIPTOR"
         },
-        "Product:{\"sku\":\"7100106034\"}": {
+        "Product:{\"sku\":\"7100098734\"}": {
           "__typename": "Product",
           "availability": [
             "Já disponivel"
@@ -3330,7 +3330,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-09T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3341,34 +3341,34 @@
           "locale": "pt_BR",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Trails in the Sky 1st Chapter: Nintendo Switch™ 2 Edition",
-          "nsuid": "70010000106034",
+          "name": "Trails in the Sky 1st Chapter",
+          "nsuid": "70010000098734",
           "platform": {
             "__typename": "Platform",
-            "label": "Nintendo Switch 2",
-            "code": "NINTENDO_SWITCH_2"
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
           },
           "platinumPoints": null,
           "prePurchase": null,
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 304.9,
-            "finalPrice": 304.9,
+            "discounted": true,
+            "regularPrice": 299.9,
+            "finalPrice": 149.95,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50,
+            "amountOff": 149.95
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000106034/19d6caf3b23ba6cc0a23a57ffb3d7451305d997a243aeb9a8825098003aee815",
+            "publicId": "store/software/switch/70010000098734/e88d63283c907aede15ae6f532f4a3e05ec2dbaa307bccf0b27bd9635b3f0d06",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/dd2e2363f8074da5801b9cf1c113a979_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/b92ee97167aa4e1d884c49f8482c3ab8_1024",
             "resourceType": "image",
             "type": "fetch"
           },
@@ -3380,7 +3380,7 @@
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100106034",
+          "sku": "7100098734",
           "softwarePublisher": "GungHo America",
           "softwareDeveloper": "Nihon Falcom",
           "tags": {
@@ -3426,48 +3426,234 @@
             "code": "GAMES",
             "label": "Jogos"
           },
-          "urlKey": "trails-in-the-sky-1st-chapter-nintendo-switch-2-edition-switch-2",
+          "urlKey": "trails-in-the-sky-1st-chapter-switch",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000106034/ab158b51270c0c50b776f5b7e2f6206a6794946f3141764d6b2da0780697b8a7",
+              "publicId": "store/software/switch/70010000098734/5abde926e2b70279171a5f8fa12df9713305873631f76258888f5c0299dbd32d",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000106034/5abde926e2b70279171a5f8fa12df9713305873631f76258888f5c0299dbd32d",
+              "publicId": "store/software/switch/70010000098734/94eda61a8a7bc1fb9b1b55a687f32fb4d4c817724c821a00d6517bc699df5074",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000106034/d66685ee9945fdf6e84b87955ebbd2175f4ba0df996b87e79f6e2156699a2bf4",
+              "publicId": "store/software/switch/70010000098734/5be01c1815c2f6ea3a8b9de22952619d58ac0937ccdfe73fc97bfa280ce58bac",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "ContentDescriptor:{\"id\":\"6ImeQrxdxQvC5IifpKVgWw\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "6ImeQrxdxQvC5IifpKVgWw",
+          "locale": "pt_BR",
+          "label": "Compras on-line",
+          "type": "INTERACTIVE_ELEMENT"
+        },
+        "ContentDescriptor:{\"id\":\"1WJTj894KB7E1xjZ073OpN\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "1WJTj894KB7E1xjZ073OpN",
+          "locale": "pt_BR",
+          "label": "Interação de usuários",
+          "type": "INTERACTIVE_ELEMENT"
+        },
+        "Product:{\"sku\":\"7100102602\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"6ImeQrxdxQvC5IifpKVgWw\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1WJTj894KB7E1xjZ073OpN\",\"locale\":\"pt_BR\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": "70030000026056",
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": null,
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "Monster Hunter Wilds",
+          "nsuid": "70010000102602",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": false,
+            "regularPrice": 199,
+            "finalPrice": 199,
+            "pricePerUnit": null,
+            "percentOff": 0,
+            "amountOff": 0
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000102602/5cc769a61c646305041e9a10c884ae3c7900e01d6daacb603c50f0667f0bb49a",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000102602/90d2c8d6cd4faf3af5fab5443afd19a06cb64aed05b9f2f23d4400fd5d38dac1",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2026-12-04T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100102602",
+          "softwarePublisher": "CAPCOM",
+          "softwareDeveloper": null,
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_CUSTOMIZE",
+                "label": "Customização de personagem"
+              },
+              {
+                "__typename": "Tag",
+                "code": "SCORE_ATTACK",
+                "label": "Jogue pelo placar mais alto"
+              },
+              {
+                "__typename": "Tag",
+                "code": "TIME_ATTACK",
+                "label": "Jogue pelo tempo mais rápido"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Melhore suas estatísticas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personagens com voz"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ONLINE_RANKING",
+                "label": "Placares online"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Ação"
+              }
+            ],
+            "waysToPlay": [
+              {
+                "__typename": "Tag",
+                "code": "ONLINE_COOP",
+                "label": "Cooperação online"
+              },
+              {
+                "__typename": "Tag",
+                "code": "LOCAL_CONNECTION",
+                "label": "Jogue junto em vários consoles"
+              },
+              {
+                "__typename": "Tag",
+                "code": "FRIEND_MATCHING",
+                "label": "Jogue online com amigos"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CROSS_PLATFORM",
+                "label": "Multiplataforma"
+              }
+            ]
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "monster-hunter-wilds-switch-2",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch2/70010000102602/Video/e46714c75ff008befe16fcc76ff0dd5b4a6f1953343644259e51deb4bb8e73a1",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000102602/1572ee453b3f974417a869e508c1fbf10b25776c3ee28d05087d19467e981d6e",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000106034/94eda61a8a7bc1fb9b1b55a687f32fb4d4c817724c821a00d6517bc699df5074",
+              "publicId": "store/software/switch2/70010000102602/128fb92f79d050f5ac99797f9e1902ca974b15fa59471a27f3a4c81b230f0d13",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000106034/ae7ce6a6d417573b05ddc6f1aabb83ea117c30547eab8468aefc59c15a102fad",
+              "publicId": "store/software/switch2/70010000102602/c00c2147a9a9cae723d01ad82a365702eebd21ca9a273cb6800afb3c5cc4c842",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000106034/5be01c1815c2f6ea3a8b9de22952619d58ac0937ccdfe73fc97bfa280ce58bac",
+              "publicId": "store/software/switch2/70010000102602/393b7d43acae17adf12c693f689a2000d69160b366e7d7b75ab0722fd225ae32",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000106034/ca57994cf968a8fe2038dcea706d4e3df0cd2b3dc9b2aba6b98f2e6a29628266",
+              "publicId": "store/software/switch2/70010000102602/fd052f6fd26da1f2aa550890447db086dc738fcf0c40d11e050e792332394dce",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000102602/68e3f5ca3b4ee6cdb4bc493296d717ede5e338dcbb1e7e40352172518b8ff553",
               "resourceType": "image",
               "type": "upload"
             }
@@ -3494,7 +3680,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3517,12 +3703,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 339.9,
-            "finalPrice": 339.9,
+            "finalPrice": 237.93,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 30,
+            "amountOff": 101.97
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -3673,7 +3859,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -3696,12 +3882,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 339.9,
-            "finalPrice": 339.9,
+            "finalPrice": 220.93,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 35,
+            "amountOff": 118.97
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -3807,180 +3993,11 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100097827\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Já disponivel"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"KkLQrHCCToJZKveG6gCBj\",\"locale\":\"pt_BR\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"78c8Cs44c3ZXpnrvKu1f2t\",\"locale\":\"pt_BR\"}"
-          },
-          "demoNsuid": "70030000023855",
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "pt_BR",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "OCTOPATH TRAVELER 0",
-          "nsuid": "70010000097827",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch 2",
-            "code": "NINTENDO_SWITCH_2"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 284.9,
-            "finalPrice": 284.9,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000097827/456a25e08dc3e0d2209cd1261a804e08d4eb939649df234da36752d874e9a7cb",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/daca702d146345c287654b2fdad1cfe3_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2025-12-04T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100097827",
-          "softwarePublisher": "SQUARE ENIX",
-          "softwareDeveloper": null,
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "CHARACTER_CUSTOMIZE",
-                "label": "Customização de personagem"
-              },
-              {
-                "__typename": "Tag",
-                "code": "GROWTH",
-                "label": "Melhore suas estatísticas"
-              },
-              {
-                "__typename": "Tag",
-                "code": "CHARACTER_VOICE",
-                "label": "Personagens com voz"
-              },
-              {
-                "__typename": "Tag",
-                "code": "PIXEL_ART",
-                "label": "Pixel art"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ROLE_PLAYING",
-                "label": "RPG"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Jogos"
-          },
-          "urlKey": "octopath-traveler-0-switch-2",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000097827/Video/21293c0c7bc060466fc16e23082cf7897e55fc385e9c8a7bc039c73f0141ce98",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000097827/404c9b0284192378210b8fda16ac1eaf01ef6c4d0466260b1b843c96ee378673",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000097827/5d3a4db282c6de71edd6c97ccd69bc38d87f1d681d6dfb988268a4b4d9430f66",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000097827/ed2265cb3e38bdc632f3c516775e8825181435e77cff462959a9aa87e97eb77e",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000097827/76b4455f90c641db7172f6b97f1369a6343dba048d370628054afd2797fb3a18",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000097827/d76f5c2f2a22f30f64c221425f9c79ed5ff77af2132b725e8c002f857de9fd86",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000097827/2cbe7394dea9a52f250d6d9f17a8ff19469a6f8e744b063aca7ef2ef613e27ec",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "ContentDescriptor:{\"id\":\"6CWbgf23u8XC8kWN5nh71W\",\"locale\":\"pt_BR\"}": {
           "__typename": "ContentDescriptor",
           "id": "6CWbgf23u8XC8kWN5nh71W",
           "locale": "pt_BR",
           "label": "Usuários Interagem",
-          "type": "INTERACTIVE_ELEMENT"
-        },
-        "ContentDescriptor:{\"id\":\"6ImeQrxdxQvC5IifpKVgWw\",\"locale\":\"pt_BR\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "6ImeQrxdxQvC5IifpKVgWw",
-          "locale": "pt_BR",
-          "label": "Compras on-line",
           "type": "INTERACTIVE_ELEMENT"
         },
         "Product:{\"sku\":\"7100111577\"}": {
@@ -4010,7 +4027,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4033,12 +4050,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 114.99,
-            "finalPrice": 114.99,
+            "finalPrice": 86.24,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 25,
+            "amountOff": 28.75
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -4153,18 +4170,7 @@
             }
           ]
         },
-        "ContentRating:{\"id\":\"24uuBIBLmgMf3GWO9Ezg7W\",\"locale\":\"pt_BR\"}": {
-          "__typename": "ContentRating",
-          "id": "24uuBIBLmgMf3GWO9Ezg7W",
-          "locale": "pt_BR",
-          "code": "e10",
-          "label": "Não recomendado para menores de dez anos",
-          "requiresAgeGate": false,
-          "system": "CLASSIND",
-          "order": 10,
-          "highestRating": null
-        },
-        "Product:{\"sku\":\"7100118131\"}": {
+        "Product:{\"sku\":\"7100097827\"}": {
           "__typename": "Product",
           "availability": [
             "Já disponivel"
@@ -4173,16 +4179,22 @@
           "contentDescriptors": [
             {
               "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"KkLQrHCCToJZKveG6gCBj\",\"locale\":\"pt_BR\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"24uuBIBLmgMf3GWO9Ezg7W\",\"locale\":\"pt_BR\"}"
+            "__ref": "ContentRating:{\"id\":\"78c8Cs44c3ZXpnrvKu1f2t\",\"locale\":\"pt_BR\"}"
           },
-          "demoNsuid": null,
+          "demoNsuid": "70030000023855",
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4193,8 +4205,8 @@
           "locale": "pt_BR",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
-          "nsuid": "70010000118131",
+          "name": "OCTOPATH TRAVELER 0",
+          "nsuid": "70010000097827",
           "platform": {
             "__typename": "Platform",
             "label": "Nintendo Switch 2",
@@ -4205,43 +4217,43 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 229.9,
-            "finalPrice": 229.9,
+            "discounted": true,
+            "regularPrice": 284.9,
+            "finalPrice": 142.45,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50,
+            "amountOff": 142.45
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000118131/31bceb61cb4b842e8f8841b2779b1ffd0452b1895c14c6ff0ca19947deac5b45",
+            "publicId": "store/software/switch2/70010000097827/456a25e08dc3e0d2209cd1261a804e08d4eb939649df234da36752d874e9a7cb",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000118131/a3c0f79686e4499dca6c197721cb1b5d31fdb27e81c859820a64dd13a2df26e7",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/daca702d146345c287654b2fdad1cfe3_1024",
             "resourceType": "image",
-            "type": "upload"
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2026-10-08T00:00:00.000Z",
+          "releaseDate": "2025-12-04T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100118131",
+          "sku": "7100097827",
           "softwarePublisher": "SQUARE ENIX",
-          "softwareDeveloper": "SQUARE ENIX",
+          "softwareDeveloper": null,
           "tags": {
             "__typename": "Tags",
             "features": [
               {
                 "__typename": "Tag",
-                "code": "DIFFICULTY_LEVEL",
-                "label": "Escolha a dificuldade"
+                "code": "CHARACTER_CUSTOMIZE",
+                "label": "Customização de personagem"
               },
               {
                 "__typename": "Tag",
@@ -4252,14 +4264,14 @@
                 "__typename": "Tag",
                 "code": "CHARACTER_VOICE",
                 "label": "Personagens com voz"
+              },
+              {
+                "__typename": "Tag",
+                "code": "PIXEL_ART",
+                "label": "Pixel art"
               }
             ],
             "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Ação"
-              },
               {
                 "__typename": "Tag",
                 "code": "ROLE_PLAYING",
@@ -4273,42 +4285,48 @@
             "code": "GAMES",
             "label": "Jogos"
           },
-          "urlKey": "kingdom-hearts-hd-1-5-plus-2-5-remix-switch-2",
+          "urlKey": "octopath-traveler-0-switch-2",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000118131/5adfaea737c32d19d11a6fea3628df1055869f73b57d558a01411cbad8d0d928",
+              "publicId": "/store/software/switch2/70010000097827/Video/21293c0c7bc060466fc16e23082cf7897e55fc385e9c8a7bc039c73f0141ce98",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000097827/404c9b0284192378210b8fda16ac1eaf01ef6c4d0466260b1b843c96ee378673",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000118131/21afde686bbc06fdf844ee46d5ffe437ef76349218a88b5332368eb938f8c02c",
+              "publicId": "store/software/switch2/70010000097827/5d3a4db282c6de71edd6c97ccd69bc38d87f1d681d6dfb988268a4b4d9430f66",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000118131/122a99cd2863c9e295f9cb185347d80656f546204fe1ec02dca9d4ae3da59cac",
+              "publicId": "store/software/switch2/70010000097827/ed2265cb3e38bdc632f3c516775e8825181435e77cff462959a9aa87e97eb77e",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000118131/040435119f2ff56028cece053a201415832464535d632e68589b9084cca5ccd6",
+              "publicId": "store/software/switch2/70010000097827/76b4455f90c641db7172f6b97f1369a6343dba048d370628054afd2797fb3a18",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000118131/b1156f405c734e4f91f49373b3cfb4105f3fc6341b7c472cf752a58e3306b10b",
+              "publicId": "store/software/switch2/70010000097827/d76f5c2f2a22f30f64c221425f9c79ed5ff77af2132b725e8c002f857de9fd86",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000118131/202cca368e437ae43783358007202665af60e7fb405c43e2d336e64e9339c166",
+              "publicId": "store/software/switch2/70010000097827/2cbe7394dea9a52f250d6d9f17a8ff19469a6f8e744b063aca7ef2ef613e27ec",
               "resourceType": "image",
               "type": "upload"
             }
@@ -4497,6 +4515,167 @@
             }
           ]
         },
+        "ContentRating:{\"id\":\"24uuBIBLmgMf3GWO9Ezg7W\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentRating",
+          "id": "24uuBIBLmgMf3GWO9Ezg7W",
+          "locale": "pt_BR",
+          "code": "e10",
+          "label": "Não recomendado para menores de dez anos",
+          "requiresAgeGate": false,
+          "system": "CLASSIND",
+          "order": 10,
+          "highestRating": null
+        },
+        "Product:{\"sku\":\"7100118131\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"24uuBIBLmgMf3GWO9Ezg7W\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+          "nsuid": "70010000118131",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": true,
+            "regularPrice": 229.9,
+            "finalPrice": 137.94,
+            "pricePerUnit": null,
+            "percentOff": 40,
+            "amountOff": 91.96
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000118131/31bceb61cb4b842e8f8841b2779b1ffd0452b1895c14c6ff0ca19947deac5b45",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000118131/a3c0f79686e4499dca6c197721cb1b5d31fdb27e81c859820a64dd13a2df26e7",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2026-10-08T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100118131",
+          "softwarePublisher": "SQUARE ENIX",
+          "softwareDeveloper": "SQUARE ENIX",
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Escolha a dificuldade"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Melhore suas estatísticas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personagens com voz"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Ação"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "RPG"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "kingdom-hearts-hd-1-5-plus-2-5-remix-switch-2",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118131/5adfaea737c32d19d11a6fea3628df1055869f73b57d558a01411cbad8d0d928",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118131/21afde686bbc06fdf844ee46d5ffe437ef76349218a88b5332368eb938f8c02c",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118131/122a99cd2863c9e295f9cb185347d80656f546204fe1ec02dca9d4ae3da59cac",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118131/040435119f2ff56028cece053a201415832464535d632e68589b9084cca5ccd6",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118131/b1156f405c734e4f91f49373b3cfb4105f3fc6341b7c472cf752a58e3306b10b",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118131/202cca368e437ae43783358007202665af60e7fb405c43e2d336e64e9339c166",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
         "Product:{\"sku\":\"7100101698\"}": {
           "__typename": "Product",
           "availability": [
@@ -4518,7 +4697,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4541,12 +4720,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 229.9,
-            "finalPrice": 229.9,
+            "finalPrice": 45.98,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 80,
+            "amountOff": 183.92
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -4669,7 +4848,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -4692,12 +4871,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 279.9,
-            "finalPrice": 279.9,
+            "finalPrice": 139.95,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50,
+            "amountOff": 139.95
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -4812,165 +4991,6 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100056360\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Já disponivel"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
-          },
-          "demoNsuid": "70030000017863",
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "pt_BR",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "THEATRHYTHM FINAL BAR LINE",
-          "nsuid": "70010000056360",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 249.5,
-            "finalPrice": 249.5,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000056360/47c3fdb4931de69435b6993b17602838378fbcb0816c1dfca0b83df4151d36d6",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/c3475e6a894a497ba9ffc61c07d2d2d4_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2023-02-16T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100056360",
-          "softwarePublisher": "SQUARE ENIX",
-          "softwareDeveloper": null,
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "DIFFICULTY_LEVEL",
-                "label": "Escolha a dificuldade"
-              },
-              {
-                "__typename": "Tag",
-                "code": "SCORE_ATTACK",
-                "label": "Jogue pelo placar mais alto"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "MUSIC",
-                "label": "Música"
-              }
-            ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "ONLINE_BATTLE",
-                "label": "Competição online"
-              },
-              {
-                "__typename": "Tag",
-                "code": "SHARING",
-                "label": "Jogue junto em um console"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Para curtir com uma turma"
-              }
-            ]
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Jogos"
-          },
-          "urlKey": "theatrhythm-final-bar-line-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000056360/a4faf6e4d8c12aef48690009948c6df8a10ab32ddf4922a754073cbc2f8e9d6e",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000056360/59e4d9111b14ce9b4fa44d8bdde13a0f9417391f1dd84f5c34e8e2c947dae985",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000056360/ff3bdb21fdc0fb4260e8326367a340a49f7c7baa4eccf8b980c298c3441d6cc0",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000056360/053f9ebaceb9bc3efd2ca71d8d996efe1825ba9f6d0b3f9054c25c7d8a475e05",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000056360/75870a479009aaa3edfffa9e4ae7a6d0baaafafd622f2d8e8a3e2fd276428239",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000056360/bb3fb7df9387a8580966aeab46939fc9daa51d0010569b58103af55ccff6a01e",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "Product:{\"sku\":\"7100120477\"}": {
           "__typename": "Product",
           "availability": [
@@ -4989,7 +5009,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -5012,12 +5032,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 24.99,
-            "finalPrice": 24.99,
+            "finalPrice": 19.99,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 20.01,
+            "amountOff": 5
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -5111,6 +5131,219 @@
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch2/70010000120477/f59a68570795b890ab7a08367ed82e2bd6a1d7a72c11b930fdbaac7cef47e804",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "ContentDescriptor:{\"id\":\"1rfYFWTZ8KTPL9nM5fmOCw\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "1rfYFWTZ8KTPL9nM5fmOCw",
+          "locale": "pt_BR",
+          "label": "Atos Criminosos",
+          "type": "CONTENT_DESCRIPTOR"
+        },
+        "Product:{\"sku\":\"7100112254\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"1rfYFWTZ8KTPL9nM5fmOCw\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"6CWbgf23u8XC8kWN5nh71W\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"6ImeQrxdxQvC5IifpKVgWw\",\"locale\":\"pt_BR\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"78c8Cs44c3ZXpnrvKu1f2t\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": "70030000024534",
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": null,
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "Granblue Fantasy: Relink - Endless Ragnarok (Standard Edition)",
+          "nsuid": "70010000112254",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": false,
+            "regularPrice": 269.99,
+            "finalPrice": 269.99,
+            "pricePerUnit": null,
+            "percentOff": 0,
+            "amountOff": 0
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000112254/1c1771cbb51b84e0bf68544d8e628acacd8994514d295d4962de5e22cc1a429f",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000112254/d077014216651a17e427f1f04fe364f6a4d5161ad05b6e90237c225a626b8a7c",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2026-07-09T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100112254",
+          "softwarePublisher": "Cygames",
+          "softwareDeveloper": "Cygames",
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Escolha a dificuldade"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Melhore suas estatísticas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personagens com voz"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Ação"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "RPG"
+              }
+            ],
+            "waysToPlay": [
+              {
+                "__typename": "Tag",
+                "code": "ONLINE_COOP",
+                "label": "Cooperação online"
+              },
+              {
+                "__typename": "Tag",
+                "code": "LOCAL_CONNECTION",
+                "label": "Jogue junto em vários consoles"
+              },
+              {
+                "__typename": "Tag",
+                "code": "FRIEND_MATCHING",
+                "label": "Jogue online com amigos"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CROSS_PLATFORM",
+                "label": "Multiplataforma"
+              },
+              {
+                "__typename": "Tag",
+                "code": "FRIENDS_FAMILY",
+                "label": "Para curtir com uma turma"
+              }
+            ]
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "granblue-fantasy-relink-endless-ragnarok-standard-edition-switch-2",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch2/70010000112254/Video/7bbec5405fad9465b26feeca06b11dd2e81487e2ebf53b9f1d1f9caa512d49c3",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch2/70010000112254/Video/8ea194206ca5ac6c5cb6d8521f95d7ce8c6d55b53ca812d508dd4c95c078e27b",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch2/70010000112254/Video/7572f08588de369f436ed7c2d3fd249a1fed2aa2c644852c741e3d418af9352b",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000112254/2ecb27e5a430150361987f75fc70643cc187122c5c378f0d5600d4ee1bb4d559",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000112254/cf77ec49d5f11b29b96a6b2cde195bfd3836826f438b6a4fc7778460998c288f",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000112254/2f216f82a7f34a9957247bd4e99cbcda93288f2de7b4c8d077d1735da2cca0be",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000112254/ec6769f335d5184982f9ef1d19f3e8e7841c730e4ab4d6256499ca359b8c2bc5",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000112254/6bc74fba59ea12236a4255b45f9b3281ccbf411414e4c77e7eaaf59c17ac85d0",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000112254/4eda2b1ae03531d46a062aec6068a6459295bb5e69ce8e38307fe6c66d36d6e4",
               "resourceType": "image",
               "type": "upload"
             }
@@ -5303,6 +5536,165 @@
             }
           ]
         },
+        "Product:{\"sku\":\"7100056360\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            },
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": "70030000017863",
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "THEATRHYTHM FINAL BAR LINE",
+          "nsuid": "70010000056360",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": true,
+            "regularPrice": 249.5,
+            "finalPrice": 124.75,
+            "pricePerUnit": null,
+            "percentOff": 50,
+            "amountOff": 124.75
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch/70010000056360/47c3fdb4931de69435b6993b17602838378fbcb0816c1dfca0b83df4151d36d6",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/c3475e6a894a497ba9ffc61c07d2d2d4_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2023-02-16T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100056360",
+          "softwarePublisher": "SQUARE ENIX",
+          "softwareDeveloper": null,
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Escolha a dificuldade"
+              },
+              {
+                "__typename": "Tag",
+                "code": "SCORE_ATTACK",
+                "label": "Jogue pelo placar mais alto"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "MUSIC",
+                "label": "Música"
+              }
+            ],
+            "waysToPlay": [
+              {
+                "__typename": "Tag",
+                "code": "ONLINE_BATTLE",
+                "label": "Competição online"
+              },
+              {
+                "__typename": "Tag",
+                "code": "SHARING",
+                "label": "Jogue junto em um console"
+              },
+              {
+                "__typename": "Tag",
+                "code": "FRIENDS_FAMILY",
+                "label": "Para curtir com uma turma"
+              }
+            ]
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "theatrhythm-final-bar-line-switch",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000056360/a4faf6e4d8c12aef48690009948c6df8a10ab32ddf4922a754073cbc2f8e9d6e",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000056360/59e4d9111b14ce9b4fa44d8bdde13a0f9417391f1dd84f5c34e8e2c947dae985",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000056360/ff3bdb21fdc0fb4260e8326367a340a49f7c7baa4eccf8b980c298c3441d6cc0",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000056360/053f9ebaceb9bc3efd2ca71d8d996efe1825ba9f6d0b3f9054c25c7d8a475e05",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000056360/75870a479009aaa3edfffa9e4ae7a6d0baaafafd622f2d8e8a3e2fd276428239",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch/70010000056360/bb3fb7df9387a8580966aeab46939fc9daa51d0010569b58103af55ccff6a01e",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
         "Product:{\"sku\":\"7100098265\"}": {
           "__typename": "Product",
           "availability": [
@@ -5327,7 +5719,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -5350,12 +5742,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 249.5,
-            "finalPrice": 249.5,
+            "finalPrice": 99.8,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 60,
+            "amountOff": 149.7
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -5455,6 +5847,162 @@
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch2/70010000098265/830a0ca8ae7f742661be1591b74dee3aaadb12d21d850089585284ca94e365b5",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "Product:{\"sku\":\"7100100027\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "DRAGON QUEST I & II HD-2D Remake",
+          "nsuid": "70010000100027",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": true,
+            "regularPrice": 299.9,
+            "finalPrice": 194.93,
+            "pricePerUnit": null,
+            "percentOff": 35,
+            "amountOff": 104.97
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000100027/5f41256bfab7fb0ae2c42ede8e477e2d51a0e6bd018803d102ec359b89f05af1",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/0e68efbc6e8d40d68d926c0f4d40caa7_1024",
+            "resourceType": "image",
+            "type": "fetch"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2025-10-30T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100100027",
+          "softwarePublisher": "SQUARE ENIX",
+          "softwareDeveloper": null,
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Escolha a dificuldade"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Melhore suas estatísticas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personagens com voz"
+              },
+              {
+                "__typename": "Tag",
+                "code": "PIXEL_ART",
+                "label": "Pixel art"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "RPG"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "dragon-quest-i-and-ii-hd-2d-remake-switch-2",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch2/70010000100027/Video/736d4a172a56411c6839e089203e5183f2f9e9c939c42e63b948c5c7f61810d8",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch2/70010000100027/Video/e8b7fb7cbd041021a36cf747c6f06896bf937b74668fd4cbf954a8229decab63",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000100027/3fa085f8979ce7c0edea43c1c38239a0acaf327e74fe144e38a89972b8e2e094",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000100027/24e9a4ca8948f52f0095d7967309677cdcecd87c136d20b438f7ca6b76f433ac",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000100027/aadfb680e90190cb296ecf91a70763fca84f51292c600affa8b635a5c6c22d8d",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000100027/0cfc5867a80dbacd918ff837e8b58b75feaa24e446691330626a0e5381b0aafc",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000100027/265ceab8d4a82b06b5fea3e302d144e9b73adac4d5e2d30a05cb92e17303b754",
               "resourceType": "image",
               "type": "upload"
             }
@@ -5634,170 +6182,7 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100100027\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Já disponivel"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "pt_BR",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": "DRAGON QUEST I & II HD-2D Remake",
-          "nsuid": "70010000100027",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch 2",
-            "code": "NINTENDO_SWITCH_2"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 299.9,
-            "finalPrice": 299.9,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000100027/5f41256bfab7fb0ae2c42ede8e477e2d51a0e6bd018803d102ec359b89f05af1",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/0e68efbc6e8d40d68d926c0f4d40caa7_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2025-10-30T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100100027",
-          "softwarePublisher": "SQUARE ENIX",
-          "softwareDeveloper": null,
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "DIFFICULTY_LEVEL",
-                "label": "Escolha a dificuldade"
-              },
-              {
-                "__typename": "Tag",
-                "code": "GROWTH",
-                "label": "Melhore suas estatísticas"
-              },
-              {
-                "__typename": "Tag",
-                "code": "CHARACTER_VOICE",
-                "label": "Personagens com voz"
-              },
-              {
-                "__typename": "Tag",
-                "code": "PIXEL_ART",
-                "label": "Pixel art"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ROLE_PLAYING",
-                "label": "RPG"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Jogos"
-          },
-          "urlKey": "dragon-quest-i-and-ii-hd-2d-remake-switch-2",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000100027/Video/736d4a172a56411c6839e089203e5183f2f9e9c939c42e63b948c5c7f61810d8",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000100027/Video/e8b7fb7cbd041021a36cf747c6f06896bf937b74668fd4cbf954a8229decab63",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000100027/3fa085f8979ce7c0edea43c1c38239a0acaf327e74fe144e38a89972b8e2e094",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000100027/24e9a4ca8948f52f0095d7967309677cdcecd87c136d20b438f7ca6b76f433ac",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000100027/aadfb680e90190cb296ecf91a70763fca84f51292c600affa8b635a5c6c22d8d",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000100027/0cfc5867a80dbacd918ff837e8b58b75feaa24e446691330626a0e5381b0aafc",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000100027/265ceab8d4a82b06b5fea3e302d144e9b73adac4d5e2d30a05cb92e17303b754",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
-        "ContentDescriptor:{\"id\":\"1rfYFWTZ8KTPL9nM5fmOCw\",\"locale\":\"pt_BR\"}": {
-          "__typename": "ContentDescriptor",
-          "id": "1rfYFWTZ8KTPL9nM5fmOCw",
-          "locale": "pt_BR",
-          "label": "Atos Criminosos",
-          "type": "CONTENT_DESCRIPTOR"
-        },
-        "Product:{\"sku\":\"7100112254\"}": {
+        "Product:{\"sku\":\"7100111758\"}": {
           "__typename": "Product",
           "availability": [
             "Já disponivel"
@@ -5808,26 +6193,20 @@
               "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
             },
             {
-              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
             },
             {
-              "__ref": "ContentDescriptor:{\"id\":\"1rfYFWTZ8KTPL9nM5fmOCw\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"6CWbgf23u8XC8kWN5nh71W\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"6ImeQrxdxQvC5IifpKVgWw\",\"locale\":\"pt_BR\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"KkLQrHCCToJZKveG6gCBj\",\"locale\":\"pt_BR\"}"
             }
           ],
           "contentRating": {
             "__ref": "ContentRating:{\"id\":\"78c8Cs44c3ZXpnrvKu1f2t\",\"locale\":\"pt_BR\"}"
           },
-          "demoNsuid": "70030000024534",
+          "demoNsuid": null,
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2026-12-17T07:59:59Z",
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -5838,8 +6217,8 @@
           "locale": "pt_BR",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Granblue Fantasy: Relink - Endless Ragnarok (Standard Edition)",
-          "nsuid": "70010000112254",
+          "name": "Tales of ARISE - Beyond the Dawn Edition",
+          "nsuid": "70010000111758",
           "platform": {
             "__typename": "Platform",
             "label": "Nintendo Switch 2",
@@ -5851,35 +6230,35 @@
             "__typename": "Prices",
             "currency": "BRL",
             "discounted": true,
-            "regularPrice": 269.99,
-            "finalPrice": 175.49,
+            "regularPrice": 284.9,
+            "finalPrice": 142.45,
             "pricePerUnit": null,
-            "percentOff": 35,
-            "amountOff": 94.5
+            "percentOff": 50,
+            "amountOff": 142.45
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000112254/1c1771cbb51b84e0bf68544d8e628acacd8994514d295d4962de5e22cc1a429f",
+            "publicId": "store/software/switch2/70010000111758/9045ed5b3a7fed4a41c27994d27b7c029da1fb5bce0b8bc69a195d24c9718028",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000112254/d077014216651a17e427f1f04fe364f6a4d5161ad05b6e90237c225a626b8a7c",
+            "publicId": "store/software/switch2/70010000111758/2af23f454e0baf4a33c0bb5bdd41bc1aed8a1b4bebea83a500034cb40588d0b2",
             "resourceType": "image",
             "type": "upload"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2026-07-09T00:00:00.000Z",
+          "releaseDate": "2026-05-22T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100112254",
-          "softwarePublisher": "Cygames",
-          "softwareDeveloper": "Cygames",
+          "sku": "7100111758",
+          "softwarePublisher": "Bandai Namco Entertainment",
+          "softwareDeveloper": "Bandai Namco Studios Inc.",
           "tags": {
             "__typename": "Tags",
             "features": [
@@ -5911,97 +6290,60 @@
                 "label": "RPG"
               }
             ],
-            "waysToPlay": [
-              {
-                "__typename": "Tag",
-                "code": "ONLINE_COOP",
-                "label": "Cooperação online"
-              },
-              {
-                "__typename": "Tag",
-                "code": "LOCAL_CONNECTION",
-                "label": "Jogue junto em vários consoles"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIEND_MATCHING",
-                "label": "Jogue online com amigos"
-              },
-              {
-                "__typename": "Tag",
-                "code": "CROSS_PLATFORM",
-                "label": "Multiplataforma"
-              },
-              {
-                "__typename": "Tag",
-                "code": "FRIENDS_FAMILY",
-                "label": "Para curtir com uma turma"
-              }
-            ]
+            "waysToPlay": []
           },
           "topLevelCategory": {
             "__typename": "TopLevelCategory",
             "code": "GAMES",
             "label": "Jogos"
           },
-          "urlKey": "granblue-fantasy-relink-endless-ragnarok-standard-edition-switch-2",
+          "urlKey": "tales-of-arise-beyond-the-dawn-edition-switch-2",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000112254/Video/7bbec5405fad9465b26feeca06b11dd2e81487e2ebf53b9f1d1f9caa512d49c3",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000112254/Video/8ea194206ca5ac6c5cb6d8521f95d7ce8c6d55b53ca812d508dd4c95c078e27b",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000112254/Video/7572f08588de369f436ed7c2d3fd249a1fed2aa2c644852c741e3d418af9352b",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000112254/2ecb27e5a430150361987f75fc70643cc187122c5c378f0d5600d4ee1bb4d559",
+              "publicId": "store/software/switch2/70010000111758/390f5df736aa3784ac489879ecf4d50848a6763b658e501f9262df357bddac23",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000112254/cf77ec49d5f11b29b96a6b2cde195bfd3836826f438b6a4fc7778460998c288f",
+              "publicId": "store/software/switch2/70010000111758/1f7134f2347d37d2b0c45f0f075a4bcc6642e1d13435f905aa77831e97ed6e01",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000112254/2f216f82a7f34a9957247bd4e99cbcda93288f2de7b4c8d077d1735da2cca0be",
+              "publicId": "store/software/switch2/70010000111758/59497393b49df1907bbfc685a8d7c44d1940128bb1be0efc974a790cc52bd38f",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000112254/ec6769f335d5184982f9ef1d19f3e8e7841c730e4ab4d6256499ca359b8c2bc5",
+              "publicId": "store/software/switch2/70010000111758/9ed88b04a1afd385e54a235126dbe7027d0f2144df298d78277933f9d5d9bf07",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000112254/6bc74fba59ea12236a4255b45f9b3281ccbf411414e4c77e7eaaf59c17ac85d0",
+              "publicId": "store/software/switch2/70010000111758/b439b9c338f56b7bd0c23a0ddc7d4999f916c992104dbeeb383ef5df70fb2b13",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000112254/4eda2b1ae03531d46a062aec6068a6459295bb5e69ce8e38307fe6c66d36d6e4",
+              "publicId": "store/software/switch2/70010000111758/b2e121e9de0b9c2ee23cfea82f008288969932f1abbf70b3b4a4b78524f0a054",
               "resourceType": "image",
               "type": "upload"
             }
           ]
+        },
+        "ContentDescriptor:{\"id\":\"5dERYQhJyGsSv8Y71DP7zG\",\"locale\":\"pt_BR\"}": {
+          "__typename": "ContentDescriptor",
+          "id": "5dERYQhJyGsSv8Y71DP7zG",
+          "locale": "pt_BR",
+          "label": "Violência Fantasiosa",
+          "type": "CONTENT_DESCRIPTOR"
         },
         "ContentRating:{\"id\":\"iUuAOjCUcLd4OIchPuRmz\",\"locale\":\"pt_BR\"}": {
           "__typename": "ContentRating",
@@ -6022,7 +6364,7 @@
           "color": null,
           "contentDescriptors": [
             {
-              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"5dERYQhJyGsSv8Y71DP7zG\",\"locale\":\"pt_BR\"}"
             }
           ],
           "contentRating": {
@@ -6032,7 +6374,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6055,12 +6397,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 99.99,
-            "finalPrice": 99.99,
+            "finalPrice": 49.99,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50.01,
+            "amountOff": 50
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -6186,7 +6528,7 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100111758\"}": {
+        "Product:{\"sku\":\"7100129932\"}": {
           "__typename": "Product",
           "availability": [
             "Já disponivel"
@@ -6198,19 +6540,16 @@
             },
             {
               "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"KkLQrHCCToJZKveG6gCBj\",\"locale\":\"pt_BR\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"78c8Cs44c3ZXpnrvKu1f2t\",\"locale\":\"pt_BR\"}"
+            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
           },
           "demoNsuid": null,
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T16:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6221,8 +6560,8 @@
           "locale": "pt_BR",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Tales of ARISE - Beyond the Dawn Edition",
-          "nsuid": "70010000111758",
+          "name": "Queen's Domain",
+          "nsuid": "70010000129932",
           "platform": {
             "__typename": "Platform",
             "label": "Nintendo Switch 2",
@@ -6233,55 +6572,39 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 284.9,
-            "finalPrice": 284.9,
+            "discounted": true,
+            "regularPrice": 97.95,
+            "finalPrice": 78.36,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 20,
+            "amountOff": 19.59
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000111758/9045ed5b3a7fed4a41c27994d27b7c029da1fb5bce0b8bc69a195d24c9718028",
+            "publicId": "store/software/switch2/70010000129932/fc9bec4aca849171818c3a28b67251fbfb0f49e0cf05f708133c413837ae2d52",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000111758/2af23f454e0baf4a33c0bb5bdd41bc1aed8a1b4bebea83a500034cb40588d0b2",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/cdbbf93fb281452584c49e13f7fd9cda_1024",
             "resourceType": "image",
-            "type": "upload"
+            "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2026-05-22T00:00:00.000Z",
+          "releaseDate": "2026-10-30T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100111758",
-          "softwarePublisher": "Bandai Namco Entertainment",
-          "softwareDeveloper": "Bandai Namco Studios Inc.",
+          "sku": "7100129932",
+          "softwarePublisher": "Future Friends Games",
+          "softwareDeveloper": null,
           "tags": {
             "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "DIFFICULTY_LEVEL",
-                "label": "Escolha a dificuldade"
-              },
-              {
-                "__typename": "Tag",
-                "code": "GROWTH",
-                "label": "Melhore suas estatísticas"
-              },
-              {
-                "__typename": "Tag",
-                "code": "CHARACTER_VOICE",
-                "label": "Personagens com voz"
-              }
-            ],
+            "features": [],
             "genres": [
               {
                 "__typename": "Tag",
@@ -6301,42 +6624,54 @@
             "code": "GAMES",
             "label": "Jogos"
           },
-          "urlKey": "tales-of-arise-beyond-the-dawn-edition-switch-2",
+          "urlKey": "queens-domain-switch-2",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000111758/390f5df736aa3784ac489879ecf4d50848a6763b658e501f9262df357bddac23",
+              "publicId": "/store/software/switch2/70010000129932/Video/0ebe49320dc0c312ff9c6ddf7fb87b81ade19a985026f70c28e92458336e3f57",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "/store/software/switch2/70010000129932/Video/4528073f238b1900ae4121e4c68aec6a56a58b76ec5ea473d6ecf8d1b5fd08f7",
+              "resourceType": "video",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000129932/1656534ce4dc7df8af004b3cd5a3a9bb475188c9eaf1a01da2048530f3b6815e",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000111758/1f7134f2347d37d2b0c45f0f075a4bcc6642e1d13435f905aa77831e97ed6e01",
+              "publicId": "store/software/switch2/70010000129932/4deb9af79756ca7c6d4171844ab33f0ccaf72241b71780a0ea7a51fc5bb897d5",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000111758/59497393b49df1907bbfc685a8d7c44d1940128bb1be0efc974a790cc52bd38f",
+              "publicId": "store/software/switch2/70010000129932/1437521462b38a5501aa4b750ee98fd789f1762bf2e50ffcfed49cc4891a6167",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000111758/9ed88b04a1afd385e54a235126dbe7027d0f2144df298d78277933f9d5d9bf07",
+              "publicId": "store/software/switch2/70010000129932/24286f8703c596a80a861653e9729a9c6132c4e64fc5a8c0b85a3fe5dacdd442",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000111758/b439b9c338f56b7bd0c23a0ddc7d4999f916c992104dbeeb383ef5df70fb2b13",
+              "publicId": "store/software/switch2/70010000129932/acf6cc0491a4a00a992e00c9d3ed451f6cd4fdcc55af1e817ac9127ecc238fc6",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000111758/b2e121e9de0b9c2ee23cfea82f008288969932f1abbf70b3b4a4b78524f0a054",
+              "publicId": "store/software/switch2/70010000129932/c12d40749287c0d7631e1fd7ec2c600400996506a0650cee90b719e962a781b3",
               "resourceType": "image",
               "type": "upload"
             }
@@ -6363,7 +6698,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6386,12 +6721,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 339.9,
-            "finalPrice": 339.9,
+            "finalPrice": 203.94,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 40,
+            "amountOff": 135.96
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -6694,7 +7029,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-12T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -6717,12 +7052,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 194,
-            "finalPrice": 194,
+            "finalPrice": 145.5,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 25,
+            "amountOff": 48.5
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -6827,171 +7162,6 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100039876\"}": {
-          "__typename": "Product",
-          "availability": [
-            "Já disponivel"
-          ],
-          "color": null,
-          "contentDescriptors": [
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
-            },
-            {
-              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
-            }
-          ],
-          "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"78c8Cs44c3ZXpnrvKu1f2t\",\"locale\":\"pt_BR\"}"
-          },
-          "demoNsuid": null,
-          "dlcType": null,
-          "eshopDetails({\"personalized\":false})": {
-            "__typename": "EshopDetails",
-            "discountPriceEnd": null,
-            "goldPoints": 0,
-            "baseGoldPoints": 0,
-            "goldPointOfferValue": null,
-            "goldPointOfferType": null
-          },
-          "exclusive": null,
-          "isSalableQty": true,
-          "locale": "pt_BR",
-          "manufacturer": null,
-          "maxQtyAllowedInCart": null,
-          "name": ".hack//G.U. Last Recode",
-          "nsuid": "70010000039876",
-          "platform": {
-            "__typename": "Platform",
-            "label": "Nintendo Switch",
-            "code": "NINTENDO_SWITCH"
-          },
-          "platinumPoints": null,
-          "prePurchase": null,
-          "prices({\"personalized\":false})": {
-            "__typename": "Prices",
-            "currency": "BRL",
-            "discounted": false,
-            "regularPrice": 249.9,
-            "finalPrice": 249.9,
-            "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
-          },
-          "productImage": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch/70010000039876/98e4d1676ceb6fd61a210429a26c7a6ae3627c765e2875adbcc270965b940432",
-            "resourceType": "image",
-            "type": "upload"
-          },
-          "productImage({\"shape\":\"square\"})": {
-            "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/1b1a3448d9854831b0b40971614aad80_1024",
-            "resourceType": "image",
-            "type": "fetch"
-          },
-          "qtyAllowedPerCustomer": null,
-          "releaseDate": "2022-03-11T00:00:00.000Z",
-          "releaseDateDisplay": null,
-          "requiresLogin": null,
-          "requiresCoupon": null,
-          "requiresSubscription": false,
-          "size": null,
-          "showWidely": true,
-          "sku": "7100039876",
-          "softwarePublisher": "Bandai Namco Entertainment",
-          "softwareDeveloper": "CyberConnect2 Co., Ltd.",
-          "tags": {
-            "__typename": "Tags",
-            "features": [
-              {
-                "__typename": "Tag",
-                "code": "DIFFICULTY_LEVEL",
-                "label": "Escolha a dificuldade"
-              },
-              {
-                "__typename": "Tag",
-                "code": "GROWTH",
-                "label": "Melhore suas estatísticas"
-              },
-              {
-                "__typename": "Tag",
-                "code": "CHARACTER_VOICE",
-                "label": "Personagens com voz"
-              }
-            ],
-            "genres": [
-              {
-                "__typename": "Tag",
-                "code": "ACTION",
-                "label": "Ação"
-              },
-              {
-                "__typename": "Tag",
-                "code": "ROLE_PLAYING",
-                "label": "RPG"
-              }
-            ],
-            "waysToPlay": []
-          },
-          "topLevelCategory": {
-            "__typename": "TopLevelCategory",
-            "code": "GAMES",
-            "label": "Jogos"
-          },
-          "urlKey": "hack-g-u-last-recode-switch",
-          "visibleInSearch": true,
-          "productGallery": [
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000039876/Video/23e82e7f54683f8520499b52f9d4794fd16d147d7ea56a206bc7e6710c7a7c0c",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch/70010000039876/Video/505671c164b5ce8300fa5be3d53f766887352fcaf0aac795567e8be1897465e7",
-              "resourceType": "video",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000039876/5f8cbb22271e28e0cc255bca0d43dc6361c12d3ee14ccea6e89c659461c1af7d",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000039876/97eb8b66e120bf50dbf0702afeddce3e7cf72f7f71b3512823d648045717dbcd",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000039876/2e93f177e04e0bd6537768f3621940f34828d91d3de8667c4ea69496e1944b19",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000039876/399a1eb192465feffc90cee9e2fb9b0ca198a1b378d1fa6064d02f40dd251651",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000039876/304843f05a795901b0259188c00e3b23a153ecaba85336c0246b560365f3bddc",
-              "resourceType": "image",
-              "type": "upload"
-            },
-            {
-              "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch/70010000039876/bc8da164860d70e7665325e639c82e81e92b6b7b9213fa81d8e4f41414650065",
-              "resourceType": "image",
-              "type": "upload"
-            }
-          ]
-        },
         "Product:{\"sku\":\"7100113865\"}": {
           "__typename": "Product",
           "availability": [
@@ -7010,7 +7180,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -7033,12 +7203,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 284.9,
-            "finalPrice": 284.9,
+            "finalPrice": 142.45,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50,
+            "amountOff": 142.45
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -7156,7 +7326,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -7179,12 +7349,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 229.9,
-            "finalPrice": 229.9,
+            "finalPrice": 137.94,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 40,
+            "amountOff": 91.96
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -7276,7 +7446,7 @@
             }
           ]
         },
-        "Product:{\"sku\":\"7100129932\"}": {
+        "Product:{\"sku\":\"7100039876\"}": {
           "__typename": "Product",
           "availability": [
             "Já disponivel"
@@ -7287,17 +7457,17 @@
               "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
             },
             {
-              "__ref": "ContentDescriptor:{\"id\":\"2wcgunipfqkNf5lLszuJ1n\",\"locale\":\"pt_BR\"}"
+              "__ref": "ContentDescriptor:{\"id\":\"2ALcI9wIhmjhDwjT7cvZNe\",\"locale\":\"pt_BR\"}"
             }
           ],
           "contentRating": {
-            "__ref": "ContentRating:{\"id\":\"42AaRtWfQWuYEkAjYIf4ZG\",\"locale\":\"pt_BR\"}"
+            "__ref": "ContentRating:{\"id\":\"78c8Cs44c3ZXpnrvKu1f2t\",\"locale\":\"pt_BR\"}"
           },
           "demoNsuid": null,
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": "2027-01-04T16:59:59Z",
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -7308,12 +7478,12 @@
           "locale": "pt_BR",
           "manufacturer": null,
           "maxQtyAllowedInCart": null,
-          "name": "Queen's Domain",
-          "nsuid": "70010000129932",
+          "name": ".hack//G.U. Last Recode",
+          "nsuid": "70010000039876",
           "platform": {
             "__typename": "Platform",
-            "label": "Nintendo Switch 2",
-            "code": "NINTENDO_SWITCH_2"
+            "label": "Nintendo Switch",
+            "code": "NINTENDO_SWITCH"
           },
           "platinumPoints": null,
           "prePurchase": null,
@@ -7321,38 +7491,54 @@
             "__typename": "Prices",
             "currency": "BRL",
             "discounted": true,
-            "regularPrice": 97.95,
-            "finalPrice": 78.36,
+            "regularPrice": 249.9,
+            "finalPrice": 49.98,
             "pricePerUnit": null,
-            "percentOff": 20,
-            "amountOff": 19.59
+            "percentOff": 80,
+            "amountOff": 199.92
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
-            "publicId": "store/software/switch2/70010000129932/fc9bec4aca849171818c3a28b67251fbfb0f49e0cf05f708133c413837ae2d52",
+            "publicId": "store/software/switch/70010000039876/98e4d1676ceb6fd61a210429a26c7a6ae3627c765e2875adbcc270965b940432",
             "resourceType": "image",
             "type": "upload"
           },
           "productImage({\"shape\":\"square\"})": {
             "__typename": "CloudinaryAsset",
-            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/cfabf5261dc24aa8bb4e61541e50f574_1024",
+            "publicId": "https://atum-img-lp1.cdn.nintendo.net/i/c/1b1a3448d9854831b0b40971614aad80_1024",
             "resourceType": "image",
             "type": "fetch"
           },
           "qtyAllowedPerCustomer": null,
-          "releaseDate": "2026-10-30T00:00:00.000Z",
+          "releaseDate": "2022-03-11T00:00:00.000Z",
           "releaseDateDisplay": null,
           "requiresLogin": null,
           "requiresCoupon": null,
           "requiresSubscription": false,
           "size": null,
           "showWidely": true,
-          "sku": "7100129932",
-          "softwarePublisher": "Future Friends Games",
-          "softwareDeveloper": null,
+          "sku": "7100039876",
+          "softwarePublisher": "Bandai Namco Entertainment",
+          "softwareDeveloper": "CyberConnect2 Co., Ltd.",
           "tags": {
             "__typename": "Tags",
-            "features": [],
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Escolha a dificuldade"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Melhore suas estatísticas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personagens com voz"
+              }
+            ],
             "genres": [
               {
                 "__typename": "Tag",
@@ -7372,54 +7558,54 @@
             "code": "GAMES",
             "label": "Jogos"
           },
-          "urlKey": "queens-domain-switch-2",
+          "urlKey": "hack-g-u-last-recode-switch",
           "visibleInSearch": true,
           "productGallery": [
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000129932/Video/0ebe49320dc0c312ff9c6ddf7fb87b81ade19a985026f70c28e92458336e3f57",
+              "publicId": "/store/software/switch/70010000039876/Video/23e82e7f54683f8520499b52f9d4794fd16d147d7ea56a206bc7e6710c7a7c0c",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "/store/software/switch2/70010000129932/Video/4528073f238b1900ae4121e4c68aec6a56a58b76ec5ea473d6ecf8d1b5fd08f7",
+              "publicId": "/store/software/switch/70010000039876/Video/505671c164b5ce8300fa5be3d53f766887352fcaf0aac795567e8be1897465e7",
               "resourceType": "video",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000129932/1656534ce4dc7df8af004b3cd5a3a9bb475188c9eaf1a01da2048530f3b6815e",
+              "publicId": "store/software/switch/70010000039876/5f8cbb22271e28e0cc255bca0d43dc6361c12d3ee14ccea6e89c659461c1af7d",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000129932/4deb9af79756ca7c6d4171844ab33f0ccaf72241b71780a0ea7a51fc5bb897d5",
+              "publicId": "store/software/switch/70010000039876/97eb8b66e120bf50dbf0702afeddce3e7cf72f7f71b3512823d648045717dbcd",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000129932/1437521462b38a5501aa4b750ee98fd789f1762bf2e50ffcfed49cc4891a6167",
+              "publicId": "store/software/switch/70010000039876/2e93f177e04e0bd6537768f3621940f34828d91d3de8667c4ea69496e1944b19",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000129932/24286f8703c596a80a861653e9729a9c6132c4e64fc5a8c0b85a3fe5dacdd442",
+              "publicId": "store/software/switch/70010000039876/399a1eb192465feffc90cee9e2fb9b0ca198a1b378d1fa6064d02f40dd251651",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000129932/acf6cc0491a4a00a992e00c9d3ed451f6cd4fdcc55af1e817ac9127ecc238fc6",
+              "publicId": "store/software/switch/70010000039876/304843f05a795901b0259188c00e3b23a153ecaba85336c0246b560365f3bddc",
               "resourceType": "image",
               "type": "upload"
             },
             {
               "__typename": "CloudinaryAsset",
-              "publicId": "store/software/switch2/70010000129932/c12d40749287c0d7631e1fd7ec2c600400996506a0650cee90b719e962a781b3",
+              "publicId": "store/software/switch/70010000039876/bc8da164860d70e7665325e639c82e81e92b6b7b9213fa81d8e4f41414650065",
               "resourceType": "image",
               "type": "upload"
             }
@@ -7449,7 +7635,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-05T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -7472,12 +7658,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 286,
-            "finalPrice": 286,
+            "finalPrice": 45.76,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 84,
+            "amountOff": 240.24
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -7620,7 +7806,7 @@
           "dlcType": null,
           "eshopDetails({\"personalized\":false})": {
             "__typename": "EshopDetails",
-            "discountPriceEnd": null,
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
             "goldPoints": 0,
             "baseGoldPoints": 0,
             "goldPointOfferValue": null,
@@ -7643,12 +7829,12 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 199.5,
-            "finalPrice": 199.5,
+            "finalPrice": 99.75,
             "pricePerUnit": null,
-            "percentOff": 0,
-            "amountOff": 0
+            "percentOff": 50,
+            "amountOff": 99.75
           },
           "productImage": {
             "__typename": "CloudinaryAsset",
@@ -7748,6 +7934,156 @@
             {
               "__typename": "CloudinaryAsset",
               "publicId": "store/software/switch2/70010000097770/3a86284da4cd4da3ad1b1ab73eb1ec4578292acad94f42483b422b3140b39dd2",
+              "resourceType": "image",
+              "type": "upload"
+            }
+          ]
+        },
+        "Product:{\"sku\":\"7100118134\"}": {
+          "__typename": "Product",
+          "availability": [
+            "Já disponivel"
+          ],
+          "color": null,
+          "contentDescriptors": [
+            {
+              "__ref": "ContentDescriptor:{\"id\":\"53jUD584Tx7hI4qBCCzqLI\",\"locale\":\"pt_BR\"}"
+            }
+          ],
+          "contentRating": {
+            "__ref": "ContentRating:{\"id\":\"24uuBIBLmgMf3GWO9Ezg7W\",\"locale\":\"pt_BR\"}"
+          },
+          "demoNsuid": null,
+          "dlcType": null,
+          "eshopDetails({\"personalized\":false})": {
+            "__typename": "EshopDetails",
+            "discountPriceEnd": "2027-01-04T07:59:59Z",
+            "goldPoints": 0,
+            "baseGoldPoints": 0,
+            "goldPointOfferValue": null,
+            "goldPointOfferType": null
+          },
+          "exclusive": null,
+          "isSalableQty": true,
+          "locale": "pt_BR",
+          "manufacturer": null,
+          "maxQtyAllowedInCart": null,
+          "name": "KINGDOM HEARTS HD 2.8 Final Chapter Prologue",
+          "nsuid": "70010000118134",
+          "platform": {
+            "__typename": "Platform",
+            "label": "Nintendo Switch 2",
+            "code": "NINTENDO_SWITCH_2"
+          },
+          "platinumPoints": null,
+          "prePurchase": null,
+          "prices({\"personalized\":false})": {
+            "__typename": "Prices",
+            "currency": "BRL",
+            "discounted": true,
+            "regularPrice": 229.9,
+            "finalPrice": 137.94,
+            "pricePerUnit": null,
+            "percentOff": 40,
+            "amountOff": 91.96
+          },
+          "productImage": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000118134/b62bf2449283175ed1385d67c979f4e59aad0ae89b33033e3e91e3876955dc20",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "productImage({\"shape\":\"square\"})": {
+            "__typename": "CloudinaryAsset",
+            "publicId": "store/software/switch2/70010000118134/325016c10ece341c937203695138811f4327cbd81ee33d4d72caa15609c44713",
+            "resourceType": "image",
+            "type": "upload"
+          },
+          "qtyAllowedPerCustomer": null,
+          "releaseDate": "2026-10-08T00:00:00.000Z",
+          "releaseDateDisplay": null,
+          "requiresLogin": null,
+          "requiresCoupon": null,
+          "requiresSubscription": false,
+          "size": null,
+          "showWidely": true,
+          "sku": "7100118134",
+          "softwarePublisher": "SQUARE ENIX",
+          "softwareDeveloper": "SQUARE ENIX",
+          "tags": {
+            "__typename": "Tags",
+            "features": [
+              {
+                "__typename": "Tag",
+                "code": "DIFFICULTY_LEVEL",
+                "label": "Escolha a dificuldade"
+              },
+              {
+                "__typename": "Tag",
+                "code": "GROWTH",
+                "label": "Melhore suas estatísticas"
+              },
+              {
+                "__typename": "Tag",
+                "code": "CHARACTER_VOICE",
+                "label": "Personagens com voz"
+              }
+            ],
+            "genres": [
+              {
+                "__typename": "Tag",
+                "code": "ACTION",
+                "label": "Ação"
+              },
+              {
+                "__typename": "Tag",
+                "code": "ROLE_PLAYING",
+                "label": "RPG"
+              }
+            ],
+            "waysToPlay": []
+          },
+          "topLevelCategory": {
+            "__typename": "TopLevelCategory",
+            "code": "GAMES",
+            "label": "Jogos"
+          },
+          "urlKey": "kingdom-hearts-hd-2-8-final-chapter-prologue-switch-2",
+          "visibleInSearch": true,
+          "productGallery": [
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118134/4702f4fd543ae9ef672183d1db45c86dfdf0b53251ed3b6e74a59daccf9a922a",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118134/2c1bcb025f377a421bd6ab26d75e31486375cce5e653c64c42b8bc5aad292df9",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118134/47e3eb88ac0913435ff22cab92a68ab80aba2210ce419fce8910ba8718e1faa9",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118134/3eadcf71247c40f6787fa8378f61585ecbd589d893d7eb8950585b28e3841990",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118134/5a9588a23d677736b7e819eaf5a43614f5b8b9c8f5783a33de0c685fcaaed914",
+              "resourceType": "image",
+              "type": "upload"
+            },
+            {
+              "__typename": "CloudinaryAsset",
+              "publicId": "store/software/switch2/70010000118134/61a0adc15e4ca606f542804fecf0e6af807f508ee8592bcd104c4773dc83aad8",
               "resourceType": "image",
               "type": "upload"
             }
@@ -8066,9 +8402,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 251.45,
-            "finalPrice": 251.45,
+            "finalPrice": 100.58,
             "pricePerUnit": null
           },
           "productImage": {
@@ -8119,9 +8455,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 374.3,
-            "finalPrice": 374.3,
+            "finalPrice": 149.72,
             "pricePerUnit": null
           },
           "productImage": {
@@ -8431,7 +8767,10 @@
               "__ref": "Product:{\"sku\":\"7100095321\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100106034\"}"
+              "__ref": "Product:{\"sku\":\"7100098734\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100102602\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100116884\"}"
@@ -8440,16 +8779,16 @@
               "__ref": "Product:{\"sku\":\"7100098990\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100097827\"}"
-            },
-            {
               "__ref": "Product:{\"sku\":\"7100111577\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100118131\"}"
+              "__ref": "Product:{\"sku\":\"7100097827\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100104247\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100118131\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100101698\"}"
@@ -8458,31 +8797,34 @@
               "__ref": "Product:{\"sku\":\"7100095777\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100056360\"}"
-            },
-            {
               "__ref": "Product:{\"sku\":\"7100120477\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100097756\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100098265\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100101665\"}"
-            },
-            {
-              "__ref": "Product:{\"sku\":\"7100100027\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100112254\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100124568\"}"
+              "__ref": "Product:{\"sku\":\"7100097756\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100056360\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100098265\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100100027\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100101665\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100111758\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100124568\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100129932\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100111119\"}"
@@ -8494,22 +8836,22 @@
               "__ref": "Product:{\"sku\":\"7100095325\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100039876\"}"
-            },
-            {
               "__ref": "Product:{\"sku\":\"7100113865\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100118137\"}"
             },
             {
-              "__ref": "Product:{\"sku\":\"7100129932\"}"
+              "__ref": "Product:{\"sku\":\"7100039876\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100097419\"}"
             },
             {
               "__ref": "Product:{\"sku\":\"7100097770\"}"
+            },
+            {
+              "__ref": "Product:{\"sku\":\"7100118134\"}"
             }
           ],
           "countryOfOrigin": null,
@@ -8862,9 +9204,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 877.4,
-            "finalPrice": 877.4,
+            "finalPrice": 350.96,
             "pricePerUnit": null
           },
           "productImage": {
@@ -8938,9 +9280,9 @@
           "prices({\"personalized\":false})": {
             "__typename": "Prices",
             "currency": "BRL",
-            "discounted": false,
+            "discounted": true,
             "regularPrice": 374.3,
-            "finalPrice": 374.3,
+            "finalPrice": 149.72,
             "pricePerUnit": null
           },
           "productImage": {
@@ -9010,7 +9352,7 @@
   "query": {
     "slug": "final-fantasy-xiv-online-switch-2"
   },
-  "buildId": "lW2OfeTwX8BU2Epxw5TON",
+  "buildId": "Bf7_twB4wulZeek172q0O",
   "assetPrefix": "/us",
   "isFallback": false,
   "isExperimentalCompile": false,
